@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-02 14:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-02 15:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -23,8 +23,8 @@
 6. [子女需在巴菲特过世后捐1500亿美元](https://s.weibo.com/weibo?q=%23%E5%AD%90%E5%A5%B3%E9%9C%80%E5%9C%A8%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%BF%87%E4%B8%96%E5%90%8E%E6%8D%901500%E4%BA%BF%E7%BE%8E%E5%85%83%23) — 155.1万 · 新
 7. [雷克萨斯卖不动了](https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%8D%96%E4%B8%8D%E5%8A%A8%E4%BA%86%23) — 143.4万 · 新
 8. [结婚31年才懂别想改变对方](https://s.weibo.com/weibo?q=%E7%BB%93%E5%A9%9A31%E5%B9%B4%E6%89%8D%E6%87%82%E5%88%AB%E6%83%B3%E6%94%B9%E5%8F%98%E5%AF%B9%E6%96%B9) — 118.1万 · 新
-9. [女性心梗的典型症状不是胸痛](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E6%80%A7%E5%BF%83%E6%A2%97%E7%9A%84%E5%85%B8%E5%9E%8B%E7%97%87%E7%8A%B6%E4%B8%8D%E6%98%AF%E8%83%B8%E7%97%9B%23) — 111.7万 · 新
-10. [中国46项非遗位居世界第一](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD46%E9%A1%B9%E9%9D%9E%E9%81%97%E4%BD%8D%E5%B1%85%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%23) — 105.6万
+9. [杉杉来了分明就是恐怖片](https://s.weibo.com/weibo?q=%23%E6%9D%89%E6%9D%89%E6%9D%A5%E4%BA%86%E5%88%86%E6%98%8E%E5%B0%B1%E6%98%AF%E6%81%90%E6%80%96%E7%89%87%23) — 113.3万 · 新
+10. [女性心梗的典型症状不是胸痛](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E6%80%A7%E5%BF%83%E6%A2%97%E7%9A%84%E5%85%B8%E5%9E%8B%E7%97%87%E7%8A%B6%E4%B8%8D%E6%98%AF%E8%83%B8%E7%97%9B%23) — 111.7万 · 新
 
 ### 抖音
 

@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T15:24:24.252186372+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-02T15:24:25.500808711+08:00",
+      "elapsed_ms": 1248,
+      "items": [
+        {
+          "rank": 1,
+          "title": "杉杉来了分明就是恐怖片",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%89%E6%9D%89%E6%9D%A5%E4%BA%86%E5%88%86%E6%98%8E%E5%B0%B1%E6%98%AF%E6%81%90%E6%80%96%E7%89%87%23",
+          "hot": 1132890,
+          "tag": "热"
+        },
+        {
+          "rank": 2,
+          "title": "网传哈尔滨涉事洗浴中心暂停营业",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E4%BC%A0%E5%93%88%E5%B0%94%E6%BB%A8%E6%B6%89%E4%BA%8B%E6%B4%97%E6%B5%B4%E4%B8%AD%E5%BF%83%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A%23",
+          "hot": 796170,
+          "tag": "新"
+        },
+        {
+          "rank": 3,
+          "title": "中国人的三餐四季正在被世界看见",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3%E6%AD%A3%E5%9C%A8%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81%23",
+          "hot": 667796,
+          "tag": "新"
+        },
+        {
+          "rank": 4,
+          "title": "王一博新歌LETGO歌词尺度",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8CLETGO%E6%AD%8C%E8%AF%8D%E5%B0%BA%E5%BA%A6%23",
+          "hot": 586409,
+          "tag": "音乐"
+        },
+        {
+          "rank": 5,
+          "title": "KPL转会期大换血",
+          "url": "https://s.weibo.com/weibo?q=%23KPL%E8%BD%AC%E4%BC%9A%E6%9C%9F%E5%A4%A7%E6%8D%A2%E8%A1%80%23",
+          "hot": 378624
+        },
+        {
+          "rank": 6,
+          "title": "巴菲特去世",
+          "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96",
+          "hot": 377499,
+          "tag": "沸"
+        },
+        {
+          "rank": 7,
+          "title": "九尾战队动态引猜测",
+          "url": "https://s.weibo.com/weibo?q=%E4%B9%9D%E5%B0%BE%E6%88%98%E9%98%9F%E5%8A%A8%E6%80%81%E5%BC%95%E7%8C%9C%E6%B5%8B",
+          "hot": 376732,
+          "tag": "新"
+        },
+        {
+          "rank": 8,
+          "title": "鹿晗五哈特别篇定档",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%B9%BF%E6%99%97%E4%BA%94%E5%93%88%E7%89%B9%E5%88%AB%E7%AF%87%E5%AE%9A%E6%A1%A3%23",
+          "hot": 375461,
+          "tag": "综艺"
+        },
+        {
+          "rank": 9,
+          "title": "曝KPL席位减少",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9DKPL%E5%B8%AD%E4%BD%8D%E5%87%8F%E5%B0%91%23",
+          "hot": 373869,
+          "tag": "新"
+        },
+        {
+          "rank": 10,
+          "title": "张雪峰妈妈和女儿现状",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%A6%88%E5%A6%88%E5%92%8C%E5%A5%B3%E5%84%BF%E7%8E%B0%E7%8A%B6%23",
+          "hot": 372248,
+          "tag": "新"
+        },
+        {
+          "rank": 11,
+          "title": "王力宏每个月给李靓蕾21万生活费",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%AF%8F%E4%B8%AA%E6%9C%88%E7%BB%99%E6%9D%8E%E9%9D%93%E8%95%BE21%E4%B8%87%E7%94%9F%E6%B4%BB%E8%B4%B9%23",
+          "hot": 371938,
+          "tag": "热"
+        },
+        {
+          "rank": 12,
+          "title": "黄仁勋公布5页声明",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E5%85%AC%E5%B8%835%E9%A1%B5%E5%A3%B0%E6%98%8E%23",
+          "hot": 370642,
+          "tag": "新"
+        },
+        {
+          "rank": 13,
+          "title": "KPL转会期你别闹了",
+          "url": "https://s.weibo.com/weibo?q=%23KPL%E8%BD%AC%E4%BC%9A%E6%9C%9F%E4%BD%A0%E5%88%AB%E9%97%B9%E4%BA%86%23",
+          "hot": 368332
+        },
+        {
+          "rank": 14,
+          "title": "杨博文 数学成绩",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E5%8D%9A%E6%96%87+%E6%95%B0%E5%AD%A6%E6%88%90%E7%BB%A9",
+          "hot": 367104
+        },
+        {
+          "rank": 15,
+          "title": "嚼槟榔20年被割左脸",
+          "url": "https://s.weibo.com/weibo?q=%E5%9A%BC%E6%A7%9F%E6%A6%9420%E5%B9%B4%E8%A2%AB%E5%89%B2%E5%B7%A6%E8%84%B8",
+          "hot": 365992
+        },
+        {
+          "rank": 16,
+          "title": "广电总局推进微短剧专项治理",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BF%E7%94%B5%E6%80%BB%E5%B1%80%E6%8E%A8%E8%BF%9B%E5%BE%AE%E7%9F%AD%E5%89%A7%E4%B8%93%E9%A1%B9%E6%B2%BB%E7%90%86%23",
+          "hot": 365466
+        },
+        {
+          "rank": 17,
+          "title": "哈尔滨洗浴中心",
+          "url": "https://s.weibo.com/weibo?q=%E5%93%88%E5%B0%94%E6%BB%A8%E6%B4%97%E6%B5%B4%E4%B8%AD%E5%BF%83",
+          "hot": 364017
+        },
+        {
+          "rank": 18,
+          "title": "李靓蕾王力宏闹的原因是钱没给到位",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%9D%93%E8%95%BE%E7%8E%8B%E5%8A%9B%E5%AE%8F%E9%97%B9%E7%9A%84%E5%8E%9F%E5%9B%A0%E6%98%AF%E9%92%B1%E6%B2%A1%E7%BB%99%E5%88%B0%E4%BD%8D%23",
+          "hot": 361915
+        },
+        {
+          "rank": 19,
+          "title": "巴菲特退休后沉迷刷视频",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%80%E4%BC%91%E5%90%8E%E6%B2%89%E8%BF%B7%E5%88%B7%E8%A7%86%E9%A2%91%23",
+          "hot": 361395
+        },
+        {
+          "rank": 20,
+          "title": "为啥对iPad完全没有年龄焦虑",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E5%95%A5%E5%AF%B9iPad%E5%AE%8C%E5%85%A8%E6%B2%A1%E6%9C%89%E5%B9%B4%E9%BE%84%E7%84%A6%E8%99%91%23",
+          "hot": 359967,
+          "tag": "新"
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-02T15:24:25.843989028+08:00",
+      "elapsed_ms": 1591,
+      "items": [
+        {
+          "rank": 1,
+          "title": "詹姆斯隔扣点燃全场",
+          "url": "https://www.douyin.com/search/%E8%A9%B9%E5%A7%86%E6%96%AF%E9%9A%94%E6%89%A3%E7%82%B9%E7%87%83%E5%85%A8%E5%9C%BA",
+          "hot": 12126530,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796174962,
+            "label": 3,
+            "sentence_id": "2775454",
+            "video_count": 2
+          }
+        },
+        {
+          "rank": 2,
+          "title": "火箭主场险胜猛龙登顶联盟第一",
+          "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD%E4%B8%BB%E5%9C%BA%E9%99%A9%E8%83%9C%E7%8C%9B%E9%BE%99%E7%99%BB%E9%A1%B6%E8%81%94%E7%9B%9F%E7%AC%AC%E4%B8%80",
+          "hot": 10948657,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796185025,
+            "sentence_id": "2775800",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 3,
+          "title": "我国人工智能产业规模迈上新台阶",
+          "url": "https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BA%A7%E4%B8%9A%E8%A7%84%E6%A8%A1%E8%BF%88%E4%B8%8A%E6%96%B0%E5%8F%B0%E9%98%B6",
+          "hot": 10466825,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796195057,
+            "label": 1,
+            "sentence_id": "2776254",
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 4,
+          "title": "让世界见识到中餐的厉害",
+          "url": "https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3",
+          "hot": 9857254,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796095104,
+            "label": 8,
+            "sentence_id": "2773822",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 5,
+          "title": "蓝战非的韩国旅行实话局",
+          "url": "https://www.douyin.com/search/%E8%93%9D%E6%88%98%E9%9D%9E%E7%9A%84%E9%9F%A9%E5%9B%BD%E6%97%85%E8%A1%8C%E5%AE%9E%E8%AF%9D%E5%B1%80",
+          "hot": 8972390,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796191799,
+            "label": 1,
+            "sentence_id": "2776117",
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 6,
+          "title": "“股神”巴菲特去世",
+          "url": "https://www.douyin.com/search/%E2%80%9C%E8%82%A1%E7%A5%9E%E2%80%9D%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96",
+          "hot": 8722387,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796166442,
+            "sentence_id": "2775338",
+            "video_count": 15
+          }
+        },
+        {
+          "rank": 7,
+          "title": "76人103:97险胜灰熊",
+          "url": "https://www.douyin.com/search/76%E4%BA%BA103:97%E9%99%A9%E8%83%9C%E7%81%B0%E7%86%8A",
+          "hot": 7797004,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796179180,
+            "label": 3,
+            "sentence_id": "2775584",
+            "video_count": 5
+          }
+        },
+        {
+          "rank": 8,
+          "title": "又一年的12月到了",
+          "url": "https://www.douyin.com/search/%E5%8F%88%E4%B8%80%E5%B9%B4%E7%9A%8412%E6%9C%88%E5%88%B0%E4%BA%86",
+          "hot": 7780595,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796152207,
+            "label": 9,
+            "sentence_id": "2775333",
+            "video_count": 10
+          }
+        },
+        {
+          "rank": 9,
+          "title": "为这口中国味道打call",
+          "url": "https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call",
+          "hot": 7777671,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796189967,
+            "label": 1,
+            "sentence_id": "2775989",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 10,
+          "title": "2026旅行最快乐瞬间",
+          "url": "https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4",
+          "hot": 7771499,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796112251,
+            "sentence_id": "2774462",
+            "video_count": 8
+          }
+        },
+        {
+          "rank": 11,
+          "title": "被泉州提线木偶戏惊艳到了",
+          "url": "https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86",
+          "hot": 7752981,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796091141,
+            "sentence_id": "2773646",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 12,
+          "title": "请选择你的入冬穿搭",
+          "url": "https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E5%85%A5%E5%86%AC%E7%A9%BF%E6%90%AD",
+          "hot": 7739521,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796124802,
+            "label": 3,
+            "sentence_id": "2775033",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 13,
+          "title": "我做表情你配音挑战",
+          "url": "https://www.douyin.com/search/%E6%88%91%E5%81%9A%E8%A1%A8%E6%83%85%E4%BD%A0%E9%85%8D%E9%9F%B3%E6%8C%91%E6%88%98",
+          "hot": 7730287,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796131908,
+            "label": 9,
+            "sentence_id": "2775226",
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 14,
+          "title": "新疆八天七晚旅行超幸福",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E7%96%86%E5%85%AB%E5%A4%A9%E4%B8%83%E6%99%9A%E6%97%85%E8%A1%8C%E8%B6%85%E5%B9%B8%E7%A6%8F",
+          "hot": 7729960,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796187277,
+            "label": 1,
+            "sentence_id": "2775887",
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 15,
+          "title": "明星们就这样暴力长开",
+          "url": "https://www.douyin.com/search/%E6%98%8E%E6%98%9F%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80",
+          "hot": 7725135,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796028529,
+            "label": 9,
+            "sentence_id": "2772751",
+            "video_count": 10
+          }
+        },
+        {
+          "rank": 16,
+          "title": "虞书欣云初令切换狠人主母人格",
+          "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%BA%91%E5%88%9D%E4%BB%A4%E5%88%87%E6%8D%A2%E7%8B%A0%E4%BA%BA%E4%B8%BB%E6%AF%8D%E4%BA%BA%E6%A0%BC",
+          "hot": 7718935,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796116868,
+            "label": 8,
+            "sentence_id": "2774687",
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 17,
+          "title": "无畏契约12月3日更新",
+          "url": "https://www.douyin.com/search/%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A612%E6%9C%883%E6%97%A5%E6%9B%B4%E6%96%B0",
+          "hot": 7718770,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796134777,
+            "label": 3,
+            "sentence_id": "2775275",
+            "video_count": 2
+          }
+        },
+        {
+          "rank": 18,
+          "title": "王一博解锁汽水音乐新身份",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E4%B8%80%E5%8D%9A%E8%A7%A3%E9%94%81%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90%E6%96%B0%E8%BA%AB%E4%BB%BD",
+          "hot": 7717454,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796185265,
+            "label": 8,
+            "sentence_id": "2775810",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 19,
+          "title": "坐雪地摩托追长白山落日",
+          "url": "https://www.douyin.com/search/%E5%9D%90%E9%9B%AA%E5%9C%B0%E6%91%A9%E6%89%98%E8%BF%BD%E9%95%BF%E7%99%BD%E5%B1%B1%E8%90%BD%E6%97%A5",
+          "hot": 7715036,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796135402,
+            "label": 3,
+            "sentence_id": "2775288",
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 20,
+          "title": "巩俐首部剧集正式官宣",
+          "url": "https://www.douyin.com/search/%E5%B7%A9%E4%BF%90%E9%A6%96%E9%83%A8%E5%89%A7%E9%9B%86%E6%AD%A3%E5%BC%8F%E5%AE%98%E5%AE%A3",
+          "hot": 7714294,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796177042,
+            "label": 3,
+            "sentence_id": "2775510",
+            "video_count": 3
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-02T15:24:24.626982879+08:00",
+      "elapsed_ms": 374,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
