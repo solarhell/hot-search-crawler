@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-03 03:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-03 04:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -29,15 +29,15 @@
 ### 抖音
 
 1. [东部战区就东海战备巡航发声](https://www.douyin.com/search/%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E5%B0%B1%E4%B8%9C%E6%B5%B7%E6%88%98%E5%A4%87%E5%B7%A1%E8%88%AA%E5%8F%91%E5%A3%B0) — 1148.7万
-2. [王楚钦2:1费利克斯勒布伦](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E8%B4%B9%E5%88%A9%E5%85%8B%E6%96%AF%E5%8B%92%E5%B8%83%E4%BC%A6) — 1111.8万
-3. [巴萨马竞对决悬念拉满了](https://www.douyin.com/search/%E5%B7%B4%E8%90%A8%E9%A9%AC%E7%AB%9E%E5%AF%B9%E5%86%B3%E6%82%AC%E5%BF%B5%E6%8B%89%E6%BB%A1%E4%BA%86) — 1101.5万
-4. [中国首次迈入极高人类发展水平](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3) — 1091.1万
+2. [巴萨马竞对决悬念拉满了](https://www.douyin.com/search/%E5%B7%B4%E8%90%A8%E9%A9%AC%E7%AB%9E%E5%AF%B9%E5%86%B3%E6%82%AC%E5%BF%B5%E6%8B%89%E6%BB%A1%E4%BA%86) — 1134.7万
+3. [王楚钦2:1费利克斯勒布伦](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E8%B4%B9%E5%88%A9%E5%85%8B%E6%96%AF%E5%8B%92%E5%B8%83%E4%BC%A6) — 1111.8万
+4. [中国首次迈入极高人类发展水平](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3) — 1096.8万
 5. [秋冬高级感出片穿搭](https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E9%AB%98%E7%BA%A7%E6%84%9F%E5%87%BA%E7%89%87%E7%A9%BF%E6%90%AD) — 1088.3万
 6. [湖南省委原书记沈晓明被查](https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5) — 1080.7万
-7. [“股神”巴菲特去世](https://www.douyin.com/search/%E2%80%9C%E8%82%A1%E7%A5%9E%E2%80%9D%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96) — 1026.2万
-8. [最好吃的抖音非遗嘉年华来了](https://www.douyin.com/search/%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%98%89%E5%B9%B4%E5%8D%8E%E6%9D%A5%E4%BA%86) — 903.2万
-9. [小张科普视频成国考考题材料](https://www.douyin.com/search/%E5%B0%8F%E5%BC%A0%E7%A7%91%E6%99%AE%E8%A7%86%E9%A2%91%E6%88%90%E5%9B%BD%E8%80%83%E8%80%83%E9%A2%98%E6%9D%90%E6%96%99) — 882.9万
-10. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 875.3万
+7. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 1027.8万
+8. [“股神”巴菲特去世](https://www.douyin.com/search/%E2%80%9C%E8%82%A1%E7%A5%9E%E2%80%9D%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96) — 1026.2万
+9. [最好吃的抖音非遗嘉年华来了](https://www.douyin.com/search/%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%98%89%E5%B9%B4%E5%8D%8E%E6%9D%A5%E4%BA%86) — 903.2万
+10. [小张科普视频成国考考题材料](https://www.douyin.com/search/%E5%B0%8F%E5%BC%A0%E7%A7%91%E6%99%AE%E8%A7%86%E9%A2%91%E6%88%90%E5%9B%BD%E8%80%83%E8%80%83%E9%A2%98%E6%9D%90%E6%96%99) — 882.9万
 
 ### 小红书
 
