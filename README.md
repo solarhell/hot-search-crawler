@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-02 13:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-02 14:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -36,8 +36,8 @@
 6. [2026旅行最快乐瞬间](https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4) — 1115.5万
 7. [发展智能经济新形态新趋势](https://www.douyin.com/search/%E5%8F%91%E5%B1%95%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%BD%A2%E6%80%81%E6%96%B0%E8%B6%8B%E5%8A%BF) — 1114.4万
 8. [亚冠北京国安0:1拉查武里](https://www.douyin.com/search/%E4%BA%9A%E5%86%A0%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%890:1%E6%8B%89%E6%9F%A5%E6%AD%A6%E9%87%8C) — 1113.2万
-9. [金正恩抵达北京](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC) — 1103.5万
-10. [空间站科学实验样品返回](https://www.douyin.com/search/%E7%A9%BA%E9%97%B4%E7%AB%99%E7%A7%91%E5%AD%A6%E5%AE%9E%E9%AA%8C%E6%A0%B7%E5%93%81%E8%BF%94%E5%9B%9E) — 1032.4万
+9. [火箭主场险胜猛龙登顶联盟第一](https://www.douyin.com/search/%E7%81%AB%E7%AE%AD%E4%B8%BB%E5%9C%BA%E9%99%A9%E8%83%9C%E7%8C%9B%E9%BE%99%E7%99%BB%E9%A1%B6%E8%81%94%E7%9B%9F%E7%AC%AC%E4%B8%80) — 1110.4万
+10. [金正恩抵达北京](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC) — 1103.5万
 
 ### 小红书
 
