@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-02 18:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-02 19:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -23,8 +23,8 @@
 6. [子女需在巴菲特过世后捐1500亿美元](https://s.weibo.com/weibo?q=%23%E5%AD%90%E5%A5%B3%E9%9C%80%E5%9C%A8%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%BF%87%E4%B8%96%E5%90%8E%E6%8D%901500%E4%BA%BF%E7%BE%8E%E5%85%83%23) — 155.1万 · 新
 7. [雷克萨斯卖不动了](https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%8D%96%E4%B8%8D%E5%8A%A8%E4%BA%86%23) — 143.4万 · 新
 8. [马斯克谈外星人为何没来地球](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E8%B0%88%E5%A4%96%E6%98%9F%E4%BA%BA%E4%B8%BA%E4%BD%95%E6%B2%A1%E6%9D%A5%E5%9C%B0%E7%90%83%23) — 120.5万 · 新
-9. [结婚31年才懂别想改变对方](https://s.weibo.com/weibo?q=%E7%BB%93%E5%A9%9A31%E5%B9%B4%E6%89%8D%E6%87%82%E5%88%AB%E6%83%B3%E6%94%B9%E5%8F%98%E5%AF%B9%E6%96%B9) — 118.1万 · 新
-10. [VOGUE主编去优衣库叠穿](https://s.weibo.com/weibo?q=VOGUE%E4%B8%BB%E7%BC%96%E5%8E%BB%E4%BC%98%E8%A1%A3%E5%BA%93%E5%8F%A0%E7%A9%BF) — 115.5万 · 热
+9. [杨毅硬刚篮协](https://s.weibo.com/weibo?q=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F) — 118.1万 · 新
+10. [组建中国特种化工集团有限公司](https://s.weibo.com/weibo?q=%23%E7%BB%84%E5%BB%BA%E4%B8%AD%E5%9B%BD%E7%89%B9%E7%A7%8D%E5%8C%96%E5%B7%A5%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%23) — 118.1万
 
 ### 抖音
 
@@ -36,8 +36,8 @@
 6. [火箭主场险胜猛龙登顶联盟第一](https://www.douyin.com/search/%E7%81%AB%E7%AE%AD%E4%B8%BB%E5%9C%BA%E9%99%A9%E8%83%9C%E7%8C%9B%E9%BE%99%E7%99%BB%E9%A1%B6%E8%81%94%E7%9B%9F%E7%AC%AC%E4%B8%80) — 1177.9万
 7. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 1159.1万
 8. [最好吃的抖音非遗嘉年华来了](https://www.douyin.com/search/%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%98%89%E5%B9%B4%E5%8D%8E%E6%9D%A5%E4%BA%86) — 1133.4万
-9. [2026旅行最快乐瞬间](https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4) — 1115.5万
-10. [发展智能经济新形态新趋势](https://www.douyin.com/search/%E5%8F%91%E5%B1%95%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%BD%A2%E6%80%81%E6%96%B0%E8%B6%8B%E5%8A%BF) — 1114.4万
+9. [蛋仔联动干物妹小埋曝光](https://www.douyin.com/search/%E8%9B%8B%E4%BB%94%E8%81%94%E5%8A%A8%E5%B9%B2%E7%89%A9%E5%A6%B9%E5%B0%8F%E5%9F%8B%E6%9B%9D%E5%85%89) — 1130.6万
+10. [2026旅行最快乐瞬间](https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4) — 1115.5万
 
 ### 小红书
 
