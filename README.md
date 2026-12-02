@@ -11,19 +11,19 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-02 19:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-02 20:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [巴菲特去世](https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96) — 1516.9万 · 新
 2. [巴菲特每天喝5罐可乐](https://s.weibo.com/weibo?q=%23%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90%23) — 391万 · 新
 3. [哈尔滨一初中2026级新生仅3人](https://s.weibo.com/weibo?q=%23%E5%93%88%E5%B0%94%E6%BB%A8%E4%B8%80%E5%88%9D%E4%B8%AD2026%E7%BA%A7%E6%96%B0%E7%94%9F%E4%BB%853%E4%BA%BA%23) — 223.7万 · 热
-4. [幸福河湖的10年答卷](https://s.weibo.com/weibo?q=%23%E5%B9%B8%E7%A6%8F%E6%B2%B3%E6%B9%96%E7%9A%8410%E5%B9%B4%E7%AD%94%E5%8D%B7%23) — 180.7万
-5. [巴菲特遗产分配](https://s.weibo.com/weibo?q=%23%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%81%97%E4%BA%A7%E5%88%86%E9%85%8D%23) — 155.2万 · 新
-6. [子女需在巴菲特过世后捐1500亿美元](https://s.weibo.com/weibo?q=%23%E5%AD%90%E5%A5%B3%E9%9C%80%E5%9C%A8%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%BF%87%E4%B8%96%E5%90%8E%E6%8D%901500%E4%BA%BF%E7%BE%8E%E5%85%83%23) — 155.1万 · 新
-7. [雷克萨斯卖不动了](https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%8D%96%E4%B8%8D%E5%8A%A8%E4%BA%86%23) — 143.4万 · 新
-8. [马斯克谈外星人为何没来地球](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E8%B0%88%E5%A4%96%E6%98%9F%E4%BA%BA%E4%B8%BA%E4%BD%95%E6%B2%A1%E6%9D%A5%E5%9C%B0%E7%90%83%23) — 120.5万 · 新
-9. [杨毅硬刚篮协](https://s.weibo.com/weibo?q=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F) — 118.1万 · 新
+4. [杨毅硬刚篮协](https://s.weibo.com/weibo?q=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F) — 180.9万 · 新
+5. [幸福河湖的10年答卷](https://s.weibo.com/weibo?q=%23%E5%B9%B8%E7%A6%8F%E6%B2%B3%E6%B9%96%E7%9A%8410%E5%B9%B4%E7%AD%94%E5%8D%B7%23) — 180.7万
+6. [巴菲特遗产分配](https://s.weibo.com/weibo?q=%23%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%81%97%E4%BA%A7%E5%88%86%E9%85%8D%23) — 155.2万 · 新
+7. [子女需在巴菲特过世后捐1500亿美元](https://s.weibo.com/weibo?q=%23%E5%AD%90%E5%A5%B3%E9%9C%80%E5%9C%A8%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%BF%87%E4%B8%96%E5%90%8E%E6%8D%901500%E4%BA%BF%E7%BE%8E%E5%85%83%23) — 155.1万 · 新
+8. [雷克萨斯卖不动了](https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%8D%96%E4%B8%8D%E5%8A%A8%E4%BA%86%23) — 143.4万 · 新
+9. [马斯克谈外星人为何没来地球](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E8%B0%88%E5%A4%96%E6%98%9F%E4%BA%BA%E4%B8%BA%E4%BD%95%E6%B2%A1%E6%9D%A5%E5%9C%B0%E7%90%83%23) — 120.5万 · 新
 10. [组建中国特种化工集团有限公司](https://s.weibo.com/weibo?q=%23%E7%BB%84%E5%BB%BA%E4%B8%AD%E5%9B%BD%E7%89%B9%E7%A7%8D%E5%8C%96%E5%B7%A5%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%23) — 118.1万
 
 ### 抖音
@@ -31,10 +31,10 @@
 1. [让世界见识到中餐的厉害](https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3) — 1219.7万
 2. [詹姆斯隔扣点燃全场](https://www.douyin.com/search/%E8%A9%B9%E5%A7%86%E6%96%AF%E9%9A%94%E6%89%A3%E7%82%B9%E7%87%83%E5%85%A8%E5%9C%BA) — 1217.8万
 3. [U17世界杯国少2:4塞尔维亚](https://www.douyin.com/search/U17%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E5%B0%912:4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A) — 1214.6万
-4. [“中餐”申遗成功](https://www.douyin.com/search/%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F) — 1209.5万
-5. [“股神”巴菲特去世](https://www.douyin.com/search/%E2%80%9C%E8%82%A1%E7%A5%9E%E2%80%9D%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96) — 1209.4万
-6. [火箭主场险胜猛龙登顶联盟第一](https://www.douyin.com/search/%E7%81%AB%E7%AE%AD%E4%B8%BB%E5%9C%BA%E9%99%A9%E8%83%9C%E7%8C%9B%E9%BE%99%E7%99%BB%E9%A1%B6%E8%81%94%E7%9B%9F%E7%AC%AC%E4%B8%80) — 1177.9万
-7. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 1159.1万
+4. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 1211.5万
+5. [“中餐”申遗成功](https://www.douyin.com/search/%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F) — 1209.5万
+6. [“股神”巴菲特去世](https://www.douyin.com/search/%E2%80%9C%E8%82%A1%E7%A5%9E%E2%80%9D%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96) — 1209.4万
+7. [火箭主场险胜猛龙登顶联盟第一](https://www.douyin.com/search/%E7%81%AB%E7%AE%AD%E4%B8%BB%E5%9C%BA%E9%99%A9%E8%83%9C%E7%8C%9B%E9%BE%99%E7%99%BB%E9%A1%B6%E8%81%94%E7%9B%9F%E7%AC%AC%E4%B8%80) — 1177.9万
 8. [最好吃的抖音非遗嘉年华来了](https://www.douyin.com/search/%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%98%89%E5%B9%B4%E5%8D%8E%E6%9D%A5%E4%BA%86) — 1133.4万
 9. [蛋仔联动干物妹小埋曝光](https://www.douyin.com/search/%E8%9B%8B%E4%BB%94%E8%81%94%E5%8A%A8%E5%B9%B2%E7%89%A9%E5%A6%B9%E5%B0%8F%E5%9F%8B%E6%9B%9D%E5%85%89) — 1130.6万
 10. [2026旅行最快乐瞬间](https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4) — 1115.5万
