@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-02 11:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-02 12:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -21,8 +21,8 @@
 4. [幸福河湖的10年答卷](https://s.weibo.com/weibo?q=%23%E5%B9%B8%E7%A6%8F%E6%B2%B3%E6%B9%96%E7%9A%8410%E5%B9%B4%E7%AD%94%E5%8D%B7%23) — 180.7万
 5. [子女需在巴菲特过世后捐1500亿美元](https://s.weibo.com/weibo?q=%23%E5%AD%90%E5%A5%B3%E9%9C%80%E5%9C%A8%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%BF%87%E4%B8%96%E5%90%8E%E6%8D%901500%E4%BA%BF%E7%BE%8E%E5%85%83%23) — 155.1万 · 新
 6. [雷克萨斯卖不动了](https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%8D%96%E4%B8%8D%E5%8A%A8%E4%BA%86%23) — 143.4万 · 新
-7. [女性心梗的典型症状不是胸痛](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E6%80%A7%E5%BF%83%E6%A2%97%E7%9A%84%E5%85%B8%E5%9E%8B%E7%97%87%E7%8A%B6%E4%B8%8D%E6%98%AF%E8%83%B8%E7%97%9B%23) — 111.7万 · 新
-8. [结婚31年才懂别想改变对方](https://s.weibo.com/weibo?q=%E7%BB%93%E5%A9%9A31%E5%B9%B4%E6%89%8D%E6%87%82%E5%88%AB%E6%83%B3%E6%94%B9%E5%8F%98%E5%AF%B9%E6%96%B9) — 108.4万 · 新
+7. [结婚31年才懂别想改变对方](https://s.weibo.com/weibo?q=%E7%BB%93%E5%A9%9A31%E5%B9%B4%E6%89%8D%E6%87%82%E5%88%AB%E6%83%B3%E6%94%B9%E5%8F%98%E5%AF%B9%E6%96%B9) — 118.1万 · 新
+8. [女性心梗的典型症状不是胸痛](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E6%80%A7%E5%BF%83%E6%A2%97%E7%9A%84%E5%85%B8%E5%9E%8B%E7%97%87%E7%8A%B6%E4%B8%8D%E6%98%AF%E8%83%B8%E7%97%9B%23) — 111.7万 · 新
 9. [中国46项非遗位居世界第一](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD46%E9%A1%B9%E9%9D%9E%E9%81%97%E4%BD%8D%E5%B1%85%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%23) — 105.6万
 10. [杉杉来了赶上好时候了](https://s.weibo.com/weibo?q=%23%E6%9D%89%E6%9D%89%E6%9D%A5%E4%BA%86%E8%B5%B6%E4%B8%8A%E5%A5%BD%E6%97%B6%E5%80%99%E4%BA%86%23) — 93.6万 · 热
 
@@ -36,8 +36,8 @@
 6. [发展智能经济新形态新趋势](https://www.douyin.com/search/%E5%8F%91%E5%B1%95%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%BD%A2%E6%80%81%E6%96%B0%E8%B6%8B%E5%8A%BF) — 1114.4万
 7. [亚冠北京国安0:1拉查武里](https://www.douyin.com/search/%E4%BA%9A%E5%86%A0%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%890:1%E6%8B%89%E6%9F%A5%E6%AD%A6%E9%87%8C) — 1113.2万
 8. [金正恩抵达北京](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC) — 1103.5万
-9. [被泉州提线木偶戏惊艳到了](https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86) — 927.5万
-10. [自制爆浆橘子脆皮捏捏](https://www.douyin.com/search/%E8%87%AA%E5%88%B6%E7%88%86%E6%B5%86%E6%A9%98%E5%AD%90%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F) — 923.6万
+9. [空间站科学实验样品返回](https://www.douyin.com/search/%E7%A9%BA%E9%97%B4%E7%AB%99%E7%A7%91%E5%AD%A6%E5%AE%9E%E9%AA%8C%E6%A0%B7%E5%93%81%E8%BF%94%E5%9B%9E) — 976.2万
+10. [被泉州提线木偶戏惊艳到了](https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86) — 927.5万
 
 ### 小红书
 
