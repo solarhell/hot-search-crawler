@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-04 02:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-04 03:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -35,8 +35,8 @@
 5. [哈尔滨真面包树让麻雀吃上自助](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%9C%9F%E9%9D%A2%E5%8C%85%E6%A0%91%E8%AE%A9%E9%BA%BB%E9%9B%80%E5%90%83%E4%B8%8A%E8%87%AA%E5%8A%A9) — 1140.6万
 6. [阿什拉夫当选非洲最佳球员](https://www.douyin.com/search/%E9%98%BF%E4%BB%80%E6%8B%89%E5%A4%AB%E5%BD%93%E9%80%89%E9%9D%9E%E6%B4%B2%E6%9C%80%E4%BD%B3%E7%90%83%E5%91%98) — 1064.6万
 7. [暖暖入驻抖音](https://www.douyin.com/search/%E6%9A%96%E6%9A%96%E5%85%A5%E9%A9%BB%E6%8A%96%E9%9F%B3) — 1054.6万
-8. [AI女主米珂穿搭走进现实](https://www.douyin.com/search/AI%E5%A5%B3%E4%B8%BB%E7%B1%B3%E7%8F%82%E7%A9%BF%E6%90%AD%E8%B5%B0%E8%BF%9B%E7%8E%B0%E5%AE%9E) — 940.8万
-9. [金正恩参观天津港](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E6%B8%AF) — 938.9万
+8. [金正恩参观天津港](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E6%B8%AF) — 1052.9万
+9. [AI女主米珂穿搭走进现实](https://www.douyin.com/search/AI%E5%A5%B3%E4%B8%BB%E7%B1%B3%E7%8F%82%E7%A9%BF%E6%90%AD%E8%B5%B0%E8%BF%9B%E7%8E%B0%E5%AE%9E) — 940.8万
 10. [东契奇砍45分赛季首个三双](https://www.douyin.com/search/%E4%B8%9C%E5%A5%91%E5%A5%87%E7%A0%8D45%E5%88%86%E8%B5%9B%E5%AD%A3%E9%A6%96%E4%B8%AA%E4%B8%89%E5%8F%8C) — 936.2万
 
 ### 小红书
