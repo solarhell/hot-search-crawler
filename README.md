@@ -11,15 +11,15 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-03 15:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-03 16:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [男子买彩票中千万大奖瞒妻子12年](https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E4%B9%B0%E5%BD%A9%E7%A5%A8%E4%B8%AD%E5%8D%83%E4%B8%87%E5%A4%A7%E5%A5%96%E7%9E%92%E5%A6%BB%E5%AD%9012%E5%B9%B4) — 213.8万 · 新
 2. [父亲贷款凑15万彩礼儿子订婚14天分手](https://s.weibo.com/weibo?q=%23%E7%88%B6%E4%BA%B2%E8%B4%B7%E6%AC%BE%E5%87%9115%E4%B8%87%E5%BD%A9%E7%A4%BC%E5%84%BF%E5%AD%90%E8%AE%A2%E5%A9%9A14%E5%A4%A9%E5%88%86%E6%89%8B%23) — 183.2万 · 新
-3. [中千万大奖瞒妻子12年男子称消耗完了](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%8D%83%E4%B8%87%E5%A4%A7%E5%A5%96%E7%9E%92%E5%A6%BB%E5%AD%9012%E5%B9%B4%E7%94%B7%E5%AD%90%E7%A7%B0%E6%B6%88%E8%80%97%E5%AE%8C%E4%BA%86%23) — 165.7万 · 新
-4. [iOS输入法 文字恐怖谷](https://s.weibo.com/weibo?q=iOS%E8%BE%93%E5%85%A5%E6%B3%95+%E6%96%87%E5%AD%97%E6%81%90%E6%80%96%E8%B0%B7) — 154.8万 · 新
-5. [多发一个月工资不敢贪](https://s.weibo.com/weibo?q=%E5%A4%9A%E5%8F%91%E4%B8%80%E4%B8%AA%E6%9C%88%E5%B7%A5%E8%B5%84%E4%B8%8D%E6%95%A2%E8%B4%AA) — 133.4万 · 新
+3. [多发一个月工资不敢贪](https://s.weibo.com/weibo?q=%E5%A4%9A%E5%8F%91%E4%B8%80%E4%B8%AA%E6%9C%88%E5%B7%A5%E8%B5%84%E4%B8%8D%E6%95%A2%E8%B4%AA) — 182.4万 · 新
+4. [中千万大奖瞒妻子12年男子称消耗完了](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%8D%83%E4%B8%87%E5%A4%A7%E5%A5%96%E7%9E%92%E5%A6%BB%E5%AD%9012%E5%B9%B4%E7%94%B7%E5%AD%90%E7%A7%B0%E6%B6%88%E8%80%97%E5%AE%8C%E4%BA%86%23) — 165.7万 · 新
+5. [iOS输入法 文字恐怖谷](https://s.weibo.com/weibo?q=iOS%E8%BE%93%E5%85%A5%E6%B3%95+%E6%96%87%E5%AD%97%E6%81%90%E6%80%96%E8%B0%B7) — 154.8万 · 新
 6. [建议不要一直穿同一双鞋](https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E4%B8%8D%E8%A6%81%E4%B8%80%E7%9B%B4%E7%A9%BF%E5%90%8C%E4%B8%80%E5%8F%8C%E9%9E%8B) — 118.9万 · 新
 7. [读懂中国必须读懂中国式现代化](https://s.weibo.com/weibo?q=%23%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%BC%8F%E7%8E%B0%E4%BB%A3%E5%8C%96%23) — 118.1万
 8. [山西管牛奶叫法把东北人整不会了](https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E7%AE%A1%E7%89%9B%E5%A5%B6%E5%8F%AB%E6%B3%95%E6%8A%8A%E4%B8%9C%E5%8C%97%E4%BA%BA%E6%95%B4%E4%B8%8D%E4%BC%9A%E4%BA%86) — 115.3万 · 新
