@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-03 07:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-03 08:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [华为6万员工工资升一等](https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89) — 93.1万 · 热
-2. [张雪峰公司现状曝光](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89%23) — 76.5万 · 热
-3. [青稚知道自己叫肥波了](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E5%8F%AB%E8%82%A5%E6%B3%A2%E4%BA%86%23) — 68.4万 · 新
-4. [从世界范围和历史纵深看中国经济](https://s.weibo.com/weibo?q=%23%E4%BB%8E%E4%B8%96%E7%95%8C%E8%8C%83%E5%9B%B4%E5%92%8C%E5%8E%86%E5%8F%B2%E7%BA%B5%E6%B7%B1%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%23) — 53.5万
-5. [篮协被质疑选择性发声](https://s.weibo.com/weibo?q=%E7%AF%AE%E5%8D%8F%E8%A2%AB%E8%B4%A8%E7%96%91%E9%80%89%E6%8B%A9%E6%80%A7%E5%8F%91%E5%A3%B0) — 52.2万 · 新
-6. [探访海南热带雨林国家公园](https://s.weibo.com/weibo?q=%23%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%23) — 45.7万
-7. [巩俐张艺谋被指忘了初心](https://s.weibo.com/weibo?q=%23%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83%23) — 43.1万 · 新
-8. [任正非 特朗普](https://s.weibo.com/weibo?q=%E4%BB%BB%E6%AD%A3%E9%9D%9E+%E7%89%B9%E6%9C%97%E6%99%AE) — 39.7万 · 新
-9. [WB老板回应一笙回KSG](https://s.weibo.com/weibo?q=%23WB%E8%80%81%E6%9D%BF%E5%9B%9E%E5%BA%94%E4%B8%80%E7%AC%99%E5%9B%9EKSG%23) — 28.8万
-10. [王一博新歌歌词是否越界](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E6%AD%8C%E8%AF%8D%E6%98%AF%E5%90%A6%E8%B6%8A%E7%95%8C%23) — 28.7万 · 音乐
+1. [华为6万员工工资升一等](https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89) — 110.5万 · 热
+2. [张雪峰公司现状曝光](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89%23) — 80.1万 · 热
+3. [探访海南热带雨林国家公园](https://s.weibo.com/weibo?q=%23%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%23) — 79.5万
+4. [许飞厉娜告密门时间线](https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E9%97%A8%E6%97%B6%E9%97%B4%E7%BA%BF) — 79.2万 · 新
+5. [青稚知道自己叫肥波了](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E5%8F%AB%E8%82%A5%E6%B3%A2%E4%BA%86%23) — 68.4万 · 新
+6. [任正非 特朗普](https://s.weibo.com/weibo?q=%E4%BB%BB%E6%AD%A3%E9%9D%9E+%E7%89%B9%E6%9C%97%E6%99%AE) — 55.4万 · 新
+7. [从世界范围和历史纵深看中国经济](https://s.weibo.com/weibo?q=%23%E4%BB%8E%E4%B8%96%E7%95%8C%E8%8C%83%E5%9B%B4%E5%92%8C%E5%8E%86%E5%8F%B2%E7%BA%B5%E6%B7%B1%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%23) — 53.5万
+8. [篮协被质疑选择性发声](https://s.weibo.com/weibo?q=%E7%AF%AE%E5%8D%8F%E8%A2%AB%E8%B4%A8%E7%96%91%E9%80%89%E6%8B%A9%E6%80%A7%E5%8F%91%E5%A3%B0) — 52.2万 · 新
+9. [巩俐张艺谋被指忘了初心](https://s.weibo.com/weibo?q=%23%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83%23) — 43.1万 · 新
+10. [吃席遇到的帅哥不是正缘](https://s.weibo.com/weibo?q=%23%E5%90%83%E5%B8%AD%E9%81%87%E5%88%B0%E7%9A%84%E5%B8%85%E5%93%A5%E4%B8%8D%E6%98%AF%E6%AD%A3%E7%BC%98%23) — 35.7万 · 新
 
 ### 抖音
 
-1. [东部战区就东海战备巡航发声](https://www.douyin.com/search/%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E5%B0%B1%E4%B8%9C%E6%B5%B7%E6%88%98%E5%A4%87%E5%B7%A1%E8%88%AA%E5%8F%91%E5%A3%B0) — 1210.9万
-2. [王楚钦2:1费利克斯勒布伦](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E8%B4%B9%E5%88%A9%E5%85%8B%E6%96%AF%E5%8B%92%E5%B8%83%E4%BC%A6) — 1136.3万
-3. [巴萨马竞对决悬念拉满了](https://www.douyin.com/search/%E5%B7%B4%E8%90%A8%E9%A9%AC%E7%AB%9E%E5%AF%B9%E5%86%B3%E6%82%AC%E5%BF%B5%E6%8B%89%E6%BB%A1%E4%BA%86) — 1134.7万
-4. [中国首次迈入极高人类发展水平](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3) — 1108.1万
-5. [巴萨2:1马竞](https://www.douyin.com/search/%E5%B7%B4%E8%90%A82:1%E9%A9%AC%E7%AB%9E) — 1103万
-6. [秋冬高级感出片穿搭](https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E9%AB%98%E7%BA%A7%E6%84%9F%E5%87%BA%E7%89%87%E7%A9%BF%E6%90%AD) — 1088.3万
-7. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 1085.9万
+1. [东部战区就东海战备巡航发声](https://www.douyin.com/search/%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E5%B0%B1%E4%B8%9C%E6%B5%B7%E6%88%98%E5%A4%87%E5%B7%A1%E8%88%AA%E5%8F%91%E5%A3%B0) — 1211.3万
+2. [巴萨2:1马竞](https://www.douyin.com/search/%E5%B7%B4%E8%90%A82:1%E9%A9%AC%E7%AB%9E) — 1190.6万
+3. [中国首次迈入极高人类发展水平](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3) — 1177.8万
+4. [王楚钦2:1费利克斯勒布伦](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E8%B4%B9%E5%88%A9%E5%85%8B%E6%96%AF%E5%8B%92%E5%B8%83%E4%BC%A6) — 1136.3万
+5. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 1135.5万
+6. [巴萨马竞对决悬念拉满了](https://www.douyin.com/search/%E5%B7%B4%E8%90%A8%E9%A9%AC%E7%AB%9E%E5%AF%B9%E5%86%B3%E6%82%AC%E5%BF%B5%E6%8B%89%E6%BB%A1%E4%BA%86) — 1134.7万
+7. [秋冬高级感出片穿搭](https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E9%AB%98%E7%BA%A7%E6%84%9F%E5%87%BA%E7%89%87%E7%A9%BF%E6%90%AD) — 1088.3万
 8. [湖南省委原书记沈晓明被查](https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5) — 1080.7万
-9. [最好吃的抖音非遗嘉年华来了](https://www.douyin.com/search/%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%98%89%E5%B9%B4%E5%8D%8E%E6%9D%A5%E4%BA%86) — 1037.7万
-10. [小张科普视频成国考考题材料](https://www.douyin.com/search/%E5%B0%8F%E5%BC%A0%E7%A7%91%E6%99%AE%E8%A7%86%E9%A2%91%E6%88%90%E5%9B%BD%E8%80%83%E8%80%83%E9%A2%98%E6%9D%90%E6%96%99) — 1030.1万
+9. [最强厄尔尼诺12月达最强水平](https://www.douyin.com/search/%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA12%E6%9C%88%E8%BE%BE%E6%9C%80%E5%BC%BA%E6%B0%B4%E5%B9%B3) — 1061.1万
+10. [4名中国人涉贩卖人口在菲被捕](https://www.douyin.com/search/4%E5%90%8D%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B6%89%E8%B4%A9%E5%8D%96%E4%BA%BA%E5%8F%A3%E5%9C%A8%E8%8F%B2%E8%A2%AB%E6%8D%95) — 1047万
 
 ### 小红书
 
