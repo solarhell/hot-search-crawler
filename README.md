@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-03 09:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-03 10:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [建议不要一直穿同一双鞋](https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E4%B8%8D%E8%A6%81%E4%B8%80%E7%9B%B4%E7%A9%BF%E5%90%8C%E4%B8%80%E5%8F%8C%E9%9E%8B) — 118.9万 · 新
-2. [山西管牛奶叫法把东北人整不会了](https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E7%AE%A1%E7%89%9B%E5%A5%B6%E5%8F%AB%E6%B3%95%E6%8A%8A%E4%B8%9C%E5%8C%97%E4%BA%BA%E6%95%B4%E4%B8%8D%E4%BC%9A%E4%BA%86) — 115.3万 · 新
-3. [华为6万员工工资升一等](https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89) — 110.5万 · 热
-4. [探访海南热带雨林国家公园](https://s.weibo.com/weibo?q=%23%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%23) — 100.3万
-5. [许飞厉娜告密门时间线](https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E9%97%A8%E6%97%B6%E9%97%B4%E7%BA%BF) — 98.4万 · 新
-6. [中国篮球协会声明](https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%AF%AE%E7%90%83%E5%8D%8F%E4%BC%9A%E5%A3%B0%E6%98%8E) — 91.6万 · 新
-7. [iPhone20外观设计爆料](https://s.weibo.com/weibo?q=iPhone20%E5%A4%96%E8%A7%82%E8%AE%BE%E8%AE%A1%E7%88%86%E6%96%99) — 80.9万 · 新
-8. [张雪峰公司现状曝光](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89%23) — 80.1万 · 热
-9. [青稚知道自己叫肥波了](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E5%8F%AB%E8%82%A5%E6%B3%A2%E4%BA%86%23) — 68.4万 · 新
-10. [DeepSeek交出国产芯片最需要的命脉](https://s.weibo.com/weibo?q=DeepSeek%E4%BA%A4%E5%87%BA%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E6%9C%80%E9%9C%80%E8%A6%81%E7%9A%84%E5%91%BD%E8%84%89) — 68.2万 · 新
+1. [iOS输入法 文字恐怖谷](https://s.weibo.com/weibo?q=iOS%E8%BE%93%E5%85%A5%E6%B3%95+%E6%96%87%E5%AD%97%E6%81%90%E6%80%96%E8%B0%B7) — 154.8万 · 新
+2. [建议不要一直穿同一双鞋](https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E4%B8%8D%E8%A6%81%E4%B8%80%E7%9B%B4%E7%A9%BF%E5%90%8C%E4%B8%80%E5%8F%8C%E9%9E%8B) — 118.9万 · 新
+3. [山西管牛奶叫法把东北人整不会了](https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E7%AE%A1%E7%89%9B%E5%A5%B6%E5%8F%AB%E6%B3%95%E6%8A%8A%E4%B8%9C%E5%8C%97%E4%BA%BA%E6%95%B4%E4%B8%8D%E4%BC%9A%E4%BA%86) — 115.3万 · 新
+4. [华为6万员工工资升一等](https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89) — 110.5万 · 热
+5. [探访海南热带雨林国家公园](https://s.weibo.com/weibo?q=%23%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%23) — 100.3万
+6. [许飞厉娜告密门时间线](https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E9%97%A8%E6%97%B6%E9%97%B4%E7%BA%BF) — 98.4万 · 新
+7. [中国篮球协会声明](https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%AF%AE%E7%90%83%E5%8D%8F%E4%BC%9A%E5%A3%B0%E6%98%8E) — 91.6万 · 新
+8. [iPhone20外观设计爆料](https://s.weibo.com/weibo?q=iPhone20%E5%A4%96%E8%A7%82%E8%AE%BE%E8%AE%A1%E7%88%86%E6%96%99) — 80.9万 · 新
+9. [张雪峰公司现状曝光](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89%23) — 80.1万 · 热
+10. [我国成功发射空间试验器组合体](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E7%A9%BA%E9%97%B4%E8%AF%95%E9%AA%8C%E5%99%A8%E7%BB%84%E5%90%88%E4%BD%93%23) — 74.6万 · 新
 
 ### 抖音
 
 1. [东部战区就东海战备巡航发声](https://www.douyin.com/search/%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E5%B0%B1%E4%B8%9C%E6%B5%B7%E6%88%98%E5%A4%87%E5%B7%A1%E8%88%AA%E5%8F%91%E5%A3%B0) — 1211.3万
 2. [巴萨2:1马竞](https://www.douyin.com/search/%E5%B7%B4%E8%90%A82:1%E9%A9%AC%E7%AB%9E) — 1190.6万
 3. [中国首次迈入极高人类发展水平](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3) — 1177.8万
-4. [纽卡斯尔联2:1击败曼联](https://www.douyin.com/search/%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%942:1%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94) — 1164.9万
-5. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 1144.3万
-6. [王楚钦2:1费利克斯勒布伦](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E8%B4%B9%E5%88%A9%E5%85%8B%E6%96%AF%E5%8B%92%E5%B8%83%E4%BC%A6) — 1136.3万
-7. [巴萨马竞对决悬念拉满了](https://www.douyin.com/search/%E5%B7%B4%E8%90%A8%E9%A9%AC%E7%AB%9E%E5%AF%B9%E5%86%B3%E6%82%AC%E5%BF%B5%E6%8B%89%E6%BB%A1%E4%BA%86) — 1134.7万
-8. [秋冬高级感出片穿搭](https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E9%AB%98%E7%BA%A7%E6%84%9F%E5%87%BA%E7%89%87%E7%A9%BF%E6%90%AD) — 1088.3万
-9. [湖南省委原书记沈晓明被查](https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5) — 1080.7万
-10. [最强厄尔尼诺12月达最强水平](https://www.douyin.com/search/%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA12%E6%9C%88%E8%BE%BE%E6%9C%80%E5%BC%BA%E6%B0%B4%E5%B9%B3) — 1061.1万
+4. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 1166.2万
+5. [纽卡斯尔联2:1击败曼联](https://www.douyin.com/search/%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%942:1%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94) — 1164.9万
+6. [我国成功发射空间试验器组合体](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E7%A9%BA%E9%97%B4%E8%AF%95%E9%AA%8C%E5%99%A8%E7%BB%84%E5%90%88%E4%BD%93) — 1158.2万
+7. [王楚钦2:1费利克斯勒布伦](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E8%B4%B9%E5%88%A9%E5%85%8B%E6%96%AF%E5%8B%92%E5%B8%83%E4%BC%A6) — 1136.3万
+8. [巴萨马竞对决悬念拉满了](https://www.douyin.com/search/%E5%B7%B4%E8%90%A8%E9%A9%AC%E7%AB%9E%E5%AF%B9%E5%86%B3%E6%82%AC%E5%BF%B5%E6%8B%89%E6%BB%A1%E4%BA%86) — 1134.7万
+9. [秋冬高级感出片穿搭](https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E9%AB%98%E7%BA%A7%E6%84%9F%E5%87%BA%E7%89%87%E7%A9%BF%E6%90%AD) — 1088.3万
+10. [湖南省委原书记沈晓明被查](https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5) — 1080.7万
 
 ### 小红书
 
