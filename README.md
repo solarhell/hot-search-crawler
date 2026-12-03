@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-03 19:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-03 20:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -20,11 +20,11 @@
 3. [多发一个月工资不敢贪](https://s.weibo.com/weibo?q=%E5%A4%9A%E5%8F%91%E4%B8%80%E4%B8%AA%E6%9C%88%E5%B7%A5%E8%B5%84%E4%B8%8D%E6%95%A2%E8%B4%AA) — 182.4万 · 新
 4. [中千万大奖瞒妻子12年男子称消耗完了](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%8D%83%E4%B8%87%E5%A4%A7%E5%A5%96%E7%9E%92%E5%A6%BB%E5%AD%9012%E5%B9%B4%E7%94%B7%E5%AD%90%E7%A7%B0%E6%B6%88%E8%80%97%E5%AE%8C%E4%BA%86%23) — 165.7万 · 新
 5. [iOS输入法 文字恐怖谷](https://s.weibo.com/weibo?q=iOS%E8%BE%93%E5%85%A5%E6%B3%95+%E6%96%87%E5%AD%97%E6%81%90%E6%80%96%E8%B0%B7) — 154.8万 · 新
-6. [建议不要一直穿同一双鞋](https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E4%B8%8D%E8%A6%81%E4%B8%80%E7%9B%B4%E7%A9%BF%E5%90%8C%E4%B8%80%E5%8F%8C%E9%9E%8B) — 118.9万 · 新
-7. [读懂中国必须读懂中国式现代化](https://s.weibo.com/weibo?q=%23%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%BC%8F%E7%8E%B0%E4%BB%A3%E5%8C%96%23) — 118.1万
-8. [承重800公斤电梯被1.5吨景观石压沉](https://s.weibo.com/weibo?q=%23%E6%89%BF%E9%87%8D800%E5%85%AC%E6%96%A4%E7%94%B5%E6%A2%AF%E8%A2%AB1.5%E5%90%A8%E6%99%AF%E8%A7%82%E7%9F%B3%E5%8E%8B%E6%B2%89%23) — 117.5万 · 新
-9. [山西管牛奶叫法把东北人整不会了](https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E7%AE%A1%E7%89%9B%E5%A5%B6%E5%8F%AB%E6%B3%95%E6%8A%8A%E4%B8%9C%E5%8C%97%E4%BA%BA%E6%95%B4%E4%B8%8D%E4%BC%9A%E4%BA%86) — 115.3万 · 新
-10. [华为6万员工工资升一等](https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89) — 110.5万 · 热
+6. [那威去世](https://s.weibo.com/weibo?q=%23%E9%82%A3%E5%A8%81%E5%8E%BB%E4%B8%96%23) — 119.4万 · 新
+7. [建议不要一直穿同一双鞋](https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E4%B8%8D%E8%A6%81%E4%B8%80%E7%9B%B4%E7%A9%BF%E5%90%8C%E4%B8%80%E5%8F%8C%E9%9E%8B) — 118.9万 · 新
+8. [读懂中国必须读懂中国式现代化](https://s.weibo.com/weibo?q=%23%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%BC%8F%E7%8E%B0%E4%BB%A3%E5%8C%96%23) — 118.1万
+9. [承重800公斤电梯被1.5吨景观石压沉](https://s.weibo.com/weibo?q=%23%E6%89%BF%E9%87%8D800%E5%85%AC%E6%96%A4%E7%94%B5%E6%A2%AF%E8%A2%AB1.5%E5%90%A8%E6%99%AF%E8%A7%82%E7%9F%B3%E5%8E%8B%E6%B2%89%23) — 117.5万 · 新
+10. [山西管牛奶叫法把东北人整不会了](https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E7%AE%A1%E7%89%9B%E5%A5%B6%E5%8F%AB%E6%B3%95%E6%8A%8A%E4%B8%9C%E5%8C%97%E4%BA%BA%E6%95%B4%E4%B8%8D%E4%BC%9A%E4%BA%86) — 115.3万 · 新
 
 ### 抖音
 
@@ -32,9 +32,9 @@
 2. [巴萨2:1马竞](https://www.douyin.com/search/%E5%B7%B4%E8%90%A82:1%E9%A9%AC%E7%AB%9E) — 1190.6万
 3. [中国首次迈入极高人类发展水平](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3) — 1177.8万
 4. [航母“三件套”抵达佛山](https://www.douyin.com/search/%E8%88%AA%E6%AF%8D%E2%80%9C%E4%B8%89%E4%BB%B6%E5%A5%97%E2%80%9D%E6%8A%B5%E8%BE%BE%E4%BD%9B%E5%B1%B1) — 1175.4万
-5. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 1166.2万
-6. [纽卡斯尔联2:1击败曼联](https://www.douyin.com/search/%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%942:1%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94) — 1164.9万
-7. [金正恩参观天津港](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E6%B8%AF) — 1164.2万
+5. [金正恩参观天津港](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E6%B8%AF) — 1173万
+6. [为这口中国味道打call](https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call) — 1166.2万
+7. [纽卡斯尔联2:1击败曼联](https://www.douyin.com/search/%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%942:1%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94) — 1164.9万
 8. [76人119:103战胜掘金](https://www.douyin.com/search/76%E4%BA%BA119:103%E6%88%98%E8%83%9C%E6%8E%98%E9%87%91) — 1162.9万
 9. [我国成功发射空间试验器组合体](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E7%A9%BA%E9%97%B4%E8%AF%95%E9%AA%8C%E5%99%A8%E7%BB%84%E5%90%88%E4%BD%93) — 1158.2万
 10. [金正恩参访天津后启程回国](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%AE%BF%E5%A4%A9%E6%B4%A5%E5%90%8E%E5%90%AF%E7%A8%8B%E5%9B%9E%E5%9B%BD) — 1138.9万
