@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-04T20:24:22.833983829+08:00",
+  "updated_at": "2026-12-04T21:24:31.685491232+08:00",
   "boards": [
     {
       "platform": "weibo",
@@ -27,6 +27,16 @@
           "first_seen": "2026-12-04T10:24:23.814520063+08:00",
           "last_seen": "2026-12-04T12:24:22.202592651+08:00",
           "appearances": 3
+        },
+        {
+          "title": "小林制药毒保健品已致数百人死亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23",
+          "hot": 1290813,
+          "tag": "新",
+          "best_rank": 1,
+          "first_seen": "2026-12-04T20:24:19.627363312+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 2
         },
         {
           "title": "蔡天凤案宣判",
@@ -105,8 +115,8 @@
           "tag": "新",
           "best_rank": 1,
           "first_seen": "2026-12-04T17:24:23.097984222+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 4
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 5
         },
         {
           "title": "男子凌晨赤裸上身躺在小区后离世",
@@ -185,6 +195,16 @@
           "best_rank": 2,
           "first_seen": "2026-12-04T13:24:22.017261846+08:00",
           "last_seen": "2026-12-04T13:24:22.017261846+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "一诺回应休息",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%AF%BA%E5%9B%9E%E5%BA%94%E4%BC%91%E6%81%AF%23",
+          "hot": 861881,
+          "tag": "新",
+          "best_rank": 2,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
           "appearances": 1
         },
         {
@@ -267,16 +287,6 @@
           "appearances": 1
         },
         {
-          "title": "小林制药毒保健品已致数百人死亡",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23",
-          "hot": 800119,
-          "tag": "新",
-          "best_rank": 2,
-          "first_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 1
-        },
-        {
           "title": "良法善治",
           "url": "https://s.weibo.com/weibo?q=%23%E8%89%AF%E6%B3%95%E5%96%84%E6%B2%BB%23",
           "hot": 787086,
@@ -353,8 +363,8 @@
           "tag": "新",
           "best_rank": 3,
           "first_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 2
         },
         {
           "title": "许飞重提王牌事件",
@@ -517,6 +527,16 @@
           "appearances": 4
         },
         {
+          "title": "发明这样吃苹果的简直天才",
+          "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E6%98%8E%E8%BF%99%E6%A0%B7%E5%90%83%E8%8B%B9%E6%9E%9C%E7%9A%84%E7%AE%80%E7%9B%B4%E5%A4%A9%E6%89%8D",
+          "hot": 586965,
+          "tag": "新",
+          "best_rank": 4,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 1
+        },
+        {
           "title": "张云龙提醒虞书欣讲话注意",
           "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BA%91%E9%BE%99%E6%8F%90%E9%86%92%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%AE%B2%E8%AF%9D%E6%B3%A8%E6%84%8F%23",
           "hot": 583948,
@@ -533,8 +553,8 @@
           "tag": "新",
           "best_rank": 4,
           "first_seen": "2026-12-04T18:24:22.340172724+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 4
         },
         {
           "title": "古代女子裙子拖地天天洗吗",
@@ -545,6 +565,16 @@
           "first_seen": "2026-12-04T11:24:22.576979659+08:00",
           "last_seen": "2026-12-04T14:24:21.621055369+08:00",
           "appearances": 4
+        },
+        {
+          "title": "加油加满和加200元有什么区别",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8A%A0%E6%B2%B9%E5%8A%A0%E6%BB%A1%E5%92%8C%E5%8A%A0200%E5%85%83%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB%23",
+          "hot": 552875,
+          "tag": "新",
+          "best_rank": 5,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 1
         },
         {
           "title": "Viper EDG",
@@ -701,8 +731,8 @@
           "tag": "新",
           "best_rank": 7,
           "first_seen": "2026-12-04T19:17:25.61396961+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 3
         },
         {
           "title": "马天宇跟张萌爸爸聊起来了",
@@ -820,8 +850,8 @@
           "tag": "新",
           "best_rank": 9,
           "first_seen": "2026-12-04T17:24:23.097984222+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 4
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 5
         },
         {
           "title": "蔡天凤丈夫听闻判决嚎哭",
@@ -840,8 +870,8 @@
           "tag": "新",
           "best_rank": 8,
           "first_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 2
         },
         {
           "title": "娜扎这一段比AI还美",
@@ -890,8 +920,8 @@
           "tag": "新",
           "best_rank": 9,
           "first_seen": "2026-12-04T17:24:23.097984222+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 4
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 5
         },
         {
           "title": "GTA6被曝涉台错误标识后仍未修改",
@@ -1039,8 +1069,8 @@
           "tag": "新",
           "best_rank": 11,
           "first_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 2
         },
         {
           "title": "BLG官宣Viper离队",
@@ -1068,8 +1098,8 @@
           "tag": "新",
           "best_rank": 12,
           "first_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 2
         },
         {
           "title": "金价翻盘了",
@@ -1229,6 +1259,16 @@
           "appearances": 1
         },
         {
+          "title": "BLGbin和左手来看汪苏泷演唱会",
+          "url": "https://s.weibo.com/weibo?q=%23BLGbin%E5%92%8C%E5%B7%A6%E6%89%8B%E6%9D%A5%E7%9C%8B%E6%B1%AA%E8%8B%8F%E6%B3%B7%E6%BC%94%E5%94%B1%E4%BC%9A%23",
+          "hot": 259249,
+          "tag": "新",
+          "best_rank": 7,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 1
+        },
+        {
           "title": "蔡天凤案邝家父子3人判终身监禁",
           "url": "https://s.weibo.com/weibo?q=%23%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E9%82%9D%E5%AE%B6%E7%88%B6%E5%AD%903%E4%BA%BA%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81%23",
           "hot": 257731,
@@ -1264,8 +1304,8 @@
           "hot": 252291,
           "best_rank": 15,
           "first_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 2
         },
         {
           "title": "中国被盗文物被索回",
@@ -1383,6 +1423,36 @@
           "appearances": 7
         },
         {
+          "title": "张佳宁高龄产妇",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BD%B3%E5%AE%81%E9%AB%98%E9%BE%84%E4%BA%A7%E5%A6%87%23",
+          "hot": 212241,
+          "tag": "新",
+          "best_rank": 12,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "妻子转卖亡夫4盒止痛药获刑6个月",
+          "url": "https://s.weibo.com/weibo?q=%E5%A6%BB%E5%AD%90%E8%BD%AC%E5%8D%96%E4%BA%A1%E5%A4%AB4%E7%9B%92%E6%AD%A2%E7%97%9B%E8%8D%AF%E8%8E%B7%E5%88%916%E4%B8%AA%E6%9C%88",
+          "hot": 200924,
+          "tag": "新",
+          "best_rank": 14,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "白小纯青稚已和好",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E5%B7%B2%E5%92%8C%E5%A5%BD",
+          "hot": 195045,
+          "tag": "新",
+          "best_rank": 15,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 1
+        },
+        {
           "title": "公钰涵起诉李明德索赔5万",
           "url": "https://s.weibo.com/weibo?q=%E5%85%AC%E9%92%B0%E6%B6%B5%E8%B5%B7%E8%AF%89%E6%9D%8E%E6%98%8E%E5%BE%B7%E7%B4%A2%E8%B5%945%E4%B8%87",
           "hot": 193114,
@@ -1390,6 +1460,26 @@
           "best_rank": 20,
           "first_seen": "2026-12-04T11:24:22.576979659+08:00",
           "last_seen": "2026-12-04T11:24:22.576979659+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "黄仁勋听证会揭了国会山的老底",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E6%8F%AD%E4%BA%86%E5%9B%BD%E4%BC%9A%E5%B1%B1%E7%9A%84%E8%80%81%E5%BA%95%23",
+          "hot": 185487,
+          "tag": "新",
+          "best_rank": 19,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "黄仁勋听证会压力大",
+          "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E5%8E%8B%E5%8A%9B%E5%A4%A7",
+          "hot": 183720,
+          "tag": "新",
+          "best_rank": 20,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
           "appearances": 1
         },
         {
@@ -1574,8 +1664,8 @@
           "hot": 12107373,
           "best_rank": 1,
           "first_seen": "2026-12-04T11:24:22.576979659+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 10
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 11
         },
         {
           "title": "一汽大众宝来停产停售",
@@ -1583,8 +1673,8 @@
           "hot": 12099029,
           "best_rank": 1,
           "first_seen": "2026-12-04T11:24:22.576979659+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 10
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 11
         },
         {
           "title": "见到真的乌鸦喝水了",
@@ -1628,8 +1718,8 @@
           "hot": 11616745,
           "best_rank": 1,
           "first_seen": "2026-12-04T18:24:22.340172724+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 4
         },
         {
           "title": "了不起的中餐正在被世界看见",
@@ -1641,13 +1731,31 @@
           "appearances": 5
         },
         {
+          "title": "美国11月非农就业报告今晚公布",
+          "url": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E5%B0%B1%E4%B8%9A%E6%8A%A5%E5%91%8A%E4%BB%8A%E6%99%9A%E5%85%AC%E5%B8%83",
+          "hot": 11203035,
+          "best_rank": 1,
+          "first_seen": "2026-12-04T20:24:19.627363312+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 2
+        },
+        {
           "title": "阿尔山冬日不冻河奇景",
           "url": "https://www.douyin.com/search/%E9%98%BF%E5%B0%94%E5%B1%B1%E5%86%AC%E6%97%A5%E4%B8%8D%E5%86%BB%E6%B2%B3%E5%A5%87%E6%99%AF",
           "hot": 11187052,
           "best_rank": 4,
           "first_seen": "2026-12-04T11:24:22.576979659+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 10
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 11
+        },
+        {
+          "title": "金铲铲棱彩音乐盛典阵容攻略",
+          "url": "https://www.douyin.com/search/%E9%87%91%E9%93%B2%E9%93%B2%E6%A3%B1%E5%BD%A9%E9%9F%B3%E4%B9%90%E7%9B%9B%E5%85%B8%E9%98%B5%E5%AE%B9%E6%94%BB%E7%95%A5",
+          "hot": 11163271,
+          "best_rank": 2,
+          "first_seen": "2026-12-04T15:24:25.906571944+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 7
         },
         {
           "title": "中餐申遗背后的多重文化内核",
@@ -1659,31 +1767,22 @@
           "appearances": 5
         },
         {
-          "title": "美国11月非农就业报告今晚公布",
-          "url": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E5%B0%B1%E4%B8%9A%E6%8A%A5%E5%91%8A%E4%BB%8A%E6%99%9A%E5%85%AC%E5%B8%83",
-          "hot": 11141642,
-          "best_rank": 2,
-          "first_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 1
-        },
-        {
           "title": "勇毅前行开新局",
           "url": "https://www.douyin.com/search/%E5%8B%87%E6%AF%85%E5%89%8D%E8%A1%8C%E5%BC%80%E6%96%B0%E5%B1%80",
           "hot": 11101812,
           "best_rank": 3,
           "first_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 2
         },
         {
-          "title": "金铲铲棱彩音乐盛典阵容攻略",
-          "url": "https://www.douyin.com/search/%E9%87%91%E9%93%B2%E9%93%B2%E6%A3%B1%E5%BD%A9%E9%9F%B3%E4%B9%90%E7%9B%9B%E5%85%B8%E9%98%B5%E5%AE%B9%E6%94%BB%E7%95%A5",
-          "hot": 11097904,
+          "title": "当我2026年还坚持古早审美",
+          "url": "https://www.douyin.com/search/%E5%BD%93%E6%88%912026%E5%B9%B4%E8%BF%98%E5%9D%9A%E6%8C%81%E5%8F%A4%E6%97%A9%E5%AE%A1%E7%BE%8E",
+          "hot": 11071397,
           "best_rank": 4,
-          "first_seen": "2026-12-04T15:24:25.906571944+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 6
+          "first_seen": "2026-12-04T17:24:23.097984222+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 5
         },
         {
           "title": "德国外长瓦德富尔将访华",
@@ -1722,15 +1821,6 @@
           "appearances": 1
         },
         {
-          "title": "当我2026年还坚持古早审美",
-          "url": "https://www.douyin.com/search/%E5%BD%93%E6%88%912026%E5%B9%B4%E8%BF%98%E5%9D%9A%E6%8C%81%E5%8F%A4%E6%97%A9%E5%AE%A1%E7%BE%8E",
-          "hot": 10517469,
-          "best_rank": 5,
-          "first_seen": "2026-12-04T17:24:23.097984222+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 4
-        },
-        {
           "title": "骑士大胜公牛结束4连败",
           "url": "https://www.douyin.com/search/%E9%AA%91%E5%A3%AB%E5%A4%A7%E8%83%9C%E5%85%AC%E7%89%9B%E7%BB%93%E6%9D%9F4%E8%BF%9E%E8%B4%A5",
           "hot": 10496791,
@@ -1763,8 +1853,17 @@
           "hot": 10326709,
           "best_rank": 6,
           "first_seen": "2026-12-04T13:24:22.017261846+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 8
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 9
+        },
+        {
+          "title": "紫荆花盛开乐器合奏挑战",
+          "url": "https://www.douyin.com/search/%E7%B4%AB%E8%8D%86%E8%8A%B1%E7%9B%9B%E5%BC%80%E4%B9%90%E5%99%A8%E5%90%88%E5%A5%8F%E6%8C%91%E6%88%98",
+          "hot": 10322955,
+          "best_rank": 5,
+          "first_seen": "2026-12-04T18:24:22.340172724+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 4
         },
         {
           "title": "张雨霏0.02秒之差错失领奖台",
@@ -1848,6 +1947,15 @@
           "appearances": 6
         },
         {
+          "title": "最强厄尔尼诺预计持续至明年3月",
+          "url": "https://www.douyin.com/search/%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E9%A2%84%E8%AE%A1%E6%8C%81%E7%BB%AD%E8%87%B3%E6%98%8E%E5%B9%B43%E6%9C%88",
+          "hot": 9208985,
+          "best_rank": 7,
+          "first_seen": "2026-12-04T11:24:22.576979659+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 7
+        },
+        {
           "title": "洛克王国S6爆料",
           "url": "https://www.douyin.com/search/%E6%B4%9B%E5%85%8B%E7%8E%8B%E5%9B%BDS6%E7%88%86%E6%96%99",
           "hot": 9186105,
@@ -1855,15 +1963,6 @@
           "first_seen": "2026-12-04T04:24:32.053445966+08:00",
           "last_seen": "2026-12-04T04:24:32.053445966+08:00",
           "appearances": 1
-        },
-        {
-          "title": "紫荆花盛开乐器合奏挑战",
-          "url": "https://www.douyin.com/search/%E7%B4%AB%E8%8D%86%E8%8A%B1%E7%9B%9B%E5%BC%80%E4%B9%90%E5%99%A8%E5%90%88%E5%A5%8F%E6%8C%91%E6%88%98",
-          "hot": 9176977,
-          "best_rank": 9,
-          "first_seen": "2026-12-04T18:24:22.340172724+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 3
         },
         {
           "title": "张展硕破男子400自世界纪录",
@@ -1875,13 +1974,13 @@
           "appearances": 20
         },
         {
-          "title": "最强厄尔尼诺预计持续至明年3月",
-          "url": "https://www.douyin.com/search/%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E9%A2%84%E8%AE%A1%E6%8C%81%E7%BB%AD%E8%87%B3%E6%98%8E%E5%B9%B43%E6%9C%88",
-          "hot": 9152772,
-          "best_rank": 8,
-          "first_seen": "2026-12-04T11:24:22.576979659+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 6
+          "title": "石宇奇羽超联赛复出开门红",
+          "url": "https://www.douyin.com/search/%E7%9F%B3%E5%AE%87%E5%A5%87%E7%BE%BD%E8%B6%85%E8%81%94%E8%B5%9B%E5%A4%8D%E5%87%BA%E5%BC%80%E9%97%A8%E7%BA%A2",
+          "hot": 9150297,
+          "best_rank": 10,
+          "first_seen": "2026-12-04T15:24:25.906571944+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 3
         },
         {
           "title": "CF百分大战之夜看爽了",
@@ -1891,6 +1990,24 @@
           "first_seen": "2026-12-04T16:24:22.461577077+08:00",
           "last_seen": "2026-12-04T19:17:25.61396961+08:00",
           "appearances": 4
+        },
+        {
+          "title": "蔡天凤案3人被判终身监禁",
+          "url": "https://www.douyin.com/search/%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%883%E4%BA%BA%E8%A2%AB%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81",
+          "hot": 9144250,
+          "best_rank": 9,
+          "first_seen": "2026-12-04T14:24:21.621055369+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 8
+        },
+        {
+          "title": "王力宏温州演唱会",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%B8%A9%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hot": 9141499,
+          "best_rank": 12,
+          "first_seen": "2026-12-04T19:17:25.61396961+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 3
         },
         {
           "title": "知名主持人那威去世 年仅58岁",
@@ -1929,22 +2046,13 @@
           "appearances": 1
         },
         {
-          "title": "蔡天凤案3人被判终身监禁",
-          "url": "https://www.douyin.com/search/%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%883%E4%BA%BA%E8%A2%AB%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81",
-          "hot": 9103402,
-          "best_rank": 9,
-          "first_seen": "2026-12-04T14:24:21.621055369+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 7
-        },
-        {
-          "title": "王力宏温州演唱会",
-          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%B8%A9%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "hot": 9084828,
-          "best_rank": 12,
-          "first_seen": "2026-12-04T19:17:25.61396961+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 2
+          "title": "赛考斯入驻抖音",
+          "url": "https://www.douyin.com/search/%E8%B5%9B%E8%80%83%E6%96%AF%E5%85%A5%E9%A9%BB%E6%8A%96%E9%9F%B3",
+          "hot": 8986419,
+          "best_rank": 14,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 1
         },
         {
           "title": "魔方工作室16周年",
@@ -1967,20 +2075,11 @@
         {
           "title": "冷脸萌世伊摇挑战",
           "url": "https://www.douyin.com/search/%E5%86%B7%E8%84%B8%E8%90%8C%E4%B8%96%E4%BC%8A%E6%91%87%E6%8C%91%E6%88%98",
-          "hot": 8939421,
+          "hot": 8945054,
           "best_rank": 14,
           "first_seen": "2026-12-04T18:24:22.340172724+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 3
-        },
-        {
-          "title": "石宇奇羽超联赛复出开门红",
-          "url": "https://www.douyin.com/search/%E7%9F%B3%E5%AE%87%E5%A5%87%E7%BE%BD%E8%B6%85%E8%81%94%E8%B5%9B%E5%A4%8D%E5%87%BA%E5%BC%80%E9%97%A8%E7%BA%A2",
-          "hot": 8934488,
-          "best_rank": 12,
-          "first_seen": "2026-12-04T15:24:25.906571944+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 4
         },
         {
           "title": "一人之下最新话黑管身份揭晓",
@@ -2001,13 +2100,31 @@
           "appearances": 1
         },
         {
+          "title": "熬过星期五生龙又活虎",
+          "url": "https://www.douyin.com/search/%E7%86%AC%E8%BF%87%E6%98%9F%E6%9C%9F%E4%BA%94%E7%94%9F%E9%BE%99%E5%8F%88%E6%B4%BB%E8%99%8E",
+          "hot": 8916842,
+          "best_rank": 16,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "一条视频速通英语四六级",
+          "url": "https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E9%80%9F%E9%80%9A%E8%8B%B1%E8%AF%AD%E5%9B%9B%E5%85%AD%E7%BA%A7",
+          "hot": 8916795,
+          "best_rank": 17,
+          "first_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 1
+        },
+        {
           "title": "也是看到小鸡跳团舞了",
           "url": "https://www.douyin.com/search/%E4%B9%9F%E6%98%AF%E7%9C%8B%E5%88%B0%E5%B0%8F%E9%B8%A1%E8%B7%B3%E5%9B%A2%E8%88%9E%E4%BA%86",
           "hot": 8876571,
           "best_rank": 14,
           "first_seen": "2026-12-04T15:24:25.906571944+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 6
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 7
         },
         {
           "title": "星布谷地开服攻略",
@@ -2015,8 +2132,8 @@
           "hot": 8835021,
           "best_rank": 18,
           "first_seen": "2026-12-04T13:24:22.017261846+08:00",
-          "last_seen": "2026-12-04T20:24:19.627363312+08:00",
-          "appearances": 8
+          "last_seen": "2026-12-04T21:24:29.861650232+08:00",
+          "appearances": 9
         },
         {
           "title": "这口烟火气想安利给全世界",
