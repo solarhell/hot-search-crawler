@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-04 22:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-04 23:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -29,15 +29,15 @@
 ### 抖音
 
 1. [王楚钦3:0郭勇](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A63:0%E9%83%AD%E5%8B%87) — 1229.2万
-2. [科学修仙秘诀涨粉20万](https://www.douyin.com/search/%E7%A7%91%E5%AD%A6%E4%BF%AE%E4%BB%99%E7%A7%98%E8%AF%80%E6%B6%A8%E7%B2%8920%E4%B8%87) — 1214万
-3. [我国海洋油气实现逆势稳增](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%B5%B7%E6%B4%8B%E6%B2%B9%E6%B0%94%E5%AE%9E%E7%8E%B0%E9%80%86%E5%8A%BF%E7%A8%B3%E5%A2%9E) — 1213.3万
-4. [玩这项目像钻进滚筒洗衣机](https://www.douyin.com/search/%E7%8E%A9%E8%BF%99%E9%A1%B9%E7%9B%AE%E5%83%8F%E9%92%BB%E8%BF%9B%E6%BB%9A%E7%AD%92%E6%B4%97%E8%A1%A3%E6%9C%BA) — 1211.2万
-5. [唐钱婷获短池世锦赛中国队首金](https://www.douyin.com/search/%E5%94%90%E9%92%B1%E5%A9%B7%E8%8E%B7%E7%9F%AD%E6%B1%A0%E4%B8%96%E9%94%A6%E8%B5%9B%E4%B8%AD%E5%9B%BD%E9%98%9F%E9%A6%96%E9%87%91) — 1211.1万
-6. [张安达6:1赵心童](https://www.douyin.com/search/%E5%BC%A0%E5%AE%89%E8%BE%BE6:1%E8%B5%B5%E5%BF%83%E7%AB%A5) — 1210.9万
-7. [克莱升至NBA历史三分榜第三](https://www.douyin.com/search/%E5%85%8B%E8%8E%B1%E5%8D%87%E8%87%B3NBA%E5%8E%86%E5%8F%B2%E4%B8%89%E5%88%86%E6%A6%9C%E7%AC%AC%E4%B8%89) — 1210.7万
-8. [一汽大众宝来停产停售](https://www.douyin.com/search/%E4%B8%80%E6%B1%BD%E5%A4%A7%E4%BC%97%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE) — 1209.9万
-9. [见到真的乌鸦喝水了](https://www.douyin.com/search/%E8%A7%81%E5%88%B0%E7%9C%9F%E7%9A%84%E4%B9%8C%E9%B8%A6%E5%96%9D%E6%B0%B4%E4%BA%86) — 1207万
-10. [哈尔滨真面包树让麻雀吃上自助](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%9C%9F%E9%9D%A2%E5%8C%85%E6%A0%91%E8%AE%A9%E9%BA%BB%E9%9B%80%E5%90%83%E4%B8%8A%E8%87%AA%E5%8A%A9) — 1206.8万
+2. [特斯拉FSD面向中国大陆开放](https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%9D%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%BC%80%E6%94%BE) — 1216.6万
+3. [科学修仙秘诀涨粉20万](https://www.douyin.com/search/%E7%A7%91%E5%AD%A6%E4%BF%AE%E4%BB%99%E7%A7%98%E8%AF%80%E6%B6%A8%E7%B2%8920%E4%B8%87) — 1214万
+4. [我国海洋油气实现逆势稳增](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%B5%B7%E6%B4%8B%E6%B2%B9%E6%B0%94%E5%AE%9E%E7%8E%B0%E9%80%86%E5%8A%BF%E7%A8%B3%E5%A2%9E) — 1213.3万
+5. [玩这项目像钻进滚筒洗衣机](https://www.douyin.com/search/%E7%8E%A9%E8%BF%99%E9%A1%B9%E7%9B%AE%E5%83%8F%E9%92%BB%E8%BF%9B%E6%BB%9A%E7%AD%92%E6%B4%97%E8%A1%A3%E6%9C%BA) — 1211.2万
+6. [唐钱婷获短池世锦赛中国队首金](https://www.douyin.com/search/%E5%94%90%E9%92%B1%E5%A9%B7%E8%8E%B7%E7%9F%AD%E6%B1%A0%E4%B8%96%E9%94%A6%E8%B5%9B%E4%B8%AD%E5%9B%BD%E9%98%9F%E9%A6%96%E9%87%91) — 1211.1万
+7. [张安达6:1赵心童](https://www.douyin.com/search/%E5%BC%A0%E5%AE%89%E8%BE%BE6:1%E8%B5%B5%E5%BF%83%E7%AB%A5) — 1210.9万
+8. [克莱升至NBA历史三分榜第三](https://www.douyin.com/search/%E5%85%8B%E8%8E%B1%E5%8D%87%E8%87%B3NBA%E5%8E%86%E5%8F%B2%E4%B8%89%E5%88%86%E6%A6%9C%E7%AC%AC%E4%B8%89) — 1210.7万
+9. [一汽大众宝来停产停售](https://www.douyin.com/search/%E4%B8%80%E6%B1%BD%E5%A4%A7%E4%BC%97%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE) — 1209.9万
+10. [见到真的乌鸦喝水了](https://www.douyin.com/search/%E8%A7%81%E5%88%B0%E7%9C%9F%E7%9A%84%E4%B9%8C%E9%B8%A6%E5%96%9D%E6%B0%B4%E4%BA%86) — 1207万
 
 ### 小红书
 
