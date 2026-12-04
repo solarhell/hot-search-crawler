@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-04 09:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-04 10:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -21,10 +21,10 @@
 4. [顾居居晒青稚白小纯夏决数据](https://s.weibo.com/weibo?q=%E9%A1%BE%E5%B1%85%E5%B1%85%E6%99%92%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%8F%E5%86%B3%E6%95%B0%E6%8D%AE) — 94.7万 · 新
 5. [红楼梦的小戏骨们就这样暴力长开](https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%A5%BC%E6%A2%A6%E7%9A%84%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%23) — 82.4万 · 新
 6. [2026网络执法成效主题宣传](https://s.weibo.com/weibo?q=%232026%E7%BD%91%E7%BB%9C%E6%89%A7%E6%B3%95%E6%88%90%E6%95%88%E4%B8%BB%E9%A2%98%E5%AE%A3%E4%BC%A0%23) — 82.2万
-7. [后会友期 变质](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E5%8F%98%E8%B4%A8) — 68.1万 · 综艺
-8. [全球女运动员收入榜公布](https://s.weibo.com/weibo?q=%23%E5%85%A8%E7%90%83%E5%A5%B3%E8%BF%90%E5%8A%A8%E5%91%98%E6%94%B6%E5%85%A5%E6%A6%9C%E5%85%AC%E5%B8%83%23) — 67.1万 · 新
-9. [七成小林制药受害者肾功能难恢复](https://s.weibo.com/weibo?q=%23%E4%B8%83%E6%88%90%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E5%8F%97%E5%AE%B3%E8%80%85%E8%82%BE%E5%8A%9F%E8%83%BD%E9%9A%BE%E6%81%A2%E5%A4%8D%23) — 62.1万 · 新
-10. [长期熬夜易致皮质醇异常升高](https://s.weibo.com/weibo?q=%23%E9%95%BF%E6%9C%9F%E7%86%AC%E5%A4%9C%E6%98%93%E8%87%B4%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BC%82%E5%B8%B8%E5%8D%87%E9%AB%98%23) — 59万 · 新
+7. [宪法是我们好好生活的底气](https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E6%98%AF%E6%88%91%E4%BB%AC%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E5%BA%95%E6%B0%94%23) — 75.9万 · 新
+8. [许飞重提王牌事件](https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E9%87%8D%E6%8F%90%E7%8E%8B%E7%89%8C%E4%BA%8B%E4%BB%B6) — 71.9万 · 新
+9. [后会友期 变质](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E5%8F%98%E8%B4%A8) — 68.1万 · 综艺
+10. [全球女运动员收入榜公布](https://s.weibo.com/weibo?q=%23%E5%85%A8%E7%90%83%E5%A5%B3%E8%BF%90%E5%8A%A8%E5%91%98%E6%94%B6%E5%85%A5%E6%A6%9C%E5%85%AC%E5%B8%83%23) — 67.1万 · 新
 
 ### 抖音
 
@@ -37,7 +37,7 @@
 7. [哈尔滨真面包树让麻雀吃上自助](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%9C%9F%E9%9D%A2%E5%8C%85%E6%A0%91%E8%AE%A9%E9%BA%BB%E9%9B%80%E5%90%83%E4%B8%8A%E8%87%AA%E5%8A%A9) — 1206.8万
 8. [金正恩参观天津港](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E6%B8%AF) — 1190.5万
 9. [阿什拉夫当选非洲最佳球员](https://www.douyin.com/search/%E9%98%BF%E4%BB%80%E6%8B%89%E5%A4%AB%E5%BD%93%E9%80%89%E9%9D%9E%E6%B4%B2%E6%9C%80%E4%BD%B3%E7%90%83%E5%91%98) — 1183.2万
-10. [见到真的乌鸦喝水了](https://www.douyin.com/search/%E8%A7%81%E5%88%B0%E7%9C%9F%E7%9A%84%E4%B9%8C%E9%B8%A6%E5%96%9D%E6%B0%B4%E4%BA%86) — 1107.4万
+10. [见到真的乌鸦喝水了](https://www.douyin.com/search/%E8%A7%81%E5%88%B0%E7%9C%9F%E7%9A%84%E4%B9%8C%E9%B8%A6%E5%96%9D%E6%B0%B4%E4%BA%86) — 1161.6万
 
 ### 小红书
 
