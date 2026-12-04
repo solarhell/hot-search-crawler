@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-04 13:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-04 14:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [女子体内发现手套卫健部门已介入](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E4%BD%93%E5%86%85%E5%8F%91%E7%8E%B0%E6%89%8B%E5%A5%97%E5%8D%AB%E5%81%A5%E9%83%A8%E9%97%A8%E5%B7%B2%E4%BB%8B%E5%85%A5%23) — 135.2万 · 新
-2. [王楚钦倒地爆冲名场面](https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%80%92%E5%9C%B0%E7%88%86%E5%86%B2%E5%90%8D%E5%9C%BA%E9%9D%A2) — 118.9万 · 新
-3. [后会友期 蒙太奇](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E8%92%99%E5%A4%AA%E5%A5%87) — 117.5万 · 新
-4. [24岁独居女生被入室杀害遗体已安葬](https://s.weibo.com/weibo?q=%2324%E5%B2%81%E7%8B%AC%E5%B1%85%E5%A5%B3%E7%94%9F%E8%A2%AB%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E9%81%97%E4%BD%93%E5%B7%B2%E5%AE%89%E8%91%AC%23) — 115.4万 · 新
-5. [睡前9分钟修复皮质醇快速入睡](https://s.weibo.com/weibo?q=%23%E7%9D%A1%E5%89%8D9%E5%88%86%E9%92%9F%E4%BF%AE%E5%A4%8D%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BF%AB%E9%80%9F%E5%85%A5%E7%9D%A1%23) — 111.8万 · 新
-6. [宪法是我们好好生活的底气](https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E6%98%AF%E6%88%91%E4%BB%AC%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E5%BA%95%E6%B0%94%23) — 99.5万 · 新
-7. [后会友期这个中医真的把我吓到了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%BF%99%E4%B8%AA%E4%B8%AD%E5%8C%BB%E7%9C%9F%E7%9A%84%E6%8A%8A%E6%88%91%E5%90%93%E5%88%B0%E4%BA%86%23) — 99.1万 · 新
-8. [顾居居晒青稚白小纯夏决数据](https://s.weibo.com/weibo?q=%E9%A1%BE%E5%B1%85%E5%B1%85%E6%99%92%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%8F%E5%86%B3%E6%95%B0%E6%8D%AE) — 94.7万 · 新
-9. [梁文锋身价近1.1万亿](https://s.weibo.com/weibo?q=%E6%A2%81%E6%96%87%E9%94%8B%E8%BA%AB%E4%BB%B7%E8%BF%911.1%E4%B8%87%E4%BA%BF) — 91.1万 · 新
-10. [唐嫣演技](https://s.weibo.com/weibo?q=%E5%94%90%E5%AB%A3%E6%BC%94%E6%8A%80) — 91.1万 · 新
+2. [蔡天凤案宣判](https://s.weibo.com/weibo?q=%23%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E5%AE%A3%E5%88%A4%23) — 122.3万 · 新
+3. [王楚钦倒地爆冲名场面](https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%80%92%E5%9C%B0%E7%88%86%E5%86%B2%E5%90%8D%E5%9C%BA%E9%9D%A2) — 118.9万 · 新
+4. [后会友期 蒙太奇](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E8%92%99%E5%A4%AA%E5%A5%87) — 117.5万 · 新
+5. [24岁独居女生被入室杀害遗体已安葬](https://s.weibo.com/weibo?q=%2324%E5%B2%81%E7%8B%AC%E5%B1%85%E5%A5%B3%E7%94%9F%E8%A2%AB%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E9%81%97%E4%BD%93%E5%B7%B2%E5%AE%89%E8%91%AC%23) — 115.4万 · 新
+6. [睡前9分钟修复皮质醇快速入睡](https://s.weibo.com/weibo?q=%23%E7%9D%A1%E5%89%8D9%E5%88%86%E9%92%9F%E4%BF%AE%E5%A4%8D%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BF%AB%E9%80%9F%E5%85%A5%E7%9D%A1%23) — 111.8万 · 新
+7. [宪法是我们好好生活的底气](https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E6%98%AF%E6%88%91%E4%BB%AC%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E5%BA%95%E6%B0%94%23) — 99.5万 · 新
+8. [后会友期这个中医真的把我吓到了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%BF%99%E4%B8%AA%E4%B8%AD%E5%8C%BB%E7%9C%9F%E7%9A%84%E6%8A%8A%E6%88%91%E5%90%93%E5%88%B0%E4%BA%86%23) — 99.1万 · 新
+9. [顾居居晒青稚白小纯夏决数据](https://s.weibo.com/weibo?q=%E9%A1%BE%E5%B1%85%E5%B1%85%E6%99%92%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%8F%E5%86%B3%E6%95%B0%E6%8D%AE) — 94.7万 · 新
+10. [梁文锋身价近1.1万亿](https://s.weibo.com/weibo?q=%E6%A2%81%E6%96%87%E9%94%8B%E8%BA%AB%E4%BB%B7%E8%BF%911.1%E4%B8%87%E4%BA%BF) — 91.1万 · 新
 
 ### 抖音
 
