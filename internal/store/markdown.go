@@ -56,7 +56,7 @@ func renderReadmeSection(summary Summary) string {
 		}
 
 		n := min(len(board.Items), readmeTopN)
-		for i := 0; i < n; i++ {
+		for i := range n {
 			item := board.Items[i]
 			title := escapeMarkdown(item.Title)
 			if item.URL != "" {
@@ -97,7 +97,7 @@ func renderArchive(summary Summary) string {
 		b.WriteString("|---:|---|---:|---:|---:|\n")
 
 		n := min(len(board.Items), archiveTopN)
-		for i := 0; i < n; i++ {
+		for i := range n {
 			item := board.Items[i]
 			title := escapeTable(item.Title)
 			if item.URL != "" {

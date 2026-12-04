@@ -1,6 +1,6 @@
 module github.com/solarhell/hot-search-crawler
 
-go 1.27.0
+go 1.27
 
 require (
 	github.com/enetx/g v1.1.1
