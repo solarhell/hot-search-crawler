@@ -148,7 +148,7 @@ func fetchWithRetry(
 	attempts := opts.Retries + 1
 	var lastErr error
 
-	for attempt := 0; attempt < attempts; attempt++ {
+	for attempt := range attempts {
 		attemptCtx, cancel := context.WithTimeout(ctx, opts.Timeout)
 		items, err := src.Fetch(attemptCtx, opts.Top)
 		cancel()

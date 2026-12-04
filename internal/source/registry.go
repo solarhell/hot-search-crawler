@@ -28,7 +28,7 @@ func Parse(ids string) ([]Source, error) {
 
 	seen := make(map[string]bool)
 	var sources []Source
-	for _, raw := range strings.Split(ids, ",") {
+	for raw := range strings.SplitSeq(ids, ",") {
 		id := strings.TrimSpace(raw)
 		if id == "" || seen[id] {
 			continue
