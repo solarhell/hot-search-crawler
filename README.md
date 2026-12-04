@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-04 15:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-04 16:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [女子体内发现手套卫健部门已介入](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E4%BD%93%E5%86%85%E5%8F%91%E7%8E%B0%E6%89%8B%E5%A5%97%E5%8D%AB%E5%81%A5%E9%83%A8%E9%97%A8%E5%B7%B2%E4%BB%8B%E5%85%A5%23) — 135.2万 · 新
 2. [蔡天凤案宣判](https://s.weibo.com/weibo?q=%23%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E5%AE%A3%E5%88%A4%23) — 122.3万 · 新
 3. [王楚钦倒地爆冲名场面](https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%80%92%E5%9C%B0%E7%88%86%E5%86%B2%E5%90%8D%E5%9C%BA%E9%9D%A2) — 118.9万 · 新
-4. [后会友期 蒙太奇](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E8%92%99%E5%A4%AA%E5%A5%87) — 117.5万 · 新
-5. [24岁独居女生被入室杀害遗体已安葬](https://s.weibo.com/weibo?q=%2324%E5%B2%81%E7%8B%AC%E5%B1%85%E5%A5%B3%E7%94%9F%E8%A2%AB%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E9%81%97%E4%BD%93%E5%B7%B2%E5%AE%89%E8%91%AC%23) — 115.4万 · 新
-6. [美议员阿里阿巴黄仁勋一脸疑惑](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E8%AE%AE%E5%91%98%E9%98%BF%E9%87%8C%E9%98%BF%E5%B7%B4%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%80%E8%84%B8%E7%96%91%E6%83%91%23) — 113.1万 · 新
-7. [睡前9分钟修复皮质醇快速入睡](https://s.weibo.com/weibo?q=%23%E7%9D%A1%E5%89%8D9%E5%88%86%E9%92%9F%E4%BF%AE%E5%A4%8D%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BF%AB%E9%80%9F%E5%85%A5%E7%9D%A1%23) — 111.8万 · 新
-8. [宪法是我们好好生活的底气](https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E6%98%AF%E6%88%91%E4%BB%AC%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E5%BA%95%E6%B0%94%23) — 99.5万 · 新
-9. [后会友期这个中医真的把我吓到了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%BF%99%E4%B8%AA%E4%B8%AD%E5%8C%BB%E7%9C%9F%E7%9A%84%E6%8A%8A%E6%88%91%E5%90%93%E5%88%B0%E4%BA%86%23) — 99.1万 · 新
-10. [顾居居晒青稚白小纯夏决数据](https://s.weibo.com/weibo?q=%E9%A1%BE%E5%B1%85%E5%B1%85%E6%99%92%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%8F%E5%86%B3%E6%95%B0%E6%8D%AE) — 94.7万 · 新
+4. [黄仁勋听证会特朗普都看不下去了](https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E9%83%BD%E7%9C%8B%E4%B8%8D%E4%B8%8B%E5%8E%BB%E4%BA%86%23) — 118.4万 · 新
+5. [后会友期 蒙太奇](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E8%92%99%E5%A4%AA%E5%A5%87) — 117.5万 · 新
+6. [24岁独居女生被入室杀害遗体已安葬](https://s.weibo.com/weibo?q=%2324%E5%B2%81%E7%8B%AC%E5%B1%85%E5%A5%B3%E7%94%9F%E8%A2%AB%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E9%81%97%E4%BD%93%E5%B7%B2%E5%AE%89%E8%91%AC%23) — 115.4万 · 新
+7. [美议员阿里阿巴黄仁勋一脸疑惑](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E8%AE%AE%E5%91%98%E9%98%BF%E9%87%8C%E9%98%BF%E5%B7%B4%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%80%E8%84%B8%E7%96%91%E6%83%91%23) — 113.1万 · 新
+8. [睡前9分钟修复皮质醇快速入睡](https://s.weibo.com/weibo?q=%23%E7%9D%A1%E5%89%8D9%E5%88%86%E9%92%9F%E4%BF%AE%E5%A4%8D%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BF%AB%E9%80%9F%E5%85%A5%E7%9D%A1%23) — 111.8万 · 新
+9. [宪法是我们好好生活的底气](https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E6%98%AF%E6%88%91%E4%BB%AC%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E5%BA%95%E6%B0%94%23) — 99.5万 · 新
+10. [后会友期这个中医真的把我吓到了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%BF%99%E4%B8%AA%E4%B8%AD%E5%8C%BB%E7%9C%9F%E7%9A%84%E6%8A%8A%E6%88%91%E5%90%93%E5%88%B0%E4%BA%86%23) — 99.1万 · 新
 
 ### 抖音
 
@@ -35,7 +35,7 @@
 5. [唐钱婷获短池世锦赛中国队首金](https://www.douyin.com/search/%E5%94%90%E9%92%B1%E5%A9%B7%E8%8E%B7%E7%9F%AD%E6%B1%A0%E4%B8%96%E9%94%A6%E8%B5%9B%E4%B8%AD%E5%9B%BD%E9%98%9F%E9%A6%96%E9%87%91) — 1211.1万
 6. [张安达6:1赵心童](https://www.douyin.com/search/%E5%BC%A0%E5%AE%89%E8%BE%BE6:1%E8%B5%B5%E5%BF%83%E7%AB%A5) — 1210.9万
 7. [克莱升至NBA历史三分榜第三](https://www.douyin.com/search/%E5%85%8B%E8%8E%B1%E5%8D%87%E8%87%B3NBA%E5%8E%86%E5%8F%B2%E4%B8%89%E5%88%86%E6%A6%9C%E7%AC%AC%E4%B8%89) — 1210.7万
-8. [一汽大众宝来停产停售](https://www.douyin.com/search/%E4%B8%80%E6%B1%BD%E5%A4%A7%E4%BC%97%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE) — 1207.1万
+8. [一汽大众宝来停产停售](https://www.douyin.com/search/%E4%B8%80%E6%B1%BD%E5%A4%A7%E4%BC%97%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE) — 1209.9万
 9. [见到真的乌鸦喝水了](https://www.douyin.com/search/%E8%A7%81%E5%88%B0%E7%9C%9F%E7%9A%84%E4%B9%8C%E9%B8%A6%E5%96%9D%E6%B0%B4%E4%BA%86) — 1207万
 10. [哈尔滨真面包树让麻雀吃上自助](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%9C%9F%E9%9D%A2%E5%8C%85%E6%A0%91%E8%AE%A9%E9%BA%BB%E9%9B%80%E5%90%83%E4%B8%8A%E8%87%AA%E5%8A%A9) — 1206.8万
 
