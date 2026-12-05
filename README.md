@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-05 14:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-05 15:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -19,18 +19,18 @@
 2. [沈海高速起火货车司机已被控制](https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E5%8F%B8%E6%9C%BA%E5%B7%B2%E8%A2%AB%E6%8E%A7%E5%88%B6%23) — 443.6万 · 新
 3. [宁德福鼎隧道事故致26死](https://s.weibo.com/weibo?q=%23%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E8%87%B426%E6%AD%BB%23) — 436.5万 · 热
 4. [疑似VOGUE另一个编辑聊天记录](https://s.weibo.com/weibo?q=%23%E7%96%91%E4%BC%BCVOGUE%E5%8F%A6%E4%B8%80%E4%B8%AA%E7%BC%96%E8%BE%91%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%23) — 326.8万 · 新
-5. [华人厨师遭美未成年围殴身亡](https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23) — 188.4万 · 新
-6. [第一次看到抑郁症发病全过程](https://s.weibo.com/weibo?q=%23%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%88%B0%E6%8A%91%E9%83%81%E7%97%87%E5%8F%91%E7%97%85%E5%85%A8%E8%BF%87%E7%A8%8B%23) — 187.3万 · 新
-7. [中国人好好吃饭被全世界看到了](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A5%BD%E5%A5%BD%E5%90%83%E9%A5%AD%E8%A2%AB%E5%85%A8%E4%B8%96%E7%95%8C%E7%9C%8B%E5%88%B0%E4%BA%86%23) — 152万 · 新
-8. [当前中国经济问答](https://s.weibo.com/weibo?q=%23%E5%BD%93%E5%89%8D%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%97%AE%E7%AD%94%23) — 149.4万
-9. [4岁男孩被姐姐踢中腹部意外发现肿瘤](https://s.weibo.com/weibo?q=%234%E5%B2%81%E7%94%B7%E5%AD%A9%E8%A2%AB%E5%A7%90%E5%A7%90%E8%B8%A2%E4%B8%AD%E8%85%B9%E9%83%A8%E6%84%8F%E5%A4%96%E5%8F%91%E7%8E%B0%E8%82%BF%E7%98%A4%23) — 109.2万 · 新
-10. [小林制药毒保健品已致数百人死亡](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23) — 107.4万 · 热
+5. [第一次看到抑郁症发病全过程](https://s.weibo.com/weibo?q=%23%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%88%B0%E6%8A%91%E9%83%81%E7%97%87%E5%8F%91%E7%97%85%E5%85%A8%E8%BF%87%E7%A8%8B%23) — 199.7万 · 新
+6. [华人厨师遭美未成年围殴身亡](https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23) — 188.4万 · 新
+7. [沈海高速被困者多为大巴车上人员](https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%A2%AB%E5%9B%B0%E8%80%85%E5%A4%9A%E4%B8%BA%E5%A4%A7%E5%B7%B4%E8%BD%A6%E4%B8%8A%E4%BA%BA%E5%91%98%23) — 155.6万 · 新
+8. [中国人好好吃饭被全世界看到了](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A5%BD%E5%A5%BD%E5%90%83%E9%A5%AD%E8%A2%AB%E5%85%A8%E4%B8%96%E7%95%8C%E7%9C%8B%E5%88%B0%E4%BA%86%23) — 152万 · 新
+9. [当前中国经济问答](https://s.weibo.com/weibo?q=%23%E5%BD%93%E5%89%8D%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%97%AE%E7%AD%94%23) — 149.4万
+10. [4岁男孩被姐姐踢中腹部意外发现肿瘤](https://s.weibo.com/weibo?q=%234%E5%B2%81%E7%94%B7%E5%AD%A9%E8%A2%AB%E5%A7%90%E5%A7%90%E8%B8%A2%E4%B8%AD%E8%85%B9%E9%83%A8%E6%84%8F%E5%A4%96%E5%8F%91%E7%8E%B0%E8%82%BF%E7%98%A4%23) — 109.2万 · 新
 
 ### 抖音
 
 1. [吴宜泽6:2墨菲晋级四强](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD6:2%E5%A2%A8%E8%8F%B2%E6%99%8B%E7%BA%A7%E5%9B%9B%E5%BC%BA) — 1219.6万
-2. [老鹰险胜76人](https://www.douyin.com/search/%E8%80%81%E9%B9%B0%E9%99%A9%E8%83%9C76%E4%BA%BA) — 1212.4万
-3. [沈海高速起火货车司机已被控制](https://www.douyin.com/search/%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E5%8F%B8%E6%9C%BA%E5%B7%B2%E8%A2%AB%E6%8E%A7%E5%88%B6) — 1210.9万
+2. [沈海高速起火货车司机已被控制](https://www.douyin.com/search/%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E5%8F%B8%E6%9C%BA%E5%B7%B2%E8%A2%AB%E6%8E%A7%E5%88%B6) — 1216.7万
+3. [老鹰险胜76人](https://www.douyin.com/search/%E8%80%81%E9%B9%B0%E9%99%A9%E8%83%9C76%E4%BA%BA) — 1212.4万
 4. [俄罗斯一核中心突发“严重意外”](https://www.douyin.com/search/%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E6%A0%B8%E4%B8%AD%E5%BF%83%E7%AA%81%E5%8F%91%E2%80%9C%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96%E2%80%9D) — 1209.4万
 5. [美国11月非农就业数据远低于预期](https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E5%B0%B1%E4%B8%9A%E6%95%B0%E6%8D%AE%E8%BF%9C%E4%BD%8E%E4%BA%8E%E9%A2%84%E6%9C%9F) — 1193.5万
 6. [特斯拉FSD面向中国大陆开放](https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%9D%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%BC%80%E6%94%BE) — 1183.6万

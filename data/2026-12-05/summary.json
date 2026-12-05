@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-05",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-05T14:24:26.839247584+08:00",
+  "updated_at": "2026-12-05T15:24:21.097305026+08:00",
   "boards": [
     {
       "platform": "weibo",
@@ -45,7 +45,17 @@
           "tag": "新",
           "best_rank": 1,
           "first_seen": "2026-12-05T12:24:19.12736354+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 4
+        },
+        {
+          "title": "第一次看到抑郁症发病全过程",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%88%B0%E6%8A%91%E9%83%81%E7%97%87%E5%8F%91%E7%97%85%E5%85%A8%E8%BF%87%E7%A8%8B%23",
+          "hot": 1997372,
+          "tag": "新",
+          "best_rank": 1,
+          "first_seen": "2026-12-05T13:24:24.962805612+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
           "appearances": 3
         },
         {
@@ -59,13 +69,13 @@
           "appearances": 3
         },
         {
-          "title": "第一次看到抑郁症发病全过程",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%88%B0%E6%8A%91%E9%83%81%E7%97%87%E5%8F%91%E7%97%85%E5%85%A8%E8%BF%87%E7%A8%8B%23",
-          "hot": 1873105,
+          "title": "沈海高速被困者多为大巴车上人员",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%A2%AB%E5%9B%B0%E8%80%85%E5%A4%9A%E4%B8%BA%E5%A4%A7%E5%B7%B4%E8%BD%A6%E4%B8%8A%E4%BA%BA%E5%91%98%23",
+          "hot": 1555744,
           "tag": "新",
           "best_rank": 2,
-          "first_seen": "2026-12-05T13:24:24.962805612+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
+          "first_seen": "2026-12-05T14:24:25.45775548+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
           "appearances": 2
         },
         {
@@ -98,6 +108,16 @@
           "appearances": 3
         },
         {
+          "title": "中国经济新动能加速汇聚",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD%E5%8A%A0%E9%80%9F%E6%B1%87%E8%81%9A%23",
+          "hot": 1086893,
+          "tag": "新",
+          "best_rank": 3,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
           "title": "小林制药毒保健品已致数百人死亡",
           "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23",
           "hot": 1074442,
@@ -114,8 +134,8 @@
           "tag": "新",
           "best_rank": 5,
           "first_seen": "2026-12-05T12:24:19.12736354+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 4
         },
         {
           "title": "福鼎隧道事故有司机带6人逃生",
@@ -134,8 +154,8 @@
           "tag": "新",
           "best_rank": 4,
           "first_seen": "2026-12-05T13:24:24.962805612+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 3
         },
         {
           "title": "体坛",
@@ -168,6 +188,26 @@
           "appearances": 2
         },
         {
+          "title": "天霸",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8",
+          "hot": 784466,
+          "tag": "新",
+          "best_rank": 4,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "王楚然说和白敬亭撑一把伞淋了一路",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%AF%B4%E5%92%8C%E7%99%BD%E6%95%AC%E4%BA%AD%E6%92%91%E4%B8%80%E6%8A%8A%E4%BC%9E%E6%B7%8B%E4%BA%86%E4%B8%80%E8%B7%AF%23",
+          "hot": 777396,
+          "tag": "新",
+          "best_rank": 5,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
           "title": "特斯拉FSD付费租赁体验",
           "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%BB%98%E8%B4%B9%E7%A7%9F%E8%B5%81%E4%BD%93%E9%AA%8C",
           "hot": 758759,
@@ -185,6 +225,16 @@
           "best_rank": 4,
           "first_seen": "2026-12-05T12:24:19.12736354+08:00",
           "last_seen": "2026-12-05T12:24:19.12736354+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "沈海高速起火货车上主要为编织袋",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E4%B8%8A%E4%B8%BB%E8%A6%81%E4%B8%BA%E7%BC%96%E7%BB%87%E8%A2%8B%23",
+          "hot": 703410,
+          "tag": "新",
+          "best_rank": 6,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
           "appearances": 1
         },
         {
@@ -233,8 +283,8 @@
           "tag": "新",
           "best_rank": 6,
           "first_seen": "2026-12-05T12:24:19.12736354+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 4
         },
         {
           "title": "智慧物流助力快递业驶上发展快车道",
@@ -263,6 +313,16 @@
           "best_rank": 5,
           "first_seen": "2026-12-05T08:24:14.711575993+08:00",
           "last_seen": "2026-12-05T11:24:16.266385008+08:00",
+          "appearances": 4
+        },
+        {
+          "title": "尖叫之夜",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C",
+          "hot": 420524,
+          "tag": "新",
+          "best_rank": 9,
+          "first_seen": "2026-12-05T12:24:19.12736354+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
           "appearances": 4
         },
         {
@@ -322,16 +382,6 @@
           "appearances": 4
         },
         {
-          "title": "尖叫之夜",
-          "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C",
-          "hot": 368705,
-          "tag": "新",
-          "best_rank": 9,
-          "first_seen": "2026-12-05T12:24:19.12736354+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 3
-        },
-        {
           "title": "5部破万剧豆瓣分差1.8",
           "url": "https://s.weibo.com/weibo?q=%235%E9%83%A8%E7%A0%B4%E4%B8%87%E5%89%A7%E8%B1%86%E7%93%A3%E5%88%86%E5%B7%AE1.8%23",
           "hot": 365514,
@@ -357,8 +407,8 @@
           "tag": "新",
           "best_rank": 11,
           "first_seen": "2026-12-05T12:24:19.12736354+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 4
         },
         {
           "title": "非农",
@@ -519,6 +569,65 @@
           "appearances": 1
         },
         {
+          "title": "VOGUE编辑自曝黑女星五年",
+          "url": "https://s.weibo.com/weibo?q=%23VOGUE%E7%BC%96%E8%BE%91%E8%87%AA%E6%9B%9D%E9%BB%91%E5%A5%B3%E6%98%9F%E4%BA%94%E5%B9%B4%23",
+          "hot": 314793,
+          "tag": "新",
+          "best_rank": 12,
+          "first_seen": "2026-12-05T14:24:25.45775548+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "文吉儿撞掉马天宇的包",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%90%89%E5%84%BF%E6%92%9E%E6%8E%89%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%9A%84%E5%8C%85%23",
+          "hot": 314612,
+          "tag": "新",
+          "best_rank": 13,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "VOGUE mean成这样",
+          "url": "https://s.weibo.com/weibo?q=VOGUE+mean%E6%88%90%E8%BF%99%E6%A0%B7",
+          "hot": 314276,
+          "tag": "新",
+          "best_rank": 14,
+          "first_seen": "2026-12-05T14:24:25.45775548+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "对沈海高速隧道起火事故挂牌督办",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AF%B9%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E%23",
+          "hot": 313477,
+          "tag": "新",
+          "best_rank": 16,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "辣堡经常瞧不起素人",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%BE%A3%E5%A0%A1%E7%BB%8F%E5%B8%B8%E7%9E%A7%E4%B8%8D%E8%B5%B7%E7%B4%A0%E4%BA%BA%23",
+          "hot": 313125,
+          "best_rank": 17,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "尖叫之夜红毯",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%BA%A2%E6%AF%AF",
+          "hot": 312892,
+          "tag": "新",
+          "best_rank": 18,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
           "title": "沈海高速火灾现场监控画面曝光",
           "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E7%81%AB%E7%81%BE%E7%8E%B0%E5%9C%BA%E7%9B%91%E6%8E%A7%E7%94%BB%E9%9D%A2%E6%9B%9D%E5%85%89%23",
           "hot": 305509,
@@ -535,6 +644,25 @@
           "best_rank": 16,
           "first_seen": "2026-12-05T13:24:24.962805612+08:00",
           "last_seen": "2026-12-05T13:24:24.962805612+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "杨紫工作室",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E5%B7%A5%E4%BD%9C%E5%AE%A4",
+          "hot": 276768,
+          "tag": "新",
+          "best_rank": 19,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "特斯拉FSD买断门槛高",
+          "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%B9%B0%E6%96%AD%E9%97%A8%E6%A7%9B%E9%AB%98",
+          "hot": 276252,
+          "best_rank": 20,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
           "appearances": 1
         },
         {
@@ -566,36 +694,6 @@
           "first_seen": "2026-12-05T07:24:19.304242432+08:00",
           "last_seen": "2026-12-05T09:24:24.034934431+08:00",
           "appearances": 3
-        },
-        {
-          "title": "沈海高速被困者多为大巴车上人员",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%A2%AB%E5%9B%B0%E8%80%85%E5%A4%9A%E4%B8%BA%E5%A4%A7%E5%B7%B4%E8%BD%A6%E4%B8%8A%E4%BA%BA%E5%91%98%23",
-          "hot": 252498,
-          "tag": "新",
-          "best_rank": 10,
-          "first_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "VOGUE编辑自曝黑女星五年",
-          "url": "https://s.weibo.com/weibo?q=%23VOGUE%E7%BC%96%E8%BE%91%E8%87%AA%E6%9B%9D%E9%BB%91%E5%A5%B3%E6%98%9F%E4%BA%94%E5%B9%B4%23",
-          "hot": 251942,
-          "tag": "新",
-          "best_rank": 13,
-          "first_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "VOGUE mean成这样",
-          "url": "https://s.weibo.com/weibo?q=VOGUE+mean%E6%88%90%E8%BF%99%E6%A0%B7",
-          "hot": 251644,
-          "tag": "新",
-          "best_rank": 14,
-          "first_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 1
         },
         {
           "title": "当年夸白鹿还是夸早了",
@@ -1092,8 +1190,17 @@
           "hot": 12195673,
           "best_rank": 1,
           "first_seen": "2026-12-05T08:24:14.711575993+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 7
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 8
+        },
+        {
+          "title": "沈海高速起火货车司机已被控制",
+          "url": "https://www.douyin.com/search/%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E5%8F%B8%E6%9C%BA%E5%B7%B2%E8%A2%AB%E6%8E%A7%E5%88%B6",
+          "hot": 12166781,
+          "best_rank": 1,
+          "first_seen": "2026-12-05T13:24:24.962805612+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 3
         },
         {
           "title": "老鹰险胜76人",
@@ -1101,17 +1208,8 @@
           "hot": 12124003,
           "best_rank": 1,
           "first_seen": "2026-12-05T12:24:19.12736354+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 3
-        },
-        {
-          "title": "沈海高速起火货车司机已被控制",
-          "url": "https://www.douyin.com/search/%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E5%8F%B8%E6%9C%BA%E5%B7%B2%E8%A2%AB%E6%8E%A7%E5%88%B6",
-          "hot": 12108922,
-          "best_rank": 1,
-          "first_seen": "2026-12-05T13:24:24.962805612+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 4
         },
         {
           "title": "俄罗斯一核中心突发“严重意外”",
@@ -1119,8 +1217,8 @@
           "hot": 12094065,
           "best_rank": 1,
           "first_seen": "2026-12-05T00:24:21.820233355+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 15
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 16
         },
         {
           "title": "美国11月非农就业数据远低于预期",
@@ -1204,13 +1302,31 @@
           "appearances": 13
         },
         {
+          "title": "世界最快高铁列车完成设计定型",
+          "url": "https://www.douyin.com/search/%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B",
+          "hot": 10781740,
+          "best_rank": 3,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
           "title": "原神7.3版本前瞻",
           "url": "https://www.douyin.com/search/%E5%8E%9F%E7%A5%9E7.3%E7%89%88%E6%9C%AC%E5%89%8D%E7%9E%BB",
           "hot": 10778649,
           "best_rank": 6,
           "first_seen": "2026-12-05T00:24:21.820233355+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 15
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 16
+        },
+        {
+          "title": "马刺129:122胜独行侠",
+          "url": "https://www.douyin.com/search/%E9%A9%AC%E5%88%BA129:122%E8%83%9C%E7%8B%AC%E8%A1%8C%E4%BE%A0",
+          "hot": 10755956,
+          "best_rank": 4,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
         },
         {
           "title": "055型导弹驱逐舰183舰抵达珠海",
@@ -1299,8 +1415,8 @@
           "hot": 9122893,
           "best_rank": 11,
           "first_seen": "2026-12-05T09:24:24.034934431+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 4
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 5
         },
         {
           "title": "王力宏温州演唱会",
@@ -1317,8 +1433,8 @@
           "hot": 9079161,
           "best_rank": 7,
           "first_seen": "2026-12-05T12:24:19.12736354+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 4
         },
         {
           "title": "波兰总理图斯克将访华",
@@ -1330,13 +1446,31 @@
           "appearances": 5
         },
         {
+          "title": "隧道内起火应该怎么办",
+          "url": "https://www.douyin.com/search/%E9%9A%A7%E9%81%93%E5%86%85%E8%B5%B7%E7%81%AB%E5%BA%94%E8%AF%A5%E6%80%8E%E4%B9%88%E5%8A%9E",
+          "hot": 8974446,
+          "best_rank": 8,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
           "title": "一人之下最新话黑管身份揭晓",
           "url": "https://www.douyin.com/search/%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%E6%9C%80%E6%96%B0%E8%AF%9D%E9%BB%91%E7%AE%A1%E8%BA%AB%E4%BB%BD%E6%8F%AD%E6%99%93",
           "hot": 8931405,
           "best_rank": 16,
           "first_seen": "2026-12-05T00:24:21.820233355+08:00",
-          "last_seen": "2026-12-05T13:24:24.962805612+08:00",
-          "appearances": 9
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 10
+        },
+        {
+          "title": "特斯拉FSD国内道路实测",
+          "url": "https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%9B%BD%E5%86%85%E9%81%93%E8%B7%AF%E5%AE%9E%E6%B5%8B",
+          "hot": 8918349,
+          "best_rank": 10,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
         },
         {
           "title": "赛考斯入驻抖音",
@@ -1371,8 +1505,8 @@
           "hot": 8648844,
           "best_rank": 10,
           "first_seen": "2026-12-05T13:24:24.962805612+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 3
         },
         {
           "title": "比特币跌破4.6万美元",
@@ -1420,13 +1554,22 @@
           "appearances": 3
         },
         {
+          "title": "一条视频速通英语四六级",
+          "url": "https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E9%80%9F%E9%80%9A%E8%8B%B1%E8%AF%AD%E5%9B%9B%E5%85%AD%E7%BA%A7",
+          "hot": 7982712,
+          "best_rank": 13,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
           "title": "星布谷地开服攻略",
           "url": "https://www.douyin.com/search/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E5%BC%80%E6%9C%8D%E6%94%BB%E7%95%A5",
           "hot": 7966148,
           "best_rank": 17,
           "first_seen": "2026-12-05T00:24:21.820233355+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 11
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 12
         },
         {
           "title": "百分大战打到CF胜利广场了",
@@ -1436,6 +1579,15 @@
           "first_seen": "2026-12-05T02:24:21.503904441+08:00",
           "last_seen": "2026-12-05T12:24:19.12736354+08:00",
           "appearances": 5
+        },
+        {
+          "title": "特斯拉FSD国内落地车主怎么看",
+          "url": "https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%9B%BD%E5%86%85%E8%90%BD%E5%9C%B0%E8%BD%A6%E4%B8%BB%E6%80%8E%E4%B9%88%E7%9C%8B",
+          "hot": 7870316,
+          "best_rank": 14,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
         },
         {
           "title": "复仇者联盟5预售开启",
@@ -1450,10 +1602,10 @@
           "title": "魏子宸帅哥扭腰",
           "url": "https://www.douyin.com/search/%E9%AD%8F%E5%AD%90%E5%AE%B8%E5%B8%85%E5%93%A5%E6%89%AD%E8%85%B0",
           "hot": 7791783,
-          "best_rank": 20,
+          "best_rank": 19,
           "first_seen": "2026-12-05T01:24:23.429694995+08:00",
-          "last_seen": "2026-12-05T14:24:25.45775548+08:00",
-          "appearances": 9
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 10
         },
         {
           "title": "冷脸萌世伊摇挑战",
@@ -1462,6 +1614,15 @@
           "best_rank": 17,
           "first_seen": "2026-12-05T04:24:17.734991636+08:00",
           "last_seen": "2026-12-05T04:24:17.734991636+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "女弟子峨眉落地签神图有了",
+          "url": "https://www.douyin.com/search/%E5%A5%B3%E5%BC%9F%E5%AD%90%E5%B3%A8%E7%9C%89%E8%90%BD%E5%9C%B0%E7%AD%BE%E7%A5%9E%E5%9B%BE%E6%9C%89%E4%BA%86",
+          "hot": 7762211,
+          "best_rank": 15,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
           "appearances": 1
         },
         {
@@ -1481,6 +1642,24 @@
           "first_seen": "2026-12-05T10:24:15.54635671+08:00",
           "last_seen": "2026-12-05T14:24:25.45775548+08:00",
           "appearances": 5
+        },
+        {
+          "title": "刘冲就VOGUE编辑挂人事件道歉",
+          "url": "https://www.douyin.com/search/%E5%88%98%E5%86%B2%E5%B0%B1VOGUE%E7%BC%96%E8%BE%91%E6%8C%82%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89",
+          "hot": 7733568,
+          "best_rank": 17,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "此刻的生活婆婆又出奇葩招",
+          "url": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A9%86%E5%A9%86%E5%8F%88%E5%87%BA%E5%A5%87%E8%91%A9%E6%8B%9B",
+          "hot": 7723017,
+          "best_rank": 20,
+          "first_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "last_seen": "2026-12-05T15:24:19.364432513+08:00",
+          "appearances": 1
         },
         {
           "title": "熬过星期五生龙又活虎",
