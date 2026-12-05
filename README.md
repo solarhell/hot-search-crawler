@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-05 18:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-05 19:13**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -19,12 +19,12 @@
 2. [沈海高速起火货车司机已被控制](https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E5%8F%B8%E6%9C%BA%E5%B7%B2%E8%A2%AB%E6%8E%A7%E5%88%B6%23) — 443.6万 · 新
 3. [宁德福鼎隧道事故致26死](https://s.weibo.com/weibo?q=%23%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E8%87%B426%E6%AD%BB%23) — 436.5万 · 热
 4. [疑似VOGUE另一个编辑聊天记录](https://s.weibo.com/weibo?q=%23%E7%96%91%E4%BC%BCVOGUE%E5%8F%A6%E4%B8%80%E4%B8%AA%E7%BC%96%E8%BE%91%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%23) — 326.8万 · 新
-5. [VOGUE涉事编辑停职](https://s.weibo.com/weibo?q=VOGUE%E6%B6%89%E4%BA%8B%E7%BC%96%E8%BE%91%E5%81%9C%E8%81%8C) — 276.1万 · 新
-6. [尖叫之夜红毯](https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%BA%A2%E6%AF%AF) — 269.8万 · 新
-7. [沈海高速事故大巴车司机被控制](https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%BA%8B%E6%95%85%E5%A4%A7%E5%B7%B4%E8%BD%A6%E5%8F%B8%E6%9C%BA%E8%A2%AB%E6%8E%A7%E5%88%B6%23) — 219.1万 · 新
-8. [福鼎隧道事故涉事司机或适用重刑](https://s.weibo.com/weibo?q=%23%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%B6%89%E4%BA%8B%E5%8F%B8%E6%9C%BA%E6%88%96%E9%80%82%E7%94%A8%E9%87%8D%E5%88%91%23) — 219.1万 · 新
-9. [第一次看到抑郁症发病全过程](https://s.weibo.com/weibo?q=%23%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%88%B0%E6%8A%91%E9%83%81%E7%97%87%E5%8F%91%E7%97%85%E5%85%A8%E8%BF%87%E7%A8%8B%23) — 199.7万 · 新
-10. [华人厨师遭美未成年围殴身亡](https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23) — 188.4万 · 新
+5. [沈海高速隧道事故5人被控制](https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%855%E4%BA%BA%E8%A2%AB%E6%8E%A7%E5%88%B6%23) — 293.8万 · 新
+6. [VOGUE涉事编辑停职](https://s.weibo.com/weibo?q=VOGUE%E6%B6%89%E4%BA%8B%E7%BC%96%E8%BE%91%E5%81%9C%E8%81%8C) — 276.1万 · 新
+7. [尖叫之夜红毯](https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%BA%A2%E6%AF%AF) — 269.8万 · 新
+8. [沈海高速事故大巴车司机被控制](https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%BA%8B%E6%95%85%E5%A4%A7%E5%B7%B4%E8%BD%A6%E5%8F%B8%E6%9C%BA%E8%A2%AB%E6%8E%A7%E5%88%B6%23) — 219.1万 · 新
+9. [福鼎隧道事故涉事司机或适用重刑](https://s.weibo.com/weibo?q=%23%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%B6%89%E4%BA%8B%E5%8F%B8%E6%9C%BA%E6%88%96%E9%80%82%E7%94%A8%E9%87%8D%E5%88%91%23) — 219.1万 · 新
+10. [越南人想2500元玩深圳一周](https://s.weibo.com/weibo?q=%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%83%B32500%E5%85%83%E7%8E%A9%E6%B7%B1%E5%9C%B3%E4%B8%80%E5%91%A8) — 202.8万 · 新
 
 ### 抖音
 
