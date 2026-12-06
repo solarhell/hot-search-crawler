@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-06 07:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-06 08:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [跟妈妈同住一个月听见衰老](https://s.weibo.com/weibo?q=%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81) — 97万 · 新
-2. [逐玉年度剧王](https://s.weibo.com/weibo?q=%E9%80%90%E7%8E%89%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B) — 67.9万 · 沸
-3. [稳供应保民生我国能源安全底气足](https://s.weibo.com/weibo?q=%23%E7%A8%B3%E4%BE%9B%E5%BA%94%E4%BF%9D%E6%B0%91%E7%94%9F%E6%88%91%E5%9B%BD%E8%83%BD%E6%BA%90%E5%AE%89%E5%85%A8%E5%BA%95%E6%B0%94%E8%B6%B3%23) — 65.7万
-4. [杨紫年度演员](https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E5%B9%B4%E5%BA%A6%E6%BC%94%E5%91%98) — 64.3万 · 综艺
-5. [终于懂了亲人离世是一辈子的潮湿](https://s.weibo.com/weibo?q=%E7%BB%88%E4%BA%8E%E6%87%82%E4%BA%86%E4%BA%B2%E4%BA%BA%E7%A6%BB%E4%B8%96%E6%98%AF%E4%B8%80%E8%BE%88%E5%AD%90%E7%9A%84%E6%BD%AE%E6%B9%BF) — 63.9万
-6. [白鹿反戴皇冠](https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E5%8F%8D%E6%88%B4%E7%9A%87%E5%86%A0%23) — 63.9万 · 热
-7. [沈海高速隧道事故救援进展](https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%95%91%E6%8F%B4%E8%BF%9B%E5%B1%95%23) — 63万 · 新
-8. [曼联vs考文垂](https://s.weibo.com/weibo?q=%23%E6%9B%BC%E8%81%94vs%E8%80%83%E6%96%87%E5%9E%82%23) — 62.6万
-9. [抑郁症病人的大脑到底发生了什么](https://s.weibo.com/weibo?q=%23%E6%8A%91%E9%83%81%E7%97%87%E7%97%85%E4%BA%BA%E7%9A%84%E5%A4%A7%E8%84%91%E5%88%B0%E5%BA%95%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%23) — 61.3万
-10. [华为Mate双旗舰鸿蒙盛典追星神器](https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BAMate%E5%8F%8C%E6%97%97%E8%88%B0%E9%B8%BF%E8%92%99%E7%9B%9B%E5%85%B8%E8%BF%BD%E6%98%9F%E7%A5%9E%E5%99%A8%23) — 59.7万
+1. [又有3550枚BTC被激活](https://s.weibo.com/weibo?q=%23%E5%8F%88%E6%9C%893550%E6%9E%9ABTC%E8%A2%AB%E6%BF%80%E6%B4%BB%23) — 103.9万
+2. [青稚粉丝质疑天霸假赛](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%B2%89%E4%B8%9D%E8%B4%A8%E7%96%91%E5%A4%A9%E9%9C%B8%E5%81%87%E8%B5%9B%23) — 103.9万 · 新
+3. [天问二号首次成功开展小行星采样](https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%97%AE%E4%BA%8C%E5%8F%B7%E9%A6%96%E6%AC%A1%E6%88%90%E5%8A%9F%E5%BC%80%E5%B1%95%E5%B0%8F%E8%A1%8C%E6%98%9F%E9%87%87%E6%A0%B7%23) — 103.9万
+4. [跟妈妈同住一个月听见衰老](https://s.weibo.com/weibo?q=%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81) — 103.8万 · 新
+5. [华人厨师遭殴打去世检察官发声](https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E6%AE%B4%E6%89%93%E5%8E%BB%E4%B8%96%E6%A3%80%E5%AF%9F%E5%AE%98%E5%8F%91%E5%A3%B0%23) — 103.7万 · 新
+6. [张凌赫点头回应田曦薇公主礼](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%82%B9%E5%A4%B4%E5%9B%9E%E5%BA%94%E7%94%B0%E6%9B%A6%E8%96%87%E5%85%AC%E4%B8%BB%E7%A4%BC%23) — 103.6万 · 新
+7. [吴宜泽6比4张安达](https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD6%E6%AF%944%E5%BC%A0%E5%AE%89%E8%BE%BE%23) — 103.6万 · 新
+8. [Anthropic和OpenAI罕见联合声明](https://s.weibo.com/weibo?q=%23Anthropic%E5%92%8COpenAI%E7%BD%95%E8%A7%81%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%23) — 103.5万 · 新
+9. [南天门计划一战机原地垂直起飞](https://s.weibo.com/weibo?q=%23%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E4%B8%80%E6%88%98%E6%9C%BA%E5%8E%9F%E5%9C%B0%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%A3%9E%23) — 103.4万
+10. [逐玉年度剧王](https://s.weibo.com/weibo?q=%E9%80%90%E7%8E%89%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B) — 103.4万 · 沸
 
 ### 抖音
 
