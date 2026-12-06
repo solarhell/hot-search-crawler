@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-07 00:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-07 01:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -21,23 +21,23 @@
 4. [孙颖莎把张本美和打到快哭了](https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8A%8A%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C%E6%89%93%E5%88%B0%E5%BF%AB%E5%93%AD%E4%BA%86) — 50.5万 · 新
 5. [白小纯原话被层层加码](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8E%9F%E8%AF%9D%E8%A2%AB%E5%B1%82%E5%B1%82%E5%8A%A0%E7%A0%81%23) — 49.9万 · 新
 6. [田曦薇李一桐真的回不去了吗](https://s.weibo.com/weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%E7%9C%9F%E7%9A%84%E5%9B%9E%E4%B8%8D%E5%8E%BB%E4%BA%86%E5%90%97%23) — 38.5万 · 热
-7. [王楚钦vs张本智和](https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6vs%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C) — 27.2万
-8. [现在就出发4热度新高](https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%914%E7%83%AD%E5%BA%A6%E6%96%B0%E9%AB%98%23) — 24.5万 · 综艺
-9. [女方父亲称彩礼已花完](https://s.weibo.com/weibo?q=%E5%A5%B3%E6%96%B9%E7%88%B6%E4%BA%B2%E7%A7%B0%E5%BD%A9%E7%A4%BC%E5%B7%B2%E8%8A%B1%E5%AE%8C) — 23.7万
-10. [国乒混团冠军](https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E5%86%A0%E5%86%9B) — 23.7万
+7. [赘婿出冠名权娶上亿千金](https://s.weibo.com/weibo?q=%E8%B5%98%E5%A9%BF%E5%87%BA%E5%86%A0%E5%90%8D%E6%9D%83%E5%A8%B6%E4%B8%8A%E4%BA%BF%E5%8D%83%E9%87%91) — 29.8万 · 新
+8. [浪琴致歉](https://s.weibo.com/weibo?q=%23%E6%B5%AA%E7%90%B4%E8%87%B4%E6%AD%89%23) — 28.8万 · 沸
+9. [曝吃播邓炫疯假吃](https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%83%E6%92%AD%E9%82%93%E7%82%AB%E7%96%AF%E5%81%87%E5%90%83%23) — 28.6万 · 热
+10. [赵丽颖粉丝不买账浪琴道歉](https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%B2%89%E4%B8%9D%E4%B8%8D%E4%B9%B0%E8%B4%A6%E6%B5%AA%E7%90%B4%E9%81%93%E6%AD%89) — 28.2万
 
 ### 抖音
 
-1. [AG卫冕2026CFS冠军](https://www.douyin.com/search/AG%E5%8D%AB%E5%86%952026CFS%E5%86%A0%E5%86%9B) — 1158.8万
-2. [吴宜泽成首位00后斯诺克世界第一](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E9%A6%96%E4%BD%8D00%E5%90%8E%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80) — 1153.9万
+1. [吴宜泽成首位00后斯诺克世界第一](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E9%A6%96%E4%BD%8D00%E5%90%8E%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80) — 1210.6万
+2. [AG卫冕2026CFS冠军](https://www.douyin.com/search/AG%E5%8D%AB%E5%86%952026CFS%E5%86%A0%E5%86%9B) — 1170.7万
 3. [中国海上风电占全球一半以上](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%8A%E9%A3%8E%E7%94%B5%E5%8D%A0%E5%85%A8%E7%90%83%E4%B8%80%E5%8D%8A%E4%BB%A5%E4%B8%8A) — 1148.4万
-4. [用破古西坡哟打开冬日穿搭](https://www.douyin.com/search/%E7%94%A8%E7%A0%B4%E5%8F%A4%E8%A5%BF%E5%9D%A1%E5%93%9F%E6%89%93%E5%BC%80%E5%86%AC%E6%97%A5%E7%A9%BF%E6%90%AD) — 1139.8万
-5. [大同古城落雪氛围感拉满](https://www.douyin.com/search/%E5%A4%A7%E5%90%8C%E5%8F%A4%E5%9F%8E%E8%90%BD%E9%9B%AA%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1) — 1078.3万
+4. [用破古西坡哟打开冬日穿搭](https://www.douyin.com/search/%E7%94%A8%E7%A0%B4%E5%8F%A4%E8%A5%BF%E5%9D%A1%E5%93%9F%E6%89%93%E5%BC%80%E5%86%AC%E6%97%A5%E7%A9%BF%E6%90%AD) — 1142.2万
+5. [大同古城落雪氛围感拉满](https://www.douyin.com/search/%E5%A4%A7%E5%90%8C%E5%8F%A4%E5%9F%8E%E8%90%BD%E9%9B%AA%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1) — 1079.8万
 6. [混团世界杯国乒力克日本夺冠](https://www.douyin.com/search/%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E4%B9%92%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC%E5%A4%BA%E5%86%A0) — 1076.1万
-7. [上海海港夺队史第2座足协杯冠军](https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E6%B5%B7%E6%B8%AF%E5%A4%BA%E9%98%9F%E5%8F%B2%E7%AC%AC2%E5%BA%A7%E8%B6%B3%E5%8D%8F%E6%9D%AF%E5%86%A0%E5%86%9B) — 941.6万
-8. [王楚钦2:1战胜张本智和](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E6%88%98%E8%83%9C%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C) — 940.6万
-9. [马航MH370失联12年后重启搜寻](https://www.douyin.com/search/%E9%A9%AC%E8%88%AAMH370%E5%A4%B1%E8%81%9412%E5%B9%B4%E5%90%8E%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB) — 934.3万
-10. [当我把年轻人的大集搬进村里](https://www.douyin.com/search/%E5%BD%93%E6%88%91%E6%8A%8A%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E5%A4%A7%E9%9B%86%E6%90%AC%E8%BF%9B%E6%9D%91%E9%87%8C) — 922.2万
+7. [上海海港夺队史第2座足协杯冠军](https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E6%B5%B7%E6%B8%AF%E5%A4%BA%E9%98%9F%E5%8F%B2%E7%AC%AC2%E5%BA%A7%E8%B6%B3%E5%8D%8F%E6%9D%AF%E5%86%A0%E5%86%9B) — 960.2万
+8. [王楚钦2:1战胜张本智和](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E6%88%98%E8%83%9C%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C) — 941.9万
+9. [马航MH370失联12年后重启搜寻](https://www.douyin.com/search/%E9%A9%AC%E8%88%AAMH370%E5%A4%B1%E8%81%9412%E5%B9%B4%E5%90%8E%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB) — 936万
+10. [当我把年轻人的大集搬进村里](https://www.douyin.com/search/%E5%BD%93%E6%88%91%E6%8A%8A%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E5%A4%A7%E9%9B%86%E6%90%AC%E8%BF%9B%E6%9D%91%E9%87%8C) — 932.8万
 
 ### 小红书
 
