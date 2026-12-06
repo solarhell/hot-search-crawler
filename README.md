@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-07 05:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-07 06:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -34,8 +34,8 @@
 4. [大同古城落雪氛围感拉满](https://www.douyin.com/search/%E5%A4%A7%E5%90%8C%E5%8F%A4%E5%9F%8E%E8%90%BD%E9%9B%AA%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1) — 1182.2万
 5. [马航MH370失联12年后重启搜寻](https://www.douyin.com/search/%E9%A9%AC%E8%88%AAMH370%E5%A4%B1%E8%81%9412%E5%B9%B4%E5%90%8E%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB) — 1170.3万
 6. [用破古西坡哟打开冬日穿搭](https://www.douyin.com/search/%E7%94%A8%E7%A0%B4%E5%8F%A4%E8%A5%BF%E5%9D%A1%E5%93%9F%E6%89%93%E5%BC%80%E5%86%AC%E6%97%A5%E7%A9%BF%E6%90%AD) — 1152.3万
-7. [环球影城下雪秒变霍格沃茨](https://www.douyin.com/search/%E7%8E%AF%E7%90%83%E5%BD%B1%E5%9F%8E%E4%B8%8B%E9%9B%AA%E7%A7%92%E5%8F%98%E9%9C%8D%E6%A0%BC%E6%B2%83%E8%8C%A8) — 1080万
-8. [纽约数千人集会悼念遇袭华人厨师](https://www.douyin.com/search/%E7%BA%BD%E7%BA%A6%E6%95%B0%E5%8D%83%E4%BA%BA%E9%9B%86%E4%BC%9A%E6%82%BC%E5%BF%B5%E9%81%87%E8%A2%AD%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88) — 1078.7万
+7. [纽约数千人集会悼念遇袭华人厨师](https://www.douyin.com/search/%E7%BA%BD%E7%BA%A6%E6%95%B0%E5%8D%83%E4%BA%BA%E9%9B%86%E4%BC%9A%E6%82%BC%E5%BF%B5%E9%81%87%E8%A2%AD%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88) — 1148万
+8. [环球影城下雪秒变霍格沃茨](https://www.douyin.com/search/%E7%8E%AF%E7%90%83%E5%BD%B1%E5%9F%8E%E4%B8%8B%E9%9B%AA%E7%A7%92%E5%8F%98%E9%9C%8D%E6%A0%BC%E6%B2%83%E8%8C%A8) — 1080万
 9. [混团世界杯国乒力克日本夺冠](https://www.douyin.com/search/%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E4%B9%92%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC%E5%A4%BA%E5%86%A0) — 1076.1万
 10. [上海海港夺队史第2座足协杯冠军](https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E6%B5%B7%E6%B8%AF%E5%A4%BA%E9%98%9F%E5%8F%B2%E7%AC%AC2%E5%BA%A7%E8%B6%B3%E5%8D%8F%E6%9D%AF%E5%86%A0%E5%86%9B) — 960.2万
 
