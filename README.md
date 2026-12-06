@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-06 13:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-06 14:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -37,7 +37,7 @@
 7. [冷都女妆容的韩系御姐味拉满了](https://www.douyin.com/search/%E5%86%B7%E9%83%BD%E5%A5%B3%E5%A6%86%E5%AE%B9%E7%9A%84%E9%9F%A9%E7%B3%BB%E5%BE%A1%E5%A7%90%E5%91%B3%E6%8B%89%E6%BB%A1%E4%BA%86) — 1192.4万
 8. [天问二号首次成功开展小行星采样](https://www.douyin.com/search/%E5%A4%A9%E9%97%AE%E4%BA%8C%E5%8F%B7%E9%A6%96%E6%AC%A1%E6%88%90%E5%8A%9F%E5%BC%80%E5%B1%95%E5%B0%8F%E8%A1%8C%E6%98%9F%E9%87%87%E6%A0%B7) — 1185.2万
 9. [曼联3:1考文垂终结连败](https://www.douyin.com/search/%E6%9B%BC%E8%81%943:1%E8%80%83%E6%96%87%E5%9E%82%E7%BB%88%E7%BB%93%E8%BF%9E%E8%B4%A5) — 1185万
-10. [湘潭夺冠球迷第二现场狂欢](https://www.douyin.com/search/%E6%B9%98%E6%BD%AD%E5%A4%BA%E5%86%A0%E7%90%83%E8%BF%B7%E7%AC%AC%E4%BA%8C%E7%8E%B0%E5%9C%BA%E7%8B%82%E6%AC%A2) — 1146.7万
+10. [大声安利诸暨美食次坞打面](https://www.douyin.com/search/%E5%A4%A7%E5%A3%B0%E5%AE%89%E5%88%A9%E8%AF%B8%E6%9A%A8%E7%BE%8E%E9%A3%9F%E6%AC%A1%E5%9D%9E%E6%89%93%E9%9D%A2) — 1147.3万
 
 ### 小红书
 
