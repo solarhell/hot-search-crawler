@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-06 15:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-06 16:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [北京下雪](https://s.weibo.com/weibo?q=%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA) — 143.4万 · 新
 2. [马航MH370今日重启搜寻](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E4%BB%8A%E6%97%A5%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB%23) — 118万 · 新
-3. [省考](https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83) — 114万 · 新
-4. [Anthropic和OpenAI罕见联合声明](https://s.weibo.com/weibo?q=%23Anthropic%E5%92%8COpenAI%E7%BD%95%E8%A7%81%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%23) — 107.7万 · 新
-5. [又有3550枚BTC被激活](https://s.weibo.com/weibo?q=%23%E5%8F%88%E6%9C%893550%E6%9E%9ABTC%E8%A2%AB%E6%BF%80%E6%B4%BB%23) — 103.9万
-6. [青稚粉丝质疑天霸假赛](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%B2%89%E4%B8%9D%E8%B4%A8%E7%96%91%E5%A4%A9%E9%9C%B8%E5%81%87%E8%B5%9B%23) — 103.9万 · 新
-7. [天问二号首次成功开展小行星采样](https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%97%AE%E4%BA%8C%E5%8F%B7%E9%A6%96%E6%AC%A1%E6%88%90%E5%8A%9F%E5%BC%80%E5%B1%95%E5%B0%8F%E8%A1%8C%E6%98%9F%E9%87%87%E6%A0%B7%23) — 103.9万
-8. [跟妈妈同住一个月听见衰老](https://s.weibo.com/weibo?q=%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81) — 103.8万 · 新
-9. [华人厨师遭殴打去世检察官发声](https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E6%AE%B4%E6%89%93%E5%8E%BB%E4%B8%96%E6%A3%80%E5%AF%9F%E5%AE%98%E5%8F%91%E5%A3%B0%23) — 103.7万 · 新
-10. [张凌赫点头回应田曦薇公主礼](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%82%B9%E5%A4%B4%E5%9B%9E%E5%BA%94%E7%94%B0%E6%9B%A6%E8%96%87%E5%85%AC%E4%B8%BB%E7%A4%BC%23) — 103.6万 · 新
+3. [纽约万人上街抗议高喊马姆达尼在哪里](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E4%B8%87%E4%BA%BA%E4%B8%8A%E8%A1%97%E6%8A%97%E8%AE%AE%E9%AB%98%E5%96%8A%E9%A9%AC%E5%A7%86%E8%BE%BE%E5%B0%BC%E5%9C%A8%E5%93%AA%E9%87%8C%23) — 116.1万 · 新
+4. [省考](https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83) — 114万 · 新
+5. [Anthropic和OpenAI罕见联合声明](https://s.weibo.com/weibo?q=%23Anthropic%E5%92%8COpenAI%E7%BD%95%E8%A7%81%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%23) — 107.7万 · 新
+6. [又有3550枚BTC被激活](https://s.weibo.com/weibo?q=%23%E5%8F%88%E6%9C%893550%E6%9E%9ABTC%E8%A2%AB%E6%BF%80%E6%B4%BB%23) — 103.9万
+7. [青稚粉丝质疑天霸假赛](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%B2%89%E4%B8%9D%E8%B4%A8%E7%96%91%E5%A4%A9%E9%9C%B8%E5%81%87%E8%B5%9B%23) — 103.9万 · 新
+8. [天问二号首次成功开展小行星采样](https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%97%AE%E4%BA%8C%E5%8F%B7%E9%A6%96%E6%AC%A1%E6%88%90%E5%8A%9F%E5%BC%80%E5%B1%95%E5%B0%8F%E8%A1%8C%E6%98%9F%E9%87%87%E6%A0%B7%23) — 103.9万
+9. [跟妈妈同住一个月听见衰老](https://s.weibo.com/weibo?q=%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81) — 103.8万 · 新
+10. [华人厨师遭殴打去世检察官发声](https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E6%AE%B4%E6%89%93%E5%8E%BB%E4%B8%96%E6%A3%80%E5%AF%9F%E5%AE%98%E5%8F%91%E5%A3%B0%23) — 103.7万 · 新
 
 ### 抖音
 
