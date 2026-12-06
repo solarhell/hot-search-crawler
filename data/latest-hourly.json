@@ -1,147 +1,145 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T10:24:23.372602942+08:00",
+  "generated_at": "2026-12-06T11:24:14.578828592+08:00",
   "timezone": "Asia/Shanghai",
   "boards": [
     {
       "platform": "weibo",
       "name": "微博",
       "ok": true,
-      "fetched_at": "2026-12-06T10:24:24.530173969+08:00",
-      "elapsed_ms": 1157,
+      "fetched_at": "2026-12-06T11:24:15.796111419+08:00",
+      "elapsed_ms": 1217,
       "items": [
         {
           "rank": 1,
           "title": "马航MH370今日重启搜寻",
           "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E4%BB%8A%E6%97%A5%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB%23",
-          "hot": 1179856,
-          "tag": "新"
+          "hot": 1134537
         },
         {
           "rank": 2,
-          "title": "近期多位成功学大师集体坍塌",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%BF%91%E6%9C%9F%E5%A4%9A%E4%BD%8D%E6%88%90%E5%8A%9F%E5%AD%A6%E5%A4%A7%E5%B8%88%E9%9B%86%E4%BD%93%E5%9D%8D%E5%A1%8C%23",
-          "hot": 864262
+          "title": "省考",
+          "url": "https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83",
+          "hot": 849196,
+          "tag": "新"
         },
         {
           "rank": 3,
           "title": "中国深空探测新突破",
           "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E6%B7%B1%E7%A9%BA%E6%8E%A2%E6%B5%8B%E6%96%B0%E7%AA%81%E7%A0%B4%23",
-          "hot": 702558,
+          "hot": 669653,
           "tag": "新"
         },
         {
           "rank": 4,
-          "title": "田曦薇李一桐怎么了",
-          "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%E6%80%8E%E4%B9%88%E4%BA%86",
-          "hot": 616219,
-          "tag": "热"
+          "title": "张凌赫跑过去和田曦薇合影",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%91%E8%BF%87%E5%8E%BB%E5%92%8C%E7%94%B0%E6%9B%A6%E8%96%87%E5%90%88%E5%BD%B1%23",
+          "hot": 636017,
+          "tag": "新"
         },
         {
           "rank": 5,
-          "title": "跟妈妈同住一个月听见衰老",
-          "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81",
-          "hot": 403390
+          "title": "山东省考",
+          "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83",
+          "hot": 562742,
+          "tag": "新"
         },
         {
           "rank": 6,
-          "title": "沈腾站起来帮成毅解围",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E7%AB%99%E8%B5%B7%E6%9D%A5%E5%B8%AE%E6%88%90%E6%AF%85%E8%A7%A3%E5%9B%B4%23",
-          "hot": 377596
+          "title": "阿Sa提议拉黑阿娇上后会友期",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%98%BFSa%E6%8F%90%E8%AE%AE%E6%8B%89%E9%BB%91%E9%98%BF%E5%A8%87%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23",
+          "hot": 378773,
+          "tag": "新"
         },
         {
           "rank": 7,
-          "title": "1分钟了解吉坑隧道起火事故始末",
-          "url": "https://s.weibo.com/weibo?q=%231%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E5%A7%8B%E6%9C%AB%23",
-          "hot": 339853,
-          "tag": "新"
+          "title": "跟妈妈同住一个月听见衰老",
+          "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81",
+          "hot": 378644
         },
         {
           "rank": 8,
-          "title": "吉坑隧道起火现场示意图",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E7%8E%B0%E5%9C%BA%E7%A4%BA%E6%84%8F%E5%9B%BE%23",
-          "hot": 305124,
-          "tag": "新"
+          "title": "近期多位成功学大师集体坍塌",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%BF%91%E6%9C%9F%E5%A4%9A%E4%BD%8D%E6%88%90%E5%8A%9F%E5%AD%A6%E5%A4%A7%E5%B8%88%E9%9B%86%E4%BD%93%E5%9D%8D%E5%A1%8C%23",
+          "hot": 378271
         },
         {
           "rank": 9,
-          "title": "南天门计划一战机原地垂直起飞",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E4%B8%80%E6%88%98%E6%9C%BA%E5%8E%9F%E5%9C%B0%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%A3%9E%23",
-          "hot": 305099
+          "title": "上海马拉松",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E9%A9%AC%E6%8B%89%E6%9D%BE",
+          "hot": 378118
         },
         {
           "rank": 10,
-          "title": "家里恶臭瘦十几斤竟因楼上私改管道",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%B6%E9%87%8C%E6%81%B6%E8%87%AD%E7%98%A6%E5%8D%81%E5%87%A0%E6%96%A4%E7%AB%9F%E5%9B%A0%E6%A5%BC%E4%B8%8A%E7%A7%81%E6%94%B9%E7%AE%A1%E9%81%93%23",
-          "hot": 304836
+          "title": "曝iPhoneDuo销量约49.91万",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9DiPhoneDuo%E9%94%80%E9%87%8F%E7%BA%A649.91%E4%B8%87%23",
+          "hot": 377796
         },
         {
           "rank": 11,
-          "title": "张凌赫点头回应田曦薇公主礼",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%82%B9%E5%A4%B4%E5%9B%9E%E5%BA%94%E7%94%B0%E6%9B%A6%E8%96%87%E5%85%AC%E4%B8%BB%E7%A4%BC%23",
-          "hot": 304782,
-          "tag": "热"
+          "title": "纽约声援梁杰才游行现场对峙",
+          "url": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%A3%B0%E6%8F%B4%E6%A2%81%E6%9D%B0%E6%89%8D%E6%B8%B8%E8%A1%8C%E7%8E%B0%E5%9C%BA%E5%AF%B9%E5%B3%99",
+          "hot": 377430,
+          "tag": "新"
         },
         {
           "rank": 12,
-          "title": "浪琴柜姐回复前代言人言论",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B5%AA%E7%90%B4%E6%9F%9C%E5%A7%90%E5%9B%9E%E5%A4%8D%E5%89%8D%E4%BB%A3%E8%A8%80%E4%BA%BA%E8%A8%80%E8%AE%BA%23",
-          "hot": 304547,
+          "title": "曝江疏影结婚了",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86%23",
+          "hot": 377056,
           "tag": "热"
         },
         {
           "rank": 13,
-          "title": "曝江疏影结婚了",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86%23",
-          "hot": 304389,
-          "tag": "热"
+          "title": "特朗普顺走台积电金铲",
+          "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E9%A1%BA%E8%B5%B0%E5%8F%B0%E7%A7%AF%E7%94%B5%E9%87%91%E9%93%B2",
+          "hot": 376829
         },
         {
           "rank": 14,
-          "title": "陆毅女儿出道首秀",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80%23",
-          "hot": 304270,
-          "tag": "热"
+          "title": "浪琴柜姐回复前代言人言论",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B5%AA%E7%90%B4%E6%9F%9C%E5%A7%90%E5%9B%9E%E5%A4%8D%E5%89%8D%E4%BB%A3%E8%A8%80%E4%BA%BA%E8%A8%80%E8%AE%BA%23",
+          "hot": 376493
         },
         {
           "rank": 15,
-          "title": "白小纯 骆驼",
-          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF+%E9%AA%86%E9%A9%BC",
-          "hot": 304132,
+          "title": "白鹿张凌赫内场擦身而过",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%86%85%E5%9C%BA%E6%93%A6%E8%BA%AB%E8%80%8C%E8%BF%87%23",
+          "hot": 376023,
           "tag": "新"
         },
         {
           "rank": 16,
-          "title": "特朗普顺走台积电金铲",
-          "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E9%A1%BA%E8%B5%B0%E5%8F%B0%E7%A7%AF%E7%94%B5%E9%87%91%E9%93%B2",
-          "hot": 303979,
-          "tag": "热"
+          "title": "尖叫之夜提到虞书欣台下表情",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E6%8F%90%E5%88%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E5%8F%B0%E4%B8%8B%E8%A1%A8%E6%83%85%23",
+          "hot": 375788
         },
         {
           "rank": 17,
-          "title": "中国航展上这些首次硬核又震撼",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%B8%8A%E8%BF%99%E4%BA%9B%E9%A6%96%E6%AC%A1%E7%A1%AC%E6%A0%B8%E5%8F%88%E9%9C%87%E6%92%BC%23",
-          "hot": 303735,
+          "title": "田曦薇李一桐 女推踢李一桐",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90+%E5%A5%B3%E6%8E%A8%E8%B8%A2%E6%9D%8E%E4%B8%80%E6%A1%90",
+          "hot": 375536,
           "tag": "新"
         },
         {
           "rank": 18,
-          "title": "尖叫之夜提到虞书欣台下表情",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E6%8F%90%E5%88%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E5%8F%B0%E4%B8%8B%E8%A1%A8%E6%83%85%23",
-          "hot": 303642,
-          "tag": "热"
+          "title": "周文强被刑拘",
+          "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%96%87%E5%BC%BA%E8%A2%AB%E5%88%91%E6%8B%98",
+          "hot": 375071,
+          "tag": "新"
         },
         {
           "rank": 19,
-          "title": "杨紫听到年度演员的反应",
-          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E5%90%AC%E5%88%B0%E5%B9%B4%E5%BA%A6%E6%BC%94%E5%91%98%E7%9A%84%E5%8F%8D%E5%BA%94",
-          "hot": 303372
+          "title": "检察官称遭袭身亡华人厨师是自卫",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%A3%80%E5%AF%9F%E5%AE%98%E7%A7%B0%E9%81%AD%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%98%AF%E8%87%AA%E5%8D%AB%23",
+          "hot": 374958,
+          "tag": "新"
         },
         {
           "rank": 20,
           "title": "特斯拉FSD 撞车视频频出",
           "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD+%E6%92%9E%E8%BD%A6%E8%A7%86%E9%A2%91%E9%A2%91%E5%87%BA",
-          "hot": 303234
+          "hot": 374611
         }
       ]
     },
@@ -149,14 +147,27 @@
       "platform": "douyin",
       "name": "抖音",
       "ok": true,
-      "fetched_at": "2026-12-06T10:24:24.818454642+08:00",
-      "elapsed_ms": 1445,
+      "fetched_at": "2026-12-06T11:24:16.513269627+08:00",
+      "elapsed_ms": 1934,
       "items": [
         {
           "rank": 1,
+          "title": "曼联3:1考文垂终结连败",
+          "url": "https://www.douyin.com/search/%E6%9B%BC%E8%81%943:1%E8%80%83%E6%96%87%E5%9E%82%E7%BB%88%E7%BB%93%E8%BF%9E%E8%B4%A5",
+          "hot": 11850021,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796524597,
+            "label": 1,
+            "sentence_id": "2783950",
+            "video_count": 2
+          }
+        },
+        {
+          "rank": 2,
           "title": "陈伯血战到底杯决赛之夜",
           "url": "https://www.douyin.com/search/%E9%99%88%E4%BC%AF%E8%A1%80%E6%88%98%E5%88%B0%E5%BA%95%E6%9D%AF%E5%86%B3%E8%B5%9B%E4%B9%8B%E5%A4%9C",
-          "hot": 12180428,
+          "hot": 10968553,
           "extra": {
             "discuss_video_count": 1,
             "event_time": 1796479414,
@@ -166,23 +177,10 @@
           }
         },
         {
-          "rank": 2,
-          "title": "隧道内起火应该怎么办",
-          "url": "https://www.douyin.com/search/%E9%9A%A7%E9%81%93%E5%86%85%E8%B5%B7%E7%81%AB%E5%BA%94%E8%AF%A5%E6%80%8E%E4%B9%88%E5%8A%9E",
-          "hot": 11657682,
-          "extra": {
-            "discuss_video_count": 1,
-            "event_time": 1796449233,
-            "label": 3,
-            "sentence_id": "2782384",
-            "video_count": 12
-          }
-        },
-        {
           "rank": 3,
           "title": "我国电力装备提质出海",
           "url": "https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E7%94%B5%E5%8A%9B%E8%A3%85%E5%A4%87%E6%8F%90%E8%B4%A8%E5%87%BA%E6%B5%B7",
-          "hot": 10789818,
+          "hot": 10775621,
           "extra": {
             "discuss_video_count": 1,
             "event_time": 1796522554,
@@ -192,46 +190,46 @@
         },
         {
           "rank": 4,
-          "title": "逆战未来灵笼联动给到夯",
-          "url": "https://www.douyin.com/search/%E9%80%86%E6%88%98%E6%9C%AA%E6%9D%A5%E7%81%B5%E7%AC%BC%E8%81%94%E5%8A%A8%E7%BB%99%E5%88%B0%E5%A4%AF",
-          "hot": 10535400,
+          "title": "隧道内起火应该怎么办",
+          "url": "https://www.douyin.com/search/%E9%9A%A7%E9%81%93%E5%86%85%E8%B5%B7%E7%81%AB%E5%BA%94%E8%AF%A5%E6%80%8E%E4%B9%88%E5%8A%9E",
+          "hot": 10712588,
           "extra": {
             "discuss_video_count": 1,
-            "event_time": 1796469863,
-            "label": 3,
-            "sentence_id": "2783096",
-            "video_count": 3
+            "event_time": 1796449233,
+            "sentence_id": "2782384",
+            "video_count": 12
           }
         },
         {
           "rank": 5,
-          "title": "东北没有让人失望的冬天",
-          "url": "https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E6%B2%A1%E6%9C%89%E8%AE%A9%E4%BA%BA%E5%A4%B1%E6%9C%9B%E7%9A%84%E5%86%AC%E5%A4%A9",
-          "hot": 9931402,
+          "title": "看不出化了妆的伪素颜",
+          "url": "https://www.douyin.com/search/%E7%9C%8B%E4%B8%8D%E5%87%BA%E5%8C%96%E4%BA%86%E5%A6%86%E7%9A%84%E4%BC%AA%E7%B4%A0%E9%A2%9C",
+          "hot": 9876102,
           "extra": {
             "discuss_video_count": 1,
-            "event_time": 1796458460,
-            "sentence_id": "2782699",
+            "event_time": 1796448226,
+            "sentence_id": "2782316",
             "video_count": 3
           }
         },
         {
           "rank": 6,
-          "title": "听说峨眉弟子的武器是发簪",
-          "url": "https://www.douyin.com/search/%E5%90%AC%E8%AF%B4%E5%B3%A8%E7%9C%89%E5%BC%9F%E5%AD%90%E7%9A%84%E6%AD%A6%E5%99%A8%E6%98%AF%E5%8F%91%E7%B0%AA",
-          "hot": 9661514,
+          "title": "曼城1:1布伦特福德",
+          "url": "https://www.douyin.com/search/%E6%9B%BC%E5%9F%8E1:1%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7",
+          "hot": 9833617,
           "extra": {
             "discuss_video_count": 1,
-            "event_time": 1796469794,
-            "sentence_id": "2783093",
-            "video_count": 1
+            "event_time": 1796522392,
+            "label": 1,
+            "sentence_id": "2783853",
+            "video_count": 2
           }
         },
         {
           "rank": 7,
           "title": "当我把年轻人的大集搬进村里",
           "url": "https://www.douyin.com/search/%E5%BD%93%E6%88%91%E6%8A%8A%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E5%A4%A7%E9%9B%86%E6%90%AC%E8%BF%9B%E6%9D%91%E9%87%8C",
-          "hot": 8146739,
+          "hot": 8780335,
           "extra": {
             "discuss_video_count": 1,
             "event_time": 1796519409,
@@ -244,10 +242,11 @@
           "rank": 8,
           "title": "火旺动画开播",
           "url": "https://www.douyin.com/search/%E7%81%AB%E6%97%BA%E5%8A%A8%E7%94%BB%E5%BC%80%E6%92%AD",
-          "hot": 8088886,
+          "hot": 8636420,
           "extra": {
             "discuss_video_count": 1,
             "event_time": 1796461293,
+            "label": 3,
             "sentence_id": "2782789",
             "video_count": 3
           }
@@ -256,55 +255,57 @@
           "rank": 9,
           "title": "我不是戏神黄昏社闯入尖叫红毯",
           "url": "https://www.douyin.com/search/%E6%88%91%E4%B8%8D%E6%98%AF%E6%88%8F%E7%A5%9E%E9%BB%84%E6%98%8F%E7%A4%BE%E9%97%AF%E5%85%A5%E5%B0%96%E5%8F%AB%E7%BA%A2%E6%AF%AF",
-          "hot": 7839700,
+          "hot": 8626797,
           "extra": {
             "discuss_video_count": 1,
             "event_time": 1796461654,
+            "label": 3,
             "sentence_id": "2782809",
             "video_count": 3
           }
         },
         {
           "rank": 10,
-          "title": "看不出化了妆的伪素颜",
-          "url": "https://www.douyin.com/search/%E7%9C%8B%E4%B8%8D%E5%87%BA%E5%8C%96%E4%BA%86%E5%A6%86%E7%9A%84%E4%BC%AA%E7%B4%A0%E9%A2%9C",
-          "hot": 7795571,
+          "title": "逆战未来灵笼联动给到夯",
+          "url": "https://www.douyin.com/search/%E9%80%86%E6%88%98%E6%9C%AA%E6%9D%A5%E7%81%B5%E7%AC%BC%E8%81%94%E5%8A%A8%E7%BB%99%E5%88%B0%E5%A4%AF",
+          "hot": 8597336,
           "extra": {
             "discuss_video_count": 1,
-            "event_time": 1796448226,
-            "sentence_id": "2782316",
+            "event_time": 1796469863,
+            "sentence_id": "2783096",
             "video_count": 3
           }
         },
         {
           "rank": 11,
-          "title": "感受沈阳的N种打开方式",
-          "url": "https://www.douyin.com/search/%E6%84%9F%E5%8F%97%E6%B2%88%E9%98%B3%E7%9A%84N%E7%A7%8D%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F",
-          "hot": 7794723,
+          "title": "东北没有让人失望的冬天",
+          "url": "https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E6%B2%A1%E6%9C%89%E8%AE%A9%E4%BA%BA%E5%A4%B1%E6%9C%9B%E7%9A%84%E5%86%AC%E5%A4%A9",
+          "hot": 8582787,
           "extra": {
             "discuss_video_count": 1,
-            "event_time": 1796436022,
-            "sentence_id": "2781907",
-            "video_count": 2
+            "event_time": 1796458460,
+            "sentence_id": "2782699",
+            "video_count": 3
           }
         },
         {
           "rank": 12,
-          "title": "圣诞节美甲可以安排起来了",
-          "url": "https://www.douyin.com/search/%E5%9C%A3%E8%AF%9E%E8%8A%82%E7%BE%8E%E7%94%B2%E5%8F%AF%E4%BB%A5%E5%AE%89%E6%8E%92%E8%B5%B7%E6%9D%A5%E4%BA%86",
-          "hot": 7788589,
+          "title": "跟着晓艳老师在抖音学英语",
+          "url": "https://www.douyin.com/search/%E8%B7%9F%E7%9D%80%E6%99%93%E8%89%B3%E8%80%81%E5%B8%88%E5%9C%A8%E6%8A%96%E9%9F%B3%E5%AD%A6%E8%8B%B1%E8%AF%AD",
+          "hot": 8358609,
           "extra": {
             "discuss_video_count": 1,
-            "event_time": 1796465573,
-            "sentence_id": "2782940",
-            "video_count": 1
+            "event_time": 1796459979,
+            "label": 3,
+            "sentence_id": "2782757",
+            "video_count": 3
           }
         },
         {
           "rank": 13,
           "title": "当心“流感”谣言换马甲",
           "url": "https://www.douyin.com/search/%E5%BD%93%E5%BF%83%E2%80%9C%E6%B5%81%E6%84%9F%E2%80%9D%E8%B0%A3%E8%A8%80%E6%8D%A2%E9%A9%AC%E7%94%B2",
-          "hot": 7786856,
+          "hot": 8254013,
           "extra": {
             "discuss_video_count": 1,
             "event_time": 1796473156,
@@ -315,9 +316,58 @@
         },
         {
           "rank": 14,
+          "title": "5米高花馍喜狮祝贺中餐申遗成功",
+          "url": "https://www.douyin.com/search/5%E7%B1%B3%E9%AB%98%E8%8A%B1%E9%A6%8D%E5%96%9C%E7%8B%AE%E7%A5%9D%E8%B4%BA%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F",
+          "hot": 7821439,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796523666,
+            "label": 1,
+            "sentence_id": "2783908",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 15,
+          "title": "感受沈阳的N种打开方式",
+          "url": "https://www.douyin.com/search/%E6%84%9F%E5%8F%97%E6%B2%88%E9%98%B3%E7%9A%84N%E7%A7%8D%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F",
+          "hot": 7811446,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796436022,
+            "sentence_id": "2781907",
+            "video_count": 2
+          }
+        },
+        {
+          "rank": 16,
+          "title": "滑雪穿搭跟我学",
+          "url": "https://www.douyin.com/search/%E6%BB%91%E9%9B%AA%E7%A9%BF%E6%90%AD%E8%B7%9F%E6%88%91%E5%AD%A6",
+          "hot": 7803611,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796379265,
+            "sentence_id": "2781069",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 17,
+          "title": "2026上海马拉松鸣枪起跑",
+          "url": "https://www.douyin.com/search/2026%E4%B8%8A%E6%B5%B7%E9%A9%AC%E6%8B%89%E6%9D%BE%E9%B8%A3%E6%9E%AA%E8%B5%B7%E8%B7%91",
+          "hot": 7797474,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796517874,
+            "sentence_id": "2783719",
+            "video_count": 5
+          }
+        },
+        {
+          "rank": 18,
           "title": "必须找个图配金志文的硬曲小熊",
           "url": "https://www.douyin.com/search/%E5%BF%85%E9%A1%BB%E6%89%BE%E4%B8%AA%E5%9B%BE%E9%85%8D%E9%87%91%E5%BF%97%E6%96%87%E7%9A%84%E7%A1%AC%E6%9B%B2%E5%B0%8F%E7%86%8A",
-          "hot": 7786091,
+          "hot": 7794895,
           "extra": {
             "discuss_video_count": 1,
             "event_time": 1796490592,
@@ -327,49 +377,10 @@
           }
         },
         {
-          "rank": 15,
-          "title": "明星工作室都开始叮铃铃了",
-          "url": "https://www.douyin.com/search/%E6%98%8E%E6%98%9F%E5%B7%A5%E4%BD%9C%E5%AE%A4%E9%83%BD%E5%BC%80%E5%A7%8B%E5%8F%AE%E9%93%83%E9%93%83%E4%BA%86",
-          "hot": 7777648,
-          "extra": {
-            "discuss_video_count": 1,
-            "event_time": 1796458335,
-            "label": 9,
-            "sentence_id": "2782693",
-            "video_count": 9
-          }
-        },
-        {
-          "rank": 16,
-          "title": "这是最权威的覆面系变装",
-          "url": "https://www.douyin.com/search/%E8%BF%99%E6%98%AF%E6%9C%80%E6%9D%83%E5%A8%81%E7%9A%84%E8%A6%86%E9%9D%A2%E7%B3%BB%E5%8F%98%E8%A3%85",
-          "hot": 7765593,
-          "extra": {
-            "discuss_video_count": 1,
-            "event_time": 1796467968,
-            "label": 9,
-            "sentence_id": "2783027",
-            "video_count": 3
-          }
-        },
-        {
-          "rank": 17,
-          "title": "2026上海马拉松鸣枪起跑",
-          "url": "https://www.douyin.com/search/2026%E4%B8%8A%E6%B5%B7%E9%A9%AC%E6%8B%89%E6%9D%BE%E9%B8%A3%E6%9E%AA%E8%B5%B7%E8%B7%91",
-          "hot": 7760222,
-          "extra": {
-            "discuss_video_count": 1,
-            "event_time": 1796517874,
-            "label": 1,
-            "sentence_id": "2783719",
-            "video_count": 5
-          }
-        },
-        {
-          "rank": 18,
+          "rank": 19,
           "title": "逐玉尖叫之夜年度剧王",
           "url": "https://www.douyin.com/search/%E9%80%90%E7%8E%89%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B",
-          "hot": 7758024,
+          "hot": 7780258,
           "extra": {
             "discuss_video_count": 1,
             "event_time": 1796478283,
@@ -378,27 +389,16 @@
           }
         },
         {
-          "rank": 19,
-          "title": "滑雪穿搭跟我学",
-          "url": "https://www.douyin.com/search/%E6%BB%91%E9%9B%AA%E7%A9%BF%E6%90%AD%E8%B7%9F%E6%88%91%E5%AD%A6",
-          "hot": 7754944,
-          "extra": {
-            "discuss_video_count": 1,
-            "event_time": 1796379265,
-            "sentence_id": "2781069",
-            "video_count": 3
-          }
-        },
-        {
           "rank": 20,
-          "title": "刘晓艳来三角洲教四六级了",
-          "url": "https://www.douyin.com/search/%E5%88%98%E6%99%93%E8%89%B3%E6%9D%A5%E4%B8%89%E8%A7%92%E6%B4%B2%E6%95%99%E5%9B%9B%E5%85%AD%E7%BA%A7%E4%BA%86",
-          "hot": 7748492,
+          "title": "明星工作室都开始叮铃铃了",
+          "url": "https://www.douyin.com/search/%E6%98%8E%E6%98%9F%E5%B7%A5%E4%BD%9C%E5%AE%A4%E9%83%BD%E5%BC%80%E5%A7%8B%E5%8F%AE%E9%93%83%E9%93%83%E4%BA%86",
+          "hot": 7779194,
           "extra": {
             "discuss_video_count": 1,
-            "event_time": 1796469524,
-            "sentence_id": "2783086",
-            "video_count": 4
+            "event_time": 1796458335,
+            "label": 9,
+            "sentence_id": "2782693",
+            "video_count": 9
           }
         }
       ]
@@ -407,8 +407,8 @@
       "platform": "xiaohongshu",
       "name": "小红书",
       "ok": true,
-      "fetched_at": "2026-12-06T10:24:23.782070432+08:00",
-      "elapsed_ms": 409,
+      "fetched_at": "2026-12-06T11:24:15.331533434+08:00",
+      "elapsed_ms": 752,
       "items": [
         {
           "rank": 1,
