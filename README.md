@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-06 19:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-06 20:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -20,11 +20,11 @@
 3. [马航MH370今日重启搜寻](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E4%BB%8A%E6%97%A5%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB%23) — 118万 · 新
 4. [纽约市长就华人厨师遇袭身亡表态](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%B0%B1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E8%A1%A8%E6%80%81%23) — 117.7万 · 新
 5. [省考](https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83) — 114万 · 新
-6. [Anthropic和OpenAI罕见联合声明](https://s.weibo.com/weibo?q=%23Anthropic%E5%92%8COpenAI%E7%BD%95%E8%A7%81%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%23) — 107.7万 · 新
-7. [纽约市长回应华人厨师被殴身亡](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1%23) — 105.8万 · 新
-8. [纽约华人社区已为梁杰才募集300万元](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%E7%A4%BE%E5%8C%BA%E5%B7%B2%E4%B8%BA%E6%A2%81%E6%9D%B0%E6%89%8D%E5%8B%9F%E9%9B%86300%E4%B8%87%E5%85%83%23) — 105.5万 · 新
-9. [又有3550枚BTC被激活](https://s.weibo.com/weibo?q=%23%E5%8F%88%E6%9C%893550%E6%9E%9ABTC%E8%A2%AB%E6%BF%80%E6%B4%BB%23) — 103.9万
-10. [青稚粉丝质疑天霸假赛](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%B2%89%E4%B8%9D%E8%B4%A8%E7%96%91%E5%A4%A9%E9%9C%B8%E5%81%87%E8%B5%9B%23) — 103.9万 · 新
+6. [纽约华人社区已为梁杰才募集300万元](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%E7%A4%BE%E5%8C%BA%E5%B7%B2%E4%B8%BA%E6%A2%81%E6%9D%B0%E6%89%8D%E5%8B%9F%E9%9B%86300%E4%B8%87%E5%85%83%23) — 108万 · 新
+7. [法拉第未来被纳斯达克通知退市](https://s.weibo.com/weibo?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E8%A2%AB%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E9%80%9A%E7%9F%A5%E9%80%80%E5%B8%82%23) — 108万 · 新
+8. [Anthropic和OpenAI罕见联合声明](https://s.weibo.com/weibo?q=%23Anthropic%E5%92%8COpenAI%E7%BD%95%E8%A7%81%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%23) — 107.7万 · 新
+9. [中国展示月壤全家福](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%B1%95%E7%A4%BA%E6%9C%88%E5%A3%A4%E5%85%A8%E5%AE%B6%E7%A6%8F%23) — 106.2万
+10. [纽约市长回应华人厨师被殴身亡](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1%23) — 105.8万 · 新
 
 ### 抖音
 
