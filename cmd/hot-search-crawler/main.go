@@ -3,7 +3,8 @@ package main
 
 import (
 	"context"
-	"encoding/json"
+	"encoding/json/jsontext"
+	"encoding/json/v2"
 	"errors"
 	"flag"
 	"fmt"
@@ -116,7 +117,7 @@ func runCrawl(args []string, stdout, stderr io.Writer, daemon bool) int {
 
 	if cfg.dryRun {
 		snapshot := crawl.Run(context.Background(), sources, crawlOpts)
-		data, err := json.MarshalIndent(snapshot, "", "  ")
+		data, err := json.Marshal(snapshot, jsontext.WithIndent("  "))
 		if err != nil {
 			logger.Error("序列化快照失败", "error", err)
 			return 1

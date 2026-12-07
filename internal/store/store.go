@@ -2,7 +2,8 @@
 package store
 
 import (
-	"encoding/json"
+	"encoding/json/jsontext"
+	"encoding/json/v2"
 	"errors"
 	"fmt"
 	"os"
@@ -36,7 +37,7 @@ type SummaryBoard struct {
 type SummaryItem struct {
 	Title       string    `json:"title"`
 	URL         string    `json:"url,omitempty"`
-	Hot         int64     `json:"hot,omitempty"`
+	Hot         int64     `json:"hot,omitzero"`
 	HotText     string    `json:"hot_text,omitempty"`
 	Tag         string    `json:"tag,omitempty"`
 	BestRank    int       `json:"best_rank"`
@@ -285,7 +286,7 @@ func isHourFile(name string) bool {
 }
 
 func writeJSON(path string, value any) error {
-	data, err := json.MarshalIndent(value, "", "  ")
+	data, err := json.Marshal(value, jsontext.WithIndent("  "))
 	if err != nil {
 		return err
 	}
