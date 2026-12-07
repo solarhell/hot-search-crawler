@@ -59,7 +59,7 @@ func TestRunKeepsSourceOrderAndRanks(t *testing.T) {
 		}},
 	}
 
-	snapshot := Run(context.Background(), sources, testOptions(now))
+	snapshot := Run(t.Context(), sources, testOptions(now))
 
 	if len(snapshot.Boards) != 2 {
 		t.Fatalf("boards = %d, want 2", len(snapshot.Boards))
@@ -86,7 +86,7 @@ func TestRunTopLimit(t *testing.T) {
 	opts := testOptions(now)
 	opts.Top = 2
 
-	snapshot := Run(context.Background(), []source.Source{src}, opts)
+	snapshot := Run(t.Context(), []source.Source{src}, opts)
 	if len(snapshot.Boards[0].Items) != 2 {
 		t.Fatalf("items = %d, want 2", len(snapshot.Boards[0].Items))
 	}
@@ -99,7 +99,7 @@ func TestRunPartialFailure(t *testing.T) {
 		&fakeSource{id: "douyin", name: "抖音", err: errors.New("boom")},
 	}
 
-	snapshot := Run(context.Background(), sources, testOptions(now))
+	snapshot := Run(t.Context(), sources, testOptions(now))
 
 	if !snapshot.Boards[0].OK {
 		t.Error("weibo 应成功")
@@ -116,7 +116,7 @@ func TestRunEmptyItemsIsFailure(t *testing.T) {
 	now := time.Date(2026, 10, 30, 9, 5, 0, 0, time.UTC)
 	src := &fakeSource{id: "weibo", name: "微博", items: nil}
 
-	snapshot := Run(context.Background(), []source.Source{src}, testOptions(now))
+	snapshot := Run(t.Context(), []source.Source{src}, testOptions(now))
 	if snapshot.Boards[0].OK {
 		t.Fatal("空结果应视为失败")
 	}
@@ -137,7 +137,7 @@ func TestRunRetriesTemporaryFailure(t *testing.T) {
 	opts := testOptions(now)
 	opts.Retries = 1
 
-	snapshot := Run(context.Background(), []source.Source{src}, opts)
+	snapshot := Run(t.Context(), []source.Source{src}, opts)
 	if !snapshot.Boards[0].OK {
 		t.Fatalf("重试后应成功: %+v", snapshot.Boards[0])
 	}
@@ -161,7 +161,7 @@ func TestRunDoesNotRetryThrottle(t *testing.T) {
 	opts := testOptions(now)
 	opts.Retries = 3
 
-	snapshot := Run(context.Background(), []source.Source{src}, opts)
+	snapshot := Run(t.Context(), []source.Source{src}, opts)
 	if snapshot.Boards[0].OK {
 		t.Fatal("限流应失败")
 	}
