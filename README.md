@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-07 20:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-07 21:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -24,7 +24,7 @@
 7. [优衣库回应VOGUE穿搭挑战争议](https://s.weibo.com/weibo?q=%23%E4%BC%98%E8%A1%A3%E5%BA%93%E5%9B%9E%E5%BA%94VOGUE%E7%A9%BF%E6%90%AD%E6%8C%91%E6%88%98%E4%BA%89%E8%AE%AE%23) — 126.3万 · 新
 8. [女子辞职后发现怀孕仲裁复职被驳](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%BE%9E%E8%81%8C%E5%90%8E%E5%8F%91%E7%8E%B0%E6%80%80%E5%AD%95%E4%BB%B2%E8%A3%81%E5%A4%8D%E8%81%8C%E8%A2%AB%E9%A9%B3%23) — 125.8万 · 新
 9. [特朗普回应华人厨师被殴打后身亡](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E6%89%93%E5%90%8E%E8%BA%AB%E4%BA%A1%23) — 123.6万 · 新
-10. [纽约地铁又发生一起命案](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E5%8F%91%E7%94%9F%E4%B8%80%E8%B5%B7%E5%91%BD%E6%A1%88%23) — 115.4万 · 新
+10. [社保基金股票投资上限40%](https://s.weibo.com/weibo?q=%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E8%82%A1%E7%A5%A8%E6%8A%95%E8%B5%84%E4%B8%8A%E9%99%9040%25) — 115.7万 · 新
 
 ### 抖音
 
