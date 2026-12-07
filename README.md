@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-07 12:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-07 13:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [曝后会友期第二季选人](https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E7%AC%AC%E4%BA%8C%E5%AD%A3%E9%80%89%E4%BA%BA%23) — 158.3万 · 新
 2. [女子辞职后发现怀孕仲裁复职被驳](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%BE%9E%E8%81%8C%E5%90%8E%E5%8F%91%E7%8E%B0%E6%80%80%E5%AD%95%E4%BB%B2%E8%A3%81%E5%A4%8D%E8%81%8C%E8%A2%AB%E9%A9%B3%23) — 125.8万 · 新
 3. [特朗普回应华人厨师被殴打后身亡](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E6%89%93%E5%90%8E%E8%BA%AB%E4%BA%A1%23) — 123.6万 · 新
-4. [大雪节气氛围感拉满](https://s.weibo.com/weibo?q=%23%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1%23) — 96.7万 · 新
-5. [丞磊只发和王楚然合照引粉丝不满](https://s.weibo.com/weibo?q=%23%E4%B8%9E%E7%A3%8A%E5%8F%AA%E5%8F%91%E5%92%8C%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%90%88%E7%85%A7%E5%BC%95%E7%B2%89%E4%B8%9D%E4%B8%8D%E6%BB%A1%23) — 96万 · 新
-6. [现在就出发被芒果的后会友期截了](https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%E8%A2%AB%E8%8A%92%E6%9E%9C%E7%9A%84%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%88%AA%E4%BA%86%23) — 95.6万 · 新
-7. [江西萍乡一烟花爆竹厂发生爆炸](https://s.weibo.com/weibo?q=%23%E6%B1%9F%E8%A5%BF%E8%90%8D%E4%B9%A1%E4%B8%80%E7%83%9F%E8%8A%B1%E7%88%86%E7%AB%B9%E5%8E%82%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8%23) — 93.7万 · 新
-8. [12岁男孩踩死华人厨师最多只关18个月](https://s.weibo.com/weibo?q=%2312%E5%B2%81%E7%94%B7%E5%AD%A9%E8%B8%A9%E6%AD%BB%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%9C%80%E5%A4%9A%E5%8F%AA%E5%85%B318%E4%B8%AA%E6%9C%88%23) — 93.4万 · 热
-9. [大雪](https://s.weibo.com/weibo?q=%E5%A4%A7%E9%9B%AA) — 88.1万 · 新
-10. [大G一年跌5到80万](https://s.weibo.com/weibo?q=%E5%A4%A7G%E4%B8%80%E5%B9%B4%E8%B7%8C5%E5%88%B080%E4%B8%87) — 82.5万 · 新
+4. [优衣库回应VOGUE穿搭挑战争议](https://s.weibo.com/weibo?q=%23%E4%BC%98%E8%A1%A3%E5%BA%93%E5%9B%9E%E5%BA%94VOGUE%E7%A9%BF%E6%90%AD%E6%8C%91%E6%88%98%E4%BA%89%E8%AE%AE%23) — 117万 · 新
+5. [大雪节气氛围感拉满](https://s.weibo.com/weibo?q=%23%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1%23) — 96.7万 · 新
+6. [丞磊只发和王楚然合照引粉丝不满](https://s.weibo.com/weibo?q=%23%E4%B8%9E%E7%A3%8A%E5%8F%AA%E5%8F%91%E5%92%8C%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%90%88%E7%85%A7%E5%BC%95%E7%B2%89%E4%B8%9D%E4%B8%8D%E6%BB%A1%23) — 96万 · 新
+7. [现在就出发被芒果的后会友期截了](https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%E8%A2%AB%E8%8A%92%E6%9E%9C%E7%9A%84%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%88%AA%E4%BA%86%23) — 95.6万 · 新
+8. [江西萍乡一烟花爆竹厂发生爆炸](https://s.weibo.com/weibo?q=%23%E6%B1%9F%E8%A5%BF%E8%90%8D%E4%B9%A1%E4%B8%80%E7%83%9F%E8%8A%B1%E7%88%86%E7%AB%B9%E5%8E%82%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8%23) — 93.7万 · 新
+9. [12岁男孩踩死华人厨师最多只关18个月](https://s.weibo.com/weibo?q=%2312%E5%B2%81%E7%94%B7%E5%AD%A9%E8%B8%A9%E6%AD%BB%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%9C%80%E5%A4%9A%E5%8F%AA%E5%85%B318%E4%B8%AA%E6%9C%88%23) — 93.4万 · 热
+10. [2026中国航展开幕](https://s.weibo.com/weibo?q=%232026%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E5%BC%80%E5%B9%95%23) — 92.2万
 
 ### 抖音
 
 1. [吴宜泽成首位00后斯诺克世界第一](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E9%A6%96%E4%BD%8D00%E5%90%8E%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80) — 1240.2万
 2. [美股12月7日启动23小时交易](https://www.douyin.com/search/%E7%BE%8E%E8%82%A112%E6%9C%887%E6%97%A5%E5%90%AF%E5%8A%A823%E5%B0%8F%E6%97%B6%E4%BA%A4%E6%98%93) — 1210.8万
-3. [马竞5:6贝蒂斯](https://www.douyin.com/search/%E9%A9%AC%E7%AB%9E5:6%E8%B4%9D%E8%92%82%E6%96%AF) — 1209.3万
-4. [AG卫冕2026CFS冠军](https://www.douyin.com/search/AG%E5%8D%AB%E5%86%952026CFS%E5%86%A0%E5%86%9B) — 1209.2万
-5. [大同古城落雪氛围感拉满](https://www.douyin.com/search/%E5%A4%A7%E5%90%8C%E5%8F%A4%E5%9F%8E%E8%90%BD%E9%9B%AA%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1) — 1209.1万
-6. [吴宜泽获斯诺克英锦赛亚军](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD%E8%8E%B7%E6%96%AF%E8%AF%BA%E5%85%8B%E8%8B%B1%E9%94%A6%E8%B5%9B%E4%BA%9A%E5%86%9B) — 1208.8万
-7. [特朗普回应华人厨师被殴身亡](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1) — 1208.4万
-8. [今日大雪](https://www.douyin.com/search/%E4%BB%8A%E6%97%A5%E5%A4%A7%E9%9B%AA) — 1205.1万
-9. [中国海上风电占全球一半以上](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%8A%E9%A3%8E%E7%94%B5%E5%8D%A0%E5%85%A8%E7%90%83%E4%B8%80%E5%8D%8A%E4%BB%A5%E4%B8%8A) — 1195.3万
-10. [用破古西坡哟打开冬日穿搭](https://www.douyin.com/search/%E7%94%A8%E7%A0%B4%E5%8F%A4%E8%A5%BF%E5%9D%A1%E5%93%9F%E6%89%93%E5%BC%80%E5%86%AC%E6%97%A5%E7%A9%BF%E6%90%AD) — 1189.4万
+3. [上海男篮裁掉拉塞尔](https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E7%94%B7%E7%AF%AE%E8%A3%81%E6%8E%89%E6%8B%89%E5%A1%9E%E5%B0%94) — 1210.7万
+4. [特朗普回应华人厨师被殴身亡](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1) — 1210.6万
+5. [马竞5:6贝蒂斯](https://www.douyin.com/search/%E9%A9%AC%E7%AB%9E5:6%E8%B4%9D%E8%92%82%E6%96%AF) — 1209.3万
+6. [AG卫冕2026CFS冠军](https://www.douyin.com/search/AG%E5%8D%AB%E5%86%952026CFS%E5%86%A0%E5%86%9B) — 1209.2万
+7. [大同古城落雪氛围感拉满](https://www.douyin.com/search/%E5%A4%A7%E5%90%8C%E5%8F%A4%E5%9F%8E%E8%90%BD%E9%9B%AA%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1) — 1209.1万
+8. [吴宜泽获斯诺克英锦赛亚军](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD%E8%8E%B7%E6%96%AF%E8%AF%BA%E5%85%8B%E8%8B%B1%E9%94%A6%E8%B5%9B%E4%BA%9A%E5%86%9B) — 1208.8万
+9. [多款国产新装备在航展首秀](https://www.douyin.com/search/%E5%A4%9A%E6%AC%BE%E5%9B%BD%E4%BA%A7%E6%96%B0%E8%A3%85%E5%A4%87%E5%9C%A8%E8%88%AA%E5%B1%95%E9%A6%96%E7%A7%80) — 1208万
+10. [今日大雪](https://www.douyin.com/search/%E4%BB%8A%E6%97%A5%E5%A4%A7%E9%9B%AA) — 1205.1万
 
 ### 小红书
 
