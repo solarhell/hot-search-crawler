@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-08 05:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-08 06:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -37,7 +37,7 @@
 7. [英媒称曼城将被扣207分](https://www.douyin.com/search/%E8%8B%B1%E5%AA%92%E7%A7%B0%E6%9B%BC%E5%9F%8E%E5%B0%86%E8%A2%AB%E6%89%A3207%E5%88%86) — 1110.5万
 8. [南北方就这样在两个季节](https://www.douyin.com/search/%E5%8D%97%E5%8C%97%E6%96%B9%E5%B0%B1%E8%BF%99%E6%A0%B7%E5%9C%A8%E4%B8%A4%E4%B8%AA%E5%AD%A3%E8%8A%82) — 1068.2万
 9. [请选择你的冬日本命旅行](https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E5%86%AC%E6%97%A5%E6%9C%AC%E5%91%BD%E6%97%85%E8%A1%8C) — 1054.2万
-10. [爸妈勇闯后浪秘密基地](https://www.douyin.com/search/%E7%88%B8%E5%A6%88%E5%8B%87%E9%97%AF%E5%90%8E%E6%B5%AA%E7%A7%98%E5%AF%86%E5%9F%BA%E5%9C%B0) — 943.6万
+10. [特朗普批准为梁杰财家人发签证](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%B9%E5%87%86%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%AE%B6%E4%BA%BA%E5%8F%91%E7%AD%BE%E8%AF%81) — 943.6万
 
 ### 小红书
 
