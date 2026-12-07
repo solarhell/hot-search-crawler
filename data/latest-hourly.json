@@ -1,147 +1,143 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T23:24:29.181907849+08:00",
+  "generated_at": "2026-12-08T00:24:32.840861455+08:00",
   "timezone": "Asia/Shanghai",
   "boards": [
     {
       "platform": "weibo",
       "name": "微博",
       "ok": true,
-      "fetched_at": "2026-12-07T23:24:30.332688922+08:00",
-      "elapsed_ms": 1150,
+      "fetched_at": "2026-12-08T00:24:34.054494934+08:00",
+      "elapsed_ms": 1213,
       "items": [
         {
           "rank": 1,
           "title": "178厘米儿子不满14岁还得挂儿科",
           "url": "https://s.weibo.com/weibo?q=%23178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%23",
-          "hot": 1168439,
+          "hot": 910028,
           "tag": "热"
         },
         {
           "rank": 2,
-          "title": "社保基金股票投资上限40%",
-          "url": "https://s.weibo.com/weibo?q=%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E8%82%A1%E7%A5%A8%E6%8A%95%E8%B5%84%E4%B8%8A%E9%99%9040%25",
-          "hot": 848452
+          "title": "两名试飞员牺牲前说再做一遍一二三",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%90%8D%E8%AF%95%E9%A3%9E%E5%91%98%E7%89%BA%E7%89%B2%E5%89%8D%E8%AF%B4%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D%E4%B8%80%E4%BA%8C%E4%B8%89",
+          "hot": 665804
         },
         {
           "rank": 3,
           "title": "文化中国行大雪节气",
           "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%8C%96%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94%23",
-          "hot": 684283
+          "hot": 541395
         },
         {
           "rank": 4,
           "title": "网传秦岚辛芷蕾胡先煦赵昭仪新综艺",
           "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E4%BC%A0%E7%A7%A6%E5%B2%9A%E8%BE%9B%E8%8A%B7%E8%95%BE%E8%83%A1%E5%85%88%E7%85%A6%E8%B5%B5%E6%98%AD%E4%BB%AA%E6%96%B0%E7%BB%BC%E8%89%BA%23",
-          "hot": 501164,
+          "hot": 538001,
           "tag": "综艺"
         },
         {
           "rank": 5,
-          "title": "两名试飞员牺牲前说再做一遍一二三",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%90%8D%E8%AF%95%E9%A3%9E%E5%91%98%E7%89%BA%E7%89%B2%E5%89%8D%E8%AF%B4%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D%E4%B8%80%E4%BA%8C%E4%B8%89",
-          "hot": 362411,
-          "tag": "热"
+          "title": "社保基金股票投资上限40%",
+          "url": "https://s.weibo.com/weibo?q=%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E8%82%A1%E7%A5%A8%E6%8A%95%E8%B5%84%E4%B8%8A%E9%99%9040%25",
+          "hot": 526465
         },
         {
           "rank": 6,
           "title": "纽约地铁又发生一起命案",
           "url": "https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E5%8F%91%E7%94%9F%E4%B8%80%E8%B5%B7%E5%91%BD%E6%A1%88%23",
-          "hot": 355214
+          "hot": 520235
         },
         {
           "rank": 7,
-          "title": "黄金又有重磅信号",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E9%87%91%E5%8F%88%E6%9C%89%E9%87%8D%E7%A3%85%E4%BF%A1%E5%8F%B7%23",
-          "hot": 311517,
-          "tag": "新"
+          "title": "现发4第九期封神",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%8F%914%E7%AC%AC%E4%B9%9D%E6%9C%9F%E5%B0%81%E7%A5%9E%23",
+          "hot": 513459,
+          "tag": "综艺"
         },
         {
           "rank": 8,
-          "title": "刘涛飞奔迎接王子文",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B6%9B%E9%A3%9E%E5%A5%94%E8%BF%8E%E6%8E%A5%E7%8E%8B%E5%AD%90%E6%96%87%23",
-          "hot": 293657,
-          "tag": "综艺"
+          "title": "印度网红拍干净列车被垃圾抢镜",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E7%BD%91%E7%BA%A2%E6%8B%8D%E5%B9%B2%E5%87%80%E5%88%97%E8%BD%A6%E8%A2%AB%E5%9E%83%E5%9C%BE%E6%8A%A2%E9%95%9C",
+          "hot": 504509
         },
         {
           "rank": 9,
-          "title": "现发4第九期封神",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%8F%914%E7%AC%AC%E4%B9%9D%E6%9C%9F%E5%B0%81%E7%A5%9E%23",
-          "hot": 285986,
-          "tag": "综艺"
+          "title": "梁杰财家属称不想要仇恨或报复",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%AE%B6%E5%B1%9E%E7%A7%B0%E4%B8%8D%E6%83%B3%E8%A6%81%E4%BB%87%E6%81%A8%E6%88%96%E6%8A%A5%E5%A4%8D%23",
+          "hot": 500792
         },
         {
           "rank": 10,
-          "title": "A股定心丸来了",
-          "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E5%AE%9A%E5%BF%83%E4%B8%B8%E6%9D%A5%E4%BA%86%23",
-          "hot": 256912
+          "title": "刘涛飞奔迎接王子文",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B6%9B%E9%A3%9E%E5%A5%94%E8%BF%8E%E6%8E%A5%E7%8E%8B%E5%AD%90%E6%96%87%23",
+          "hot": 489606,
+          "tag": "综艺"
         },
         {
           "rank": 11,
-          "title": "女童抑郁住院期间遭患者家属猥亵",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E6%8A%91%E9%83%81%E4%BD%8F%E9%99%A2%E6%9C%9F%E9%97%B4%E9%81%AD%E6%82%A3%E8%80%85%E5%AE%B6%E5%B1%9E%E7%8C%A5%E4%BA%B5%23",
-          "hot": 256350,
+          "title": "suk被制裁",
+          "url": "https://s.weibo.com/weibo?q=%23suk%E8%A2%AB%E5%88%B6%E8%A3%81%23",
+          "hot": 487886,
           "tag": "新"
         },
         {
           "rank": 12,
-          "title": "刘念被公司告了",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BF%B5%E8%A2%AB%E5%85%AC%E5%8F%B8%E5%91%8A%E4%BA%86%23",
-          "hot": 253987,
+          "title": "女童抑郁住院期间遭患者家属猥亵",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E6%8A%91%E9%83%81%E4%BD%8F%E9%99%A2%E6%9C%9F%E9%97%B4%E9%81%AD%E6%82%A3%E8%80%85%E5%AE%B6%E5%B1%9E%E7%8C%A5%E4%BA%B5%23",
+          "hot": 485864,
           "tag": "热"
         },
         {
           "rank": 13,
-          "title": "陈赫展示自己在上海的豪宅",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E8%B5%AB%E5%B1%95%E7%A4%BA%E8%87%AA%E5%B7%B1%E5%9C%A8%E4%B8%8A%E6%B5%B7%E7%9A%84%E8%B1%AA%E5%AE%85%23",
-          "hot": 253577,
-          "tag": "新"
+          "title": "网友称suk直播吓人",
+          "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E5%8F%8B%E7%A7%B0suk%E7%9B%B4%E6%92%AD%E5%90%93%E4%BA%BA",
+          "hot": 443563
         },
         {
           "rank": 14,
-          "title": "网友称suk直播吓人",
-          "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E5%8F%8B%E7%A7%B0suk%E7%9B%B4%E6%92%AD%E5%90%93%E4%BA%BA",
-          "hot": 251135,
-          "tag": "新"
+          "title": "刘念被公司告了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BF%B5%E8%A2%AB%E5%85%AC%E5%8F%B8%E5%91%8A%E4%BA%86%23",
+          "hot": 350633
         },
         {
           "rank": 15,
-          "title": "信号2",
-          "url": "https://s.weibo.com/weibo?q=%E4%BF%A1%E5%8F%B72",
-          "hot": 249355,
-          "tag": "剧集"
+          "title": "陈赫展示自己在上海的豪宅",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E8%B5%AB%E5%B1%95%E7%A4%BA%E8%87%AA%E5%B7%B1%E5%9C%A8%E4%B8%8A%E6%B5%B7%E7%9A%84%E8%B1%AA%E5%AE%85%23",
+          "hot": 345628,
+          "tag": "热"
         },
         {
           "rank": 16,
-          "title": "袁姗姗两次借钱帮孙坚渡难关",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%A2%81%E5%A7%97%E5%A7%97%E4%B8%A4%E6%AC%A1%E5%80%9F%E9%92%B1%E5%B8%AE%E5%AD%99%E5%9D%9A%E6%B8%A1%E9%9A%BE%E5%85%B3%23",
-          "hot": 248913
+          "title": "PEL素质课",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%E7%B4%A0%E8%B4%A8%E8%AF%BE%23",
+          "hot": 322951,
+          "tag": "新"
         },
         {
           "rank": 17,
-          "title": "黑momo九点爆料是假的",
-          "url": "https://s.weibo.com/weibo?q=%E9%BB%91momo%E4%B9%9D%E7%82%B9%E7%88%86%E6%96%99%E6%98%AF%E5%81%87%E7%9A%84",
-          "hot": 246998,
+          "title": "韩裔演员金大贤质问纽约市长",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E8%A3%94%E6%BC%94%E5%91%98%E9%87%91%E5%A4%A7%E8%B4%A4%E8%B4%A8%E9%97%AE%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%23",
+          "hot": 268545,
           "tag": "新"
         },
         {
           "rank": 18,
-          "title": "艺考 剪睫毛",
-          "url": "https://s.weibo.com/weibo?q=%E8%89%BA%E8%80%83+%E5%89%AA%E7%9D%AB%E6%AF%9B",
-          "hot": 244985
+          "title": "袁姗姗两次借钱帮孙坚渡难关",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%A2%81%E5%A7%97%E5%A7%97%E4%B8%A4%E6%AC%A1%E5%80%9F%E9%92%B1%E5%B8%AE%E5%AD%99%E5%9D%9A%E6%B8%A1%E9%9A%BE%E5%85%B3%23",
+          "hot": 213701
         },
         {
           "rank": 19,
-          "title": "WTT香港总决赛混双签表",
-          "url": "https://s.weibo.com/weibo?q=%23WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E6%B7%B7%E5%8F%8C%E7%AD%BE%E8%A1%A8%23",
-          "hot": 243375,
-          "tag": "新"
+          "title": "黑momo九点爆料是假的",
+          "url": "https://s.weibo.com/weibo?q=%E9%BB%91momo%E4%B9%9D%E7%82%B9%E7%88%86%E6%96%99%E6%98%AF%E5%81%87%E7%9A%84",
+          "hot": 209112
         },
         {
           "rank": 20,
-          "title": "奥迪 长春工厂",
-          "url": "https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AA+%E9%95%BF%E6%98%A5%E5%B7%A5%E5%8E%82",
-          "hot": 241634
+          "title": "小米18",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B318",
+          "hot": 208244
         }
       ]
     },
@@ -149,40 +145,51 @@
       "platform": "douyin",
       "name": "抖音",
       "ok": true,
-      "fetched_at": "2026-12-07T23:24:31.998879611+08:00",
-      "elapsed_ms": 2816,
+      "fetched_at": "2026-12-08T00:24:34.926300071+08:00",
+      "elapsed_ms": 2085,
       "items": [
         {
           "rank": 1,
-          "title": "巴特尔任自然资源部党组书记",
-          "url": "https://www.douyin.com/search/%E5%B7%B4%E7%89%B9%E5%B0%94%E4%BB%BB%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8%E5%85%9A%E7%BB%84%E4%B9%A6%E8%AE%B0",
-          "hot": 12164544,
+          "title": "外交部强烈谴责巴基斯坦恐袭事件",
+          "url": "https://www.douyin.com/search/%E5%A4%96%E4%BA%A4%E9%83%A8%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E6%81%90%E8%A2%AD%E4%BA%8B%E4%BB%B6",
+          "hot": 12157539,
           "extra": {
+            "event_time": 1796633062,
+            "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2787213",
-            "event_time": 1796648234,
-            "label": 1,
-            "video_count": 5
+            "sentence_id": "2786666"
           }
         },
         {
           "rank": 2,
           "title": "第十六届中国航展",
           "url": "https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
-          "hot": 12001292,
+          "hot": 11758393,
           "extra": {
-            "discuss_video_count": 1,
-            "sentence_id": "2767863",
             "event_time": 1795766255,
             "label": 3,
-            "video_count": 15
+            "video_count": 15,
+            "discuss_video_count": 1,
+            "sentence_id": "2767863"
           }
         },
         {
           "rank": 3,
+          "title": "这堂青春课跨越百年而来",
+          "url": "https://www.douyin.com/search/%E8%BF%99%E5%A0%82%E9%9D%92%E6%98%A5%E8%AF%BE%E8%B7%A8%E8%B6%8A%E7%99%BE%E5%B9%B4%E8%80%8C%E6%9D%A5",
+          "hot": 11373298,
+          "extra": {
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2787326",
+            "event_time": 1796656059
+          }
+        },
+        {
+          "rank": 4,
           "title": "2026我的旅途之最",
           "url": "https://www.douyin.com/search/2026%E6%88%91%E7%9A%84%E6%97%85%E9%80%94%E4%B9%8B%E6%9C%80",
-          "hot": 11970800,
+          "hot": 11360226,
           "extra": {
             "discuss_video_count": 1,
             "sentence_id": "2786609",
@@ -192,47 +199,10 @@
           }
         },
         {
-          "rank": 4,
-          "title": "LEV AG对阵JDG GEN",
-          "url": "https://www.douyin.com/search/LEV%20AG%E5%AF%B9%E9%98%B5JDG%20GEN",
-          "hot": 11805478,
-          "extra": {
-            "discuss_video_count": 1,
-            "sentence_id": "2786444",
-            "event_time": 1796628720,
-            "label": 3,
-            "video_count": 5
-          }
-        },
-        {
           "rank": 5,
-          "title": "浙BA16强对阵信息出炉",
-          "url": "https://www.douyin.com/search/%E6%B5%99BA16%E5%BC%BA%E5%AF%B9%E9%98%B5%E4%BF%A1%E6%81%AF%E5%87%BA%E7%82%89",
-          "hot": 11112719,
-          "extra": {
-            "video_count": 5,
-            "discuss_video_count": 1,
-            "sentence_id": "2787143",
-            "event_time": 1796644731
-          }
-        },
-        {
-          "rank": 6,
-          "title": "CBA山西91:84北京",
-          "url": "https://www.douyin.com/search/CBA%E5%B1%B1%E8%A5%BF91:84%E5%8C%97%E4%BA%AC",
-          "hot": 10940721,
-          "extra": {
-            "video_count": 1,
-            "discuss_video_count": 1,
-            "sentence_id": "2786467",
-            "event_time": 1796629148
-          }
-        },
-        {
-          "rank": 7,
           "title": "程鑫凯100:58战胜尼克杨",
           "url": "https://www.douyin.com/search/%E7%A8%8B%E9%91%AB%E5%87%AF100:58%E6%88%98%E8%83%9C%E5%B0%BC%E5%85%8B%E6%9D%A8",
-          "hot": 9660108,
+          "hot": 10704498,
           "extra": {
             "video_count": 5,
             "discuss_video_count": 1,
@@ -241,10 +211,23 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "title": "南北方就这样在两个季节",
+          "url": "https://www.douyin.com/search/%E5%8D%97%E5%8C%97%E6%96%B9%E5%B0%B1%E8%BF%99%E6%A0%B7%E5%9C%A8%E4%B8%A4%E4%B8%AA%E5%AD%A3%E8%8A%82",
+          "hot": 10675552,
+          "extra": {
+            "label": 17,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2786739",
+            "event_time": 1796634560
+          }
+        },
+        {
+          "rank": 7,
           "title": "爸妈勇闯后浪秘密基地",
           "url": "https://www.douyin.com/search/%E7%88%B8%E5%A6%88%E5%8B%87%E9%97%AF%E5%90%8E%E6%B5%AA%E7%A7%98%E5%AF%86%E5%9F%BA%E5%9C%B0",
-          "hot": 9604047,
+          "hot": 9435564,
           "extra": {
             "video_count": 1,
             "discuss_video_count": 1,
@@ -253,86 +236,112 @@
           }
         },
         {
-          "rank": 9,
-          "title": "请选择你的冬日本命旅行",
-          "url": "https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E5%86%AC%E6%97%A5%E6%9C%AC%E5%91%BD%E6%97%85%E8%A1%8C",
-          "hot": 9523121,
+          "rank": 8,
+          "title": "木子和溜溜回归了",
+          "url": "https://www.douyin.com/search/%E6%9C%A8%E5%AD%90%E5%92%8C%E6%BA%9C%E6%BA%9C%E5%9B%9E%E5%BD%92%E4%BA%86",
+          "hot": 9290081,
           "extra": {
-            "event_time": 1796629465,
-            "video_count": 8,
+            "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2786494"
+            "sentence_id": "2786255",
+            "event_time": 1796625321
+          }
+        },
+        {
+          "rank": 9,
+          "title": "用破古西坡哟打开冬日穿搭",
+          "url": "https://www.douyin.com/search/%E7%94%A8%E7%A0%B4%E5%8F%A4%E8%A5%BF%E5%9D%A1%E5%93%9F%E6%89%93%E5%BC%80%E5%86%AC%E6%97%A5%E7%A9%BF%E6%90%AD",
+          "hot": 9258188,
+          "extra": {
+            "event_time": 1796529222,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2784106"
           }
         },
         {
           "rank": 10,
-          "title": "牙克石糖葫芦树开启宠客模式",
-          "url": "https://www.douyin.com/search/%E7%89%99%E5%85%8B%E7%9F%B3%E7%B3%96%E8%91%AB%E8%8A%A6%E6%A0%91%E5%BC%80%E5%90%AF%E5%AE%A0%E5%AE%A2%E6%A8%A1%E5%BC%8F",
-          "hot": 9346620,
+          "title": "冬天的第一个超大大大草莓桶",
+          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AA%E8%B6%85%E5%A4%A7%E5%A4%A7%E5%A4%A7%E8%8D%89%E8%8E%93%E6%A1%B6",
+          "hot": 9229779,
           "extra": {
-            "video_count": 3,
+            "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2785548",
-            "event_time": 1796608317
+            "sentence_id": "2785986",
+            "event_time": 1796618608,
+            "label": 5
           }
         },
         {
           "rank": 11,
-          "title": "冬天的第一个超大大大草莓桶",
-          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AA%E8%B6%85%E5%A4%A7%E5%A4%A7%E5%A4%A7%E8%8D%89%E8%8E%93%E6%A1%B6",
-          "hot": 9273574,
+          "title": "热乎乎的美味在民间",
+          "url": "https://www.douyin.com/search/%E7%83%AD%E4%B9%8E%E4%B9%8E%E7%9A%84%E7%BE%8E%E5%91%B3%E5%9C%A8%E6%B0%91%E9%97%B4",
+          "hot": 9158477,
           "extra": {
             "label": 5,
-            "video_count": 1,
+            "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2785986",
-            "event_time": 1796618608
+            "sentence_id": "2785087",
+            "event_time": 1796562508
           }
         },
         {
           "rank": 12,
-          "title": "终于等到李荣浩版我不难过",
-          "url": "https://www.douyin.com/search/%E7%BB%88%E4%BA%8E%E7%AD%89%E5%88%B0%E6%9D%8E%E8%8D%A3%E6%B5%A9%E7%89%88%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87",
-          "hot": 9214937,
+          "title": "雪中悍刀行动画定档",
+          "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E5%AE%9A%E6%A1%A3",
+          "hot": 9136117,
           "extra": {
-            "sentence_id": "2785995",
-            "event_time": 1796618862,
             "label": 3,
             "video_count": 3,
-            "discuss_video_count": 1
+            "discuss_video_count": 1,
+            "sentence_id": "2785847",
+            "event_time": 1796614445
           }
         },
         {
           "rank": 13,
           "title": "国家数据集团发布严正声明",
           "url": "https://www.douyin.com/search/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E9%9B%86%E5%9B%A2%E5%8F%91%E5%B8%83%E4%B8%A5%E6%AD%A3%E5%A3%B0%E6%98%8E",
-          "hot": 9159073,
+          "hot": 9133141,
           "extra": {
-            "event_time": 1796555959,
             "label": 16,
             "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2784922"
+            "sentence_id": "2784922",
+            "event_time": 1796555959
           }
         },
         {
           "rank": 14,
-          "title": "雪中悍刀行动画定档",
-          "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E5%AE%9A%E6%A1%A3",
-          "hot": 9136837,
+          "title": "我曾想一路的往上高飞",
+          "url": "https://www.douyin.com/search/%E6%88%91%E6%9B%BE%E6%83%B3%E4%B8%80%E8%B7%AF%E7%9A%84%E5%BE%80%E4%B8%8A%E9%AB%98%E9%A3%9E",
+          "hot": 9096286,
           "extra": {
+            "event_time": 1796568616,
+            "label": 9,
+            "video_count": 10,
             "discuss_video_count": 1,
-            "sentence_id": "2785847",
-            "event_time": 1796614445,
-            "label": 3,
-            "video_count": 3
+            "sentence_id": "2785205"
           }
         },
         {
           "rank": 15,
+          "title": "许昕现身甲亢哥直播间互动",
+          "url": "https://www.douyin.com/search/%E8%AE%B8%E6%98%95%E7%8E%B0%E8%BA%AB%E7%94%B2%E4%BA%A2%E5%93%A5%E7%9B%B4%E6%92%AD%E9%97%B4%E4%BA%92%E5%8A%A8",
+          "hot": 9053844,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2786977",
+            "event_time": 1796639649,
+            "label": 3,
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 16,
           "title": "圣诞出片穿搭来了",
           "url": "https://www.douyin.com/search/%E5%9C%A3%E8%AF%9E%E5%87%BA%E7%89%87%E7%A9%BF%E6%90%AD%E6%9D%A5%E4%BA%86",
-          "hot": 9132509,
+          "hot": 9052834,
           "extra": {
             "video_count": 3,
             "discuss_video_count": 1,
@@ -341,35 +350,23 @@
           }
         },
         {
-          "rank": 16,
-          "title": "许昕现身甲亢哥直播间互动",
-          "url": "https://www.douyin.com/search/%E8%AE%B8%E6%98%95%E7%8E%B0%E8%BA%AB%E7%94%B2%E4%BA%A2%E5%93%A5%E7%9B%B4%E6%92%AD%E9%97%B4%E4%BA%92%E5%8A%A8",
-          "hot": 9102714,
-          "extra": {
-            "label": 3,
-            "video_count": 1,
-            "discuss_video_count": 1,
-            "sentence_id": "2786977",
-            "event_time": 1796639649
-          }
-        },
-        {
           "rank": 17,
-          "title": "今日大雪",
-          "url": "https://www.douyin.com/search/%E4%BB%8A%E6%97%A5%E5%A4%A7%E9%9B%AA",
-          "hot": 9079506,
+          "title": "终于等到李荣浩版我不难过",
+          "url": "https://www.douyin.com/search/%E7%BB%88%E4%BA%8E%E7%AD%89%E5%88%B0%E6%9D%8E%E8%8D%A3%E6%B5%A9%E7%89%88%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87",
+          "hot": 8999644,
           "extra": {
-            "sentence_id": "2785362",
-            "event_time": 1796600980,
-            "video_count": 5,
-            "discuss_video_count": 1
+            "discuss_video_count": 1,
+            "sentence_id": "2785995",
+            "event_time": 1796618862,
+            "label": 3,
+            "video_count": 3
           }
         },
         {
           "rank": 18,
           "title": "国乒夺冠后集体打包熊猫玩偶",
           "url": "https://www.douyin.com/search/%E5%9B%BD%E4%B9%92%E5%A4%BA%E5%86%A0%E5%90%8E%E9%9B%86%E4%BD%93%E6%89%93%E5%8C%85%E7%86%8A%E7%8C%AB%E7%8E%A9%E5%81%B6",
-          "hot": 9043303,
+          "hot": 8982691,
           "extra": {
             "video_count": 5,
             "discuss_video_count": 1,
@@ -379,26 +376,28 @@
         },
         {
           "rank": 19,
-          "title": "特朗普回应中国厨师被殴身亡",
-          "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1",
-          "hot": 8993846,
+          "title": "巴特尔任自然资源部党组书记",
+          "url": "https://www.douyin.com/search/%E5%B7%B4%E7%89%B9%E5%B0%94%E4%BB%BB%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8%E5%85%9A%E7%BB%84%E4%B9%A6%E8%AE%B0",
+          "hot": 8886792,
           "extra": {
-            "video_count": 10,
+            "label": 1,
+            "video_count": 5,
             "discuss_video_count": 1,
-            "sentence_id": "2785415",
-            "event_time": 1796604947
+            "sentence_id": "2787213",
+            "event_time": 1796648234
           }
         },
         {
           "rank": 20,
-          "title": "上海男篮裁掉拉塞尔",
-          "url": "https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E7%94%B7%E7%AF%AE%E8%A3%81%E6%8E%89%E6%8B%89%E5%A1%9E%E5%B0%94",
-          "hot": 8984523,
+          "title": "陈赫回应在五哈里被拆家",
+          "url": "https://www.douyin.com/search/%E9%99%88%E8%B5%AB%E5%9B%9E%E5%BA%94%E5%9C%A8%E4%BA%94%E5%93%88%E9%87%8C%E8%A2%AB%E6%8B%86%E5%AE%B6",
+          "hot": 8877536,
           "extra": {
-            "sentence_id": "2785785",
-            "event_time": 1796613253,
+            "label": 3,
             "video_count": 3,
-            "discuss_video_count": 1
+            "discuss_video_count": 1,
+            "sentence_id": "2787070",
+            "event_time": 1796642890
           }
         }
       ]
@@ -406,11 +405,223 @@
     {
       "platform": "xiaohongshu",
       "name": "小红书",
-      "ok": false,
-      "fetched_at": "2026-12-07T23:24:29.704835671+08:00",
-      "elapsed_ms": 522,
-      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
-      "items": []
+      "ok": true,
+      "fetched_at": "2026-12-08T00:24:33.246413838+08:00",
+      "elapsed_ms": 405,
+      "items": [
+        {
+          "rank": 1,
+          "title": "用万能旅行拍照姿势美美出片",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
+          "hot": 9475000,
+          "hot_text": "947.5w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2178732"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "耗时三年拍下古诗词里的中国",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
+          "hot": 9348000,
+          "hot_text": "934.8w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2161449"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "我拍到了海鸥雨",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
+          "hot": 9032000,
+          "hot_text": "903.2w",
+          "extra": {
+            "id": "dora_2176591"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "超日常美食教程速来get",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get",
+          "hot": 8860000,
+          "hot_text": "886w",
+          "extra": {
+            "id": "dora_2302795"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "定格这一刻的日照金山",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%9A%E6%A0%BC%E8%BF%99%E4%B8%80%E5%88%BB%E7%9A%84%E6%97%A5%E7%85%A7%E9%87%91%E5%B1%B1",
+          "hot": 8711000,
+          "hot_text": "871.1w",
+          "extra": {
+            "id": "dora_2179007"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "你可以永远相信赛里木湖的美景",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BD%A0%E5%8F%AF%E4%BB%A5%E6%B0%B8%E8%BF%9C%E7%9B%B8%E4%BF%A1%E8%B5%9B%E9%87%8C%E6%9C%A8%E6%B9%96%E7%9A%84%E7%BE%8E%E6%99%AF",
+          "hot": 7831000,
+          "hot_text": "783.1w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2178980"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "拼豆上也可以作画了",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%8B%BC%E8%B1%86%E4%B8%8A%E4%B9%9F%E5%8F%AF%E4%BB%A5%E4%BD%9C%E7%94%BB%E4%BA%86",
+          "hot": 7498000,
+          "hot_text": "749.8w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2171736"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "我的家庭旅行更像是打副本",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%97%85%E8%A1%8C%E6%9B%B4%E5%83%8F%E6%98%AF%E6%89%93%E5%89%AF%E6%9C%AC",
+          "hot": 7371000,
+          "hot_text": "737.1w",
+          "extra": {
+            "id": "dora_2176059"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "原来古诗词里的河南真的存在",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8",
+          "hot": 7278000,
+          "hot_text": "727.8w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2171324"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "蒸出了奶香爆米花馒头",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4",
+          "hot": 7162000,
+          "hot_text": "716.2w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2171598"
+          }
+        },
+        {
+          "rank": 11,
+          "title": "这可能是江西最被低估的一座山",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E5%8F%AF%E8%83%BD%E6%98%AF%E6%B1%9F%E8%A5%BF%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%B8%80%E5%BA%A7%E5%B1%B1",
+          "hot": 7030000,
+          "hot_text": "703w",
+          "extra": {
+            "id": "dora_2178382"
+          }
+        },
+        {
+          "rank": 12,
+          "title": "海边日落赴一场温柔约会",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E8%BE%B9%E6%97%A5%E8%90%BD%E8%B5%B4%E4%B8%80%E5%9C%BA%E6%B8%A9%E6%9F%94%E7%BA%A6%E4%BC%9A",
+          "hot": 6894000,
+          "hot_text": "689.4w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2179016"
+          }
+        },
+        {
+          "rank": 13,
+          "title": "拼豆也能当火漆印章玩",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%8B%BC%E8%B1%86%E4%B9%9F%E8%83%BD%E5%BD%93%E7%81%AB%E6%BC%86%E5%8D%B0%E7%AB%A0%E7%8E%A9",
+          "hot": 2417000,
+          "hot_text": "241.7w",
+          "extra": {
+            "id": "dora_2166532"
+          }
+        },
+        {
+          "rank": 14,
+          "title": "我创造了新型遛狗法",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E5%88%9B%E9%80%A0%E4%BA%86%E6%96%B0%E5%9E%8B%E9%81%9B%E7%8B%97%E6%B3%95",
+          "hot": 2318000,
+          "hot_text": "231.8w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2172061"
+          }
+        },
+        {
+          "rank": 15,
+          "title": "用镜头捕捉四季如画",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E9%95%9C%E5%A4%B4%E6%8D%95%E6%8D%89%E5%9B%9B%E5%AD%A3%E5%A6%82%E7%94%BB",
+          "hot": 2228000,
+          "hot_text": "222.8w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2178966"
+          }
+        },
+        {
+          "rank": 16,
+          "title": "笔墨重现课本诗意",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%AC%94%E5%A2%A8%E9%87%8D%E7%8E%B0%E8%AF%BE%E6%9C%AC%E8%AF%97%E6%84%8F",
+          "hot": 2135000,
+          "hot_text": "213.5w",
+          "extra": {
+            "id": "dora_2171684"
+          }
+        },
+        {
+          "rank": 17,
+          "title": "拍到了洱海的丁达尔效应",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B4%B1%E6%B5%B7%E7%9A%84%E4%B8%81%E8%BE%BE%E5%B0%94%E6%95%88%E5%BA%94",
+          "hot": 2033000,
+          "hot_text": "203.3w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2171508"
+          }
+        },
+        {
+          "rank": 18,
+          "title": "珠圆玉润妆完全是淡颜天菜",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%8F%A0%E5%9C%86%E7%8E%89%E6%B6%A6%E5%A6%86%E5%AE%8C%E5%85%A8%E6%98%AF%E6%B7%A1%E9%A2%9C%E5%A4%A9%E8%8F%9C",
+          "hot": 1938000,
+          "hot_text": "193.8w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2178991"
+          }
+        },
+        {
+          "rank": 19,
+          "title": "碎钻美甲指尖藏着细碎星光",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%A2%8E%E9%92%BB%E7%BE%8E%E7%94%B2%E6%8C%87%E5%B0%96%E8%97%8F%E7%9D%80%E7%BB%86%E7%A2%8E%E6%98%9F%E5%85%89",
+          "hot": 1845000,
+          "hot_text": "184.5w",
+          "extra": {
+            "id": "dora_2178964"
+          }
+        },
+        {
+          "rank": 20,
+          "title": "我来当旅行中的颜色猎手",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%9D%A5%E5%BD%93%E6%97%85%E8%A1%8C%E4%B8%AD%E7%9A%84%E9%A2%9C%E8%89%B2%E7%8C%8E%E6%89%8B",
+          "hot": 1757000,
+          "hot_text": "175.7w",
+          "tag": "热",
+          "extra": {
+            "id": "dora_2143343"
+          }
+        }
+      ]
     }
   ]
 }
