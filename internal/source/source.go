@@ -18,7 +18,7 @@ type Item struct {
 	// URL 是可直接打开的搜索或话题链接。
 	URL string `json:"url,omitempty"`
 	// Hot 是归一化后的热度数值。小红书等平台的 "947.5w" 会换算成整数。
-	Hot int64 `json:"hot,omitempty"`
+	Hot int64 `json:"hot,omitzero"`
 	// HotText 是平台原始热度文本，例如 "947.5w"。
 	HotText string `json:"hot_text,omitempty"`
 	// Tag 是平台标注，例如 "新"、"热"、"爆"。
