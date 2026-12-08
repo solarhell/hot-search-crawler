@@ -6,6 +6,8 @@ import (
 )
 
 func TestDaemonBackoff(t *testing.T) {
+	t.Parallel()
+
 	cases := map[int]time.Duration{
 		1:  time.Minute,
 		2:  2 * time.Minute,

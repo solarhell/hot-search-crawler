@@ -14,21 +14,21 @@ const douyinEndpoint = "https://aweme.snssdk.com/aweme/v1/hot/search/list/"
 // word_list 是完整热榜，trending_list 是“实时上升热点”，两者语义不同，
 // 这里只取 word_list，避免把两类数据混进同一个榜单。
 type douyinSource struct {
-	endpoint string
+	cfg sourceConfig
 }
 
 // NewDouyin 创建抖音数据源。
-func NewDouyin() Source {
-	return &douyinSource{endpoint: douyinEndpoint}
+func NewDouyin(opts ...Option) Source {
+	return &douyinSource{cfg: newSourceConfig(douyinEndpoint, opts)}
 }
 
 func (s *douyinSource) ID() string   { return "douyin" }
 func (s *douyinSource) Name() string { return "抖音" }
 func (s *douyinSource) Fetch(ctx context.Context, limit int) ([]Item, error) {
-	body, err := getBody(ctx, s.endpoint, requestOptions{
+	body, err := getBody(ctx, s.cfg, requestOptions{
 		impersonate: true,
 		headers: map[string]string{
-			"Referer": "https://www.douyin.com/",
+			headerReferer: "https://www.douyin.com/",
 		},
 	})
 	if err != nil {
@@ -91,11 +91,13 @@ func parseDouyin(body []byte, limit int) ([]Item, error) {
 		}
 
 		items = append(items, Item{
-			Rank:  len(items) + 1,
-			Title: raw.Word,
-			URL:   "https://www.douyin.com/search/" + url.PathEscape(raw.Word),
-			Hot:   raw.HotValue,
-			Extra: extra,
+			Rank:    len(items) + 1,
+			Title:   raw.Word,
+			URL:     "https://www.douyin.com/search/" + url.PathEscape(raw.Word),
+			Hot:     raw.HotValue,
+			HotText: "",
+			Tag:     "",
+			Extra:   extra,
 		})
 	}
 

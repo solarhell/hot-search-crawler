@@ -98,13 +98,17 @@ func Run(ctx context.Context, sources []source.Source, opts Options) Snapshot {
 func fetchOne(ctx context.Context, src source.Source, opts Options) Board {
 	start := opts.Now()
 	board := Board{
-		Platform: src.ID(),
-		Name:     src.Name(),
-		Items:    []source.Item{},
+		Platform:  src.ID(),
+		Name:      src.Name(),
+		OK:        false,
+		FetchedAt: time.Time{},
+		ElapsedMS: 0,
+		Error:     "",
+		Items:     []source.Item{},
 	}
 
 	logger := opts.Logger.With("platform", src.ID())
-	logger.Debug("开始抓取")
+	logger.DebugContext(ctx, "开始抓取")
 
 	items, err := fetchWithRetry(ctx, src, opts, logger)
 	board.FetchedAt = opts.Now().In(opts.Location)
@@ -113,16 +117,16 @@ func fetchOne(ctx context.Context, src source.Source, opts Options) Board {
 	if err != nil {
 		board.Error = err.Error()
 		if source.IsThrottled(err) {
-			logger.Warn("抓取被限流", "error", err)
+			logger.WarnContext(ctx, "抓取被限流", "error", err)
 		} else {
-			logger.Error("抓取失败", "error", err, "elapsed_ms", board.ElapsedMS)
+			logger.ErrorContext(ctx, "抓取失败", "error", err, "elapsed_ms", board.ElapsedMS)
 		}
 		return board
 	}
 
 	if len(items) == 0 {
 		board.Error = "返回数据为空"
-		logger.Warn("抓取结果为空")
+		logger.WarnContext(ctx, "抓取结果为空")
 		return board
 	}
 
@@ -135,7 +139,7 @@ func fetchOne(ctx context.Context, src source.Source, opts Options) Board {
 
 	board.OK = true
 	board.Items = items
-	logger.Info("抓取成功", "count", len(items), "elapsed_ms", board.ElapsedMS)
+	logger.InfoContext(ctx, "抓取成功", "count", len(items), "elapsed_ms", board.ElapsedMS)
 	return board
 }
 
@@ -167,7 +171,7 @@ func fetchWithRetry(
 		}
 
 		wait := retryWait(attempt)
-		logger.Warn("抓取失败，准备重试",
+		logger.WarnContext(ctx, "抓取失败，准备重试",
 			"attempt", attempt+1,
 			"retry_in", wait,
 			"error", err,
@@ -182,16 +186,20 @@ func fetchWithRetry(
 	return nil, lastErr
 }
 
-// retryBase 是指数退避的起点，测试中会调小。
-var retryBase = 2 * time.Second
+const (
+	// retryBase 是指数退避的起点。
+	retryBase = 2 * time.Second
+	// retryMaxWait 是单次退避的上限。
+	retryMaxWait = 10 * time.Second
+)
 
 func retryWait(attempt int) time.Duration {
 	wait := retryBase
-	for i := 0; i < attempt && wait < 10*time.Second; i++ {
+	for i := 0; i < attempt && wait < retryMaxWait; i++ {
 		wait *= 2
 	}
-	if wait > 10*time.Second {
-		wait = 10 * time.Second
+	if wait > retryMaxWait {
+		wait = retryMaxWait
 	}
 	return wait
 }

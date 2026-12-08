@@ -1,144 +1,201 @@
-package store
+package store_test
 
 import (
 	"encoding/json/v2"
+	"fmt"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"testing"
 	"time"
 
 	"github.com/solarhell/hot-search-crawler/internal/crawl"
 	"github.com/solarhell/hot-search-crawler/internal/source"
+	"github.com/solarhell/hot-search-crawler/internal/store"
 )
 
-var shanghai = time.FixedZone("Asia/Shanghai", 8*3600)
+const (
+	beginMarker = "<!-- BEGIN HOTSEARCH -->"
+	endMarker   = "<!-- END HOTSEARCH -->"
+)
 
-func snapshotAt(t *testing.T, store *Store, hour int, boards ...crawl.Board) crawl.Snapshot {
+func shanghai() *time.Location {
+	return time.FixedZone("Asia/Shanghai", 8*3600)
+}
+
+func snapshotAt(t *testing.T, hour int, boards ...crawl.Board) crawl.Snapshot {
 	t.Helper()
-	now := time.Date(2026, 10, 30, hour, 5, 0, 0, shanghai)
+	loc := shanghai()
 	return crawl.Snapshot{
 		SchemaVersion: crawl.SchemaVersion,
-		GeneratedAt:   now,
-		Timezone:      shanghai.String(),
+		GeneratedAt:   time.Date(2026, 10, 30, hour, 5, 0, 0, loc),
+		Timezone:      loc.String(),
 		Boards:        boards,
 	}
 }
 
 func board(platform, name string, items ...source.Item) crawl.Board {
 	return crawl.Board{
-		Platform: platform,
-		Name:     name,
-		OK:       true,
-		Items:    items,
+		Platform:  platform,
+		Name:      name,
+		OK:        true,
+		FetchedAt: time.Time{},
+		ElapsedMS: 0,
+		Error:     "",
+		Items:     items,
 	}
 }
 
-func newTestStore(t *testing.T) *Store {
+func item(title string, rank int, hot int64) source.Item {
+	return source.Item{
+		Rank:    rank,
+		Title:   title,
+		URL:     "",
+		Hot:     hot,
+		HotText: "",
+		Tag:     "",
+		Extra:   nil,
+	}
+}
+
+func summaryItem(title, url string, hot int64) store.SummaryItem {
+	return store.SummaryItem{
+		Title:       title,
+		URL:         url,
+		Hot:         hot,
+		HotText:     "",
+		Tag:         "",
+		BestRank:    0,
+		FirstSeen:   time.Time{},
+		LastSeen:    time.Time{},
+		Appearances: 0,
+	}
+}
+
+func testSummary(boards ...store.SummaryBoard) store.Summary {
+	return store.Summary{
+		SchemaVersion: store.SchemaVersion,
+		Date:          "2026-10-30",
+		Timezone:      shanghai().String(),
+		UpdatedAt:     time.Date(2026, 10, 30, 12, 0, 0, 0, shanghai()),
+		Boards:        boards,
+	}
+}
+
+func newTestStore(t *testing.T) *store.Store {
 	t.Helper()
 	root := t.TempDir()
-	return &Store{
+	loc := shanghai()
+	return &store.Store{
 		DataDir:    filepath.Join(root, "data"),
 		ArchiveDir: filepath.Join(root, "archives"),
-		Location:   shanghai,
-		Now:        func() time.Time { return time.Date(2026, 10, 30, 12, 0, 0, 0, shanghai) },
+		Location:   loc,
+		Now:        func() time.Time { return time.Date(2026, 10, 30, 12, 0, 0, 0, loc) },
 	}
+}
+
+func readFile(t *testing.T, path string) string {
+	t.Helper()
+	data, err := os.ReadFile(path)
+	if err != nil {
+		t.Fatalf("ReadFile %s: %v", path, err)
+	}
+	return string(data)
 }
 
 func TestWriteSnapshotAndLatest(t *testing.T) {
-	store := newTestStore(t)
-	snap := snapshotAt(t, store, 9, board("weibo", "微博", source.Item{Title: "a", Rank: 1}))
+	t.Parallel()
 
-	path, err := store.WriteSnapshot(snap)
+	st := newTestStore(t)
+	snap := snapshotAt(t, 9, board("weibo", "微博", item("a", 1, 0)))
+
+	path, err := st.WriteSnapshot(snap)
 	if err != nil {
 		t.Fatalf("WriteSnapshot: %v", err)
 	}
-	want := filepath.Join(store.DataDir, "2026-10-30", "09.json")
+	want := filepath.Join(st.DataDir, "2026-10-30", "09.json")
 	if path != want {
 		t.Errorf("path = %q, want %q", path, want)
 	}
-	if _, err := os.Stat(want); err != nil {
-		t.Errorf("stat: %v", err)
+	if _, statErr := os.Stat(want); statErr != nil {
+		t.Errorf("stat: %v", statErr)
 	}
 
-	latest, err := store.WriteLatest(snap)
+	latest, err := st.WriteLatest(snap)
 	if err != nil {
 		t.Fatalf("WriteLatest: %v", err)
 	}
-	if latest != filepath.Join(store.DataDir, "latest.json") {
+	if latest != filepath.Join(st.DataDir, "latest.json") {
 		t.Errorf("latest = %q", latest)
 	}
 }
 
 // TestWriteLatestHourly 验证归档快照写入独立文件，且不影响实时 latest.json。
 func TestWriteLatestHourly(t *testing.T) {
-	store := newTestStore(t)
-	snap := snapshotAt(t, store, 9, board("weibo", "微博", source.Item{Title: "a", Rank: 1}))
+	t.Parallel()
 
-	if err := os.MkdirAll(store.DataDir, 0o755); err != nil {
+	st := newTestStore(t)
+	snap := snapshotAt(t, 9, board("weibo", "微博", item("a", 1, 0)))
+
+	if err := os.MkdirAll(st.DataDir, 0o750); err != nil {
 		t.Fatalf("mkdir: %v", err)
 	}
-	livePath := filepath.Join(store.DataDir, "latest.json")
-	if err := os.WriteFile(livePath, []byte("live"), 0o644); err != nil {
+	livePath := filepath.Join(st.DataDir, "latest.json")
+	if err := os.WriteFile(livePath, []byte("live"), 0o600); err != nil {
 		t.Fatalf("seed latest.json: %v", err)
 	}
 
-	path, err := store.WriteLatestHourly(snap)
+	path, err := st.WriteLatestHourly(snap)
 	if err != nil {
 		t.Fatalf("WriteLatestHourly: %v", err)
 	}
-	want := filepath.Join(store.DataDir, "latest-hourly.json")
+	want := filepath.Join(st.DataDir, "latest-hourly.json")
 	if path != want {
 		t.Errorf("path = %q, want %q", path, want)
 	}
 
-	data, err := os.ReadFile(want)
-	if err != nil {
-		t.Fatalf("ReadFile: %v", err)
-	}
 	var decoded crawl.Snapshot
-	if err := json.Unmarshal(data, &decoded); err != nil {
-		t.Fatalf("JSON 无法解析: %v", err)
+	if decodeErr := json.Unmarshal([]byte(readFile(t, want)), &decoded); decodeErr != nil {
+		t.Fatalf("JSON 无法解析: %v", decodeErr)
 	}
 	if len(decoded.Boards) != 1 || len(decoded.Boards[0].Items) != 1 || decoded.Boards[0].Items[0].Title != "a" {
 		t.Errorf("decoded = %+v", decoded)
 	}
 
-	got, err := os.ReadFile(livePath)
-	if err != nil {
-		t.Fatalf("read latest.json: %v", err)
-	}
-	if string(got) != "live" {
+	if got := readFile(t, livePath); got != "live" {
 		t.Errorf("WriteLatestHourly 修改了 latest.json: %q", got)
 	}
 }
 
 func TestBuildSummaryMergesHours(t *testing.T) {
-	store := newTestStore(t)
+	t.Parallel()
 
-	morning := snapshotAt(t, store, 9,
+	st := newTestStore(t)
+
+	morning := snapshotAt(t, 9,
 		board("weibo", "微博",
-			source.Item{Title: "A", Rank: 1, Hot: 100},
-			source.Item{Title: "B", Rank: 2, Hot: 80},
+			item("A", 1, 100),
+			item("B", 2, 80),
 		),
 		board("douyin", "抖音",
-			source.Item{Title: "D", Rank: 1, Hot: 50},
+			item("D", 1, 50),
 		),
 	)
-	noon := snapshotAt(t, store, 12,
+	noon := snapshotAt(t, 12,
 		board("weibo", "微博",
-			source.Item{Title: "A", Rank: 2, Hot: 120},
-			source.Item{Title: "C", Rank: 1, Hot: 90},
+			item("A", 2, 120),
+			item("C", 1, 90),
 		),
 	)
 
 	for _, snap := range []crawl.Snapshot{morning, noon} {
-		if _, err := store.WriteSnapshot(snap); err != nil {
+		if _, err := st.WriteSnapshot(snap); err != nil {
 			t.Fatalf("WriteSnapshot: %v", err)
 		}
 	}
 
-	summary, err := store.BuildSummary("2026-10-30")
+	summary, err := st.BuildSummary("2026-10-30")
 	if err != nil {
 		t.Fatalf("BuildSummary: %v", err)
 	}
@@ -163,14 +220,16 @@ func TestBuildSummaryMergesHours(t *testing.T) {
 	if weibo.Items[1].Title != "C" || weibo.Items[2].Title != "B" {
 		t.Errorf("order = %s, %s", weibo.Items[1].Title, weibo.Items[2].Title)
 	}
-	if summary.UpdatedAt.Location() != shanghai {
+	if summary.UpdatedAt.Location() != st.Location {
 		t.Errorf("UpdatedAt location = %v", summary.UpdatedAt.Location())
 	}
 }
 
 func TestBuildSummaryMissingDate(t *testing.T) {
-	store := newTestStore(t)
-	summary, err := store.BuildSummary("2026-10-31")
+	t.Parallel()
+
+	st := newTestStore(t)
+	summary, err := st.BuildSummary("2026-10-31")
 	if err != nil {
 		t.Fatalf("BuildSummary: %v", err)
 	}
@@ -180,16 +239,22 @@ func TestBuildSummaryMissingDate(t *testing.T) {
 }
 
 func TestBuildSummarySkipsFailedBoards(t *testing.T) {
-	store := newTestStore(t)
-	snap := snapshotAt(t, store, 9,
-		crawl.Board{Platform: "weibo", Name: "微博", OK: false, Error: "boom", Items: []source.Item{}},
-		board("douyin", "抖音", source.Item{Title: "D", Rank: 1, Hot: 10}),
+	t.Parallel()
+
+	st := newTestStore(t)
+	failed := board("weibo", "微博")
+	failed.OK = false
+	failed.Error = "boom"
+	failed.Items = []source.Item{}
+	snap := snapshotAt(t, 9,
+		failed,
+		board("douyin", "抖音", item("D", 1, 10)),
 	)
-	if _, err := store.WriteSnapshot(snap); err != nil {
+	if _, err := st.WriteSnapshot(snap); err != nil {
 		t.Fatalf("WriteSnapshot: %v", err)
 	}
 
-	summary, err := store.BuildSummary("2026-10-30")
+	summary, err := st.BuildSummary("2026-10-30")
 	if err != nil {
 		t.Fatalf("BuildSummary: %v", err)
 	}
@@ -198,43 +263,73 @@ func TestBuildSummarySkipsFailedBoards(t *testing.T) {
 	}
 }
 
-func TestWriteSummaryAndArchive(t *testing.T) {
-	store := newTestStore(t)
-	summary := Summary{
-		SchemaVersion: SchemaVersion,
-		Date:          "2026-10-30",
-		Timezone:      shanghai.String(),
-		UpdatedAt:     time.Date(2026, 10, 30, 12, 0, 0, 0, shanghai),
-		Boards: []SummaryBoard{{
-			Platform: "weibo",
-			Name:     "微博",
-			Items: []SummaryItem{{
-				Title:       "A|B",
-				URL:         "https://example.com/search?q=a%20b",
-				Hot:         12_345,
-				BestRank:    1,
-				Appearances: 2,
-			}},
-		}},
+// TestBuildSummaryOnlyReadsHourFiles 验证聚合只读取两位小时文件名的快照，
+// 忽略 summary.json、latest*.json 等同目录文件。
+func TestBuildSummaryOnlyReadsHourFiles(t *testing.T) {
+	t.Parallel()
+
+	st := newTestStore(t)
+	for _, hour := range []int{0, 9, 23} {
+		title := fmt.Sprintf("h%02d", hour)
+		if _, err := st.WriteSnapshot(snapshotAt(t, hour, board("weibo", "微博", item(title, 1, 0)))); err != nil {
+			t.Fatalf("WriteSnapshot: %v", err)
+		}
 	}
 
-	path, err := store.WriteSummary(summary)
+	dir := filepath.Join(st.DataDir, "2026-10-30")
+	decoy, err := json.Marshal(snapshotAt(t, 9, board("weibo", "微博", item("decoy", 1, 0))))
+	if err != nil {
+		t.Fatalf("Marshal: %v", err)
+	}
+	for _, name := range []string{"summary.json", "9.json", "24.txt", "latest.json", "latest-hourly.json", "a9.json"} {
+		if writeErr := os.WriteFile(filepath.Join(dir, name), decoy, 0o600); writeErr != nil {
+			t.Fatalf("WriteFile %s: %v", name, writeErr)
+		}
+	}
+
+	summary, err := st.BuildSummary("2026-10-30")
+	if err != nil {
+		t.Fatalf("BuildSummary: %v", err)
+	}
+	if len(summary.Boards) != 1 {
+		t.Fatalf("boards = %+v", summary.Boards)
+	}
+	var titles []string
+	for _, it := range summary.Boards[0].Items {
+		titles = append(titles, it.Title)
+	}
+	slices.Sort(titles)
+	if want := []string{"h00", "h09", "h23"}; !slices.Equal(titles, want) {
+		t.Errorf("titles = %v, want %v", titles, want)
+	}
+}
+
+func TestWriteSummaryAndArchive(t *testing.T) {
+	t.Parallel()
+
+	st := newTestStore(t)
+	it := summaryItem("A|B", "https://example.com/search?q=a%20b", 12_345)
+	it.BestRank = 1
+	it.Appearances = 2
+	summary := testSummary(store.SummaryBoard{
+		Platform: "weibo",
+		Name:     "微博",
+		Items:    []store.SummaryItem{it},
+	})
+
+	path, err := st.WriteSummary(summary)
 	if err != nil {
 		t.Fatalf("WriteSummary: %v", err)
 	}
-	if path != filepath.Join(store.DataDir, "2026-10-30", "summary.json") {
+	if path != filepath.Join(st.DataDir, "2026-10-30", "summary.json") {
 		t.Errorf("path = %q", path)
 	}
 
-	archivePath, err := store.WriteArchive(summary)
+	archivePath, err := st.WriteArchive(summary)
 	if err != nil {
 		t.Fatalf("WriteArchive: %v", err)
 	}
-	data, err := os.ReadFile(archivePath)
-	if err != nil {
-		t.Fatalf("ReadFile: %v", err)
-	}
-	text := string(data)
+	text := readFile(t, archivePath)
 	if !strings.Contains(text, "# 2026-10-30 热搜归档") {
 		t.Errorf("archive = %s", text)
 	}
@@ -246,38 +341,59 @@ func TestWriteSummaryAndArchive(t *testing.T) {
 	}
 }
 
+// TestArchiveHotFormat 验证归档里的热度按万、亿换算。
+func TestArchiveHotFormat(t *testing.T) {
+	t.Parallel()
+
+	cases := map[int64]string{
+		999:         "999",
+		10_000:      "1万",
+		12_345:      "1.2万",
+		9_475_000:   "947.5万",
+		120_000_000: "1.2亿",
+	}
+	for value, want := range cases {
+		t.Run(want, func(t *testing.T) {
+			t.Parallel()
+
+			st := newTestStore(t)
+			summary := testSummary(store.SummaryBoard{
+				Platform: "weibo",
+				Name:     "微博",
+				Items:    []store.SummaryItem{summaryItem("A", "", value)},
+			})
+			path, err := st.WriteArchive(summary)
+			if err != nil {
+				t.Fatalf("WriteArchive: %v", err)
+			}
+			if text := readFile(t, path); !strings.Contains(text, "| "+want+" |") {
+				t.Errorf("热度 %d 应显示为 %q: %s", value, want, text)
+			}
+		})
+	}
+}
+
 // TestUpdateReadmeReplacesSection 验证 README 标记区间被替换，且区间外内容保持不变。
 func TestUpdateReadmeReplacesSection(t *testing.T) {
-	store := newTestStore(t)
+	t.Parallel()
+
+	st := newTestStore(t)
 	path := filepath.Join(t.TempDir(), "README.md")
 	initial := "# Demo\n\nintro\n\n" + beginMarker + "\nold\n" + endMarker + "\n\nfooter\n"
-	if err := os.WriteFile(path, []byte(initial), 0o644); err != nil {
+	if err := os.WriteFile(path, []byte(initial), 0o600); err != nil {
 		t.Fatal(err)
 	}
 
-	summary := Summary{
-		Date:      "2026-10-30",
-		Timezone:  shanghai.String(),
-		UpdatedAt: time.Date(2026, 10, 30, 12, 0, 0, 0, shanghai),
-		Boards: []SummaryBoard{{
-			Platform: "weibo",
-			Name:     "微博",
-			Items: []SummaryItem{{
-				Title: "A",
-				URL:   "https://example.com/a",
-				Hot:   100_000,
-			}},
-		}},
-	}
+	summary := testSummary(store.SummaryBoard{
+		Platform: "weibo",
+		Name:     "微博",
+		Items:    []store.SummaryItem{summaryItem("A", "https://example.com/a", 100_000)},
+	})
 
-	if err := store.UpdateReadme(path, summary); err != nil {
+	if err := st.UpdateReadme(path, summary); err != nil {
 		t.Fatalf("UpdateReadme: %v", err)
 	}
-	data, err := os.ReadFile(path)
-	if err != nil {
-		t.Fatal(err)
-	}
-	text := string(data)
+	text := readFile(t, path)
 
 	if !strings.Contains(text, "# Demo") || !strings.Contains(text, "footer") {
 		t.Error("标记区间外的内容被破坏")
@@ -297,68 +413,35 @@ func TestUpdateReadmeReplacesSection(t *testing.T) {
 }
 
 func TestUpdateReadmeAppendsWhenMissing(t *testing.T) {
-	store := newTestStore(t)
+	t.Parallel()
+
+	st := newTestStore(t)
 	path := filepath.Join(t.TempDir(), "README.md")
-	if err := os.WriteFile(path, []byte("# Demo"), 0o644); err != nil {
+	if err := os.WriteFile(path, []byte("# Demo"), 0o600); err != nil {
 		t.Fatal(err)
 	}
 
-	if err := store.UpdateReadme(path, Summary{Date: "2026-10-30", Timezone: shanghai.String()}); err != nil {
+	if err := st.UpdateReadme(path, testSummary()); err != nil {
 		t.Fatalf("UpdateReadme: %v", err)
 	}
-	data, _ := os.ReadFile(path)
-	text := string(data)
+	text := readFile(t, path)
 	if !strings.Contains(text, beginMarker) || !strings.Contains(text, endMarker) {
 		t.Errorf("未追加标记: %s", text)
 	}
 }
 
-func TestFormatHot(t *testing.T) {
-	cases := map[int64]string{
-		0:           "0",
-		999:         "999",
-		10_000:      "1万",
-		12_345:      "1.2万",
-		9_475_000:   "947.5万",
-		120_000_000: "1.2亿",
-	}
-	for value, want := range cases {
-		if got := formatHot(value); got != want {
-			t.Errorf("formatHot(%d) = %q, want %q", value, got, want)
-		}
-	}
-}
-
-// TestIsHourFile 验证只接受 00-23 的两位小时文件名。
-func TestIsHourFile(t *testing.T) {
-	valid := []string{"00.json", "09.json", "23.json"}
-	for _, name := range valid {
-		if !isHourFile(name) {
-			t.Errorf("%q 应为小时文件", name)
-		}
-	}
-	invalid := []string{"summary.json", "9.json", "24.txt", "latest.json", "latest-hourly.json", "a9.json"}
-	for _, name := range invalid {
-		if isHourFile(name) {
-			t.Errorf("%q 不应为小时文件", name)
-		}
-	}
-}
-
 func TestSnapshotJSONRoundTrip(t *testing.T) {
-	store := newTestStore(t)
-	snap := snapshotAt(t, store, 9, board("weibo", "微博", source.Item{Title: "A", Rank: 1}))
-	path, err := store.WriteSnapshot(snap)
-	if err != nil {
-		t.Fatal(err)
-	}
-	data, err := os.ReadFile(path)
+	t.Parallel()
+
+	st := newTestStore(t)
+	snap := snapshotAt(t, 9, board("weibo", "微博", item("A", 1, 0)))
+	path, err := st.WriteSnapshot(snap)
 	if err != nil {
 		t.Fatal(err)
 	}
 	var decoded crawl.Snapshot
-	if err := json.Unmarshal(data, &decoded); err != nil {
-		t.Fatalf("JSON 无法解析: %v", err)
+	if decodeErr := json.Unmarshal([]byte(readFile(t, path)), &decoded); decodeErr != nil {
+		t.Fatalf("JSON 无法解析: %v", decodeErr)
 	}
 	if decoded.Boards[0].Items[0].Title != "A" {
 		t.Errorf("decoded = %+v", decoded)

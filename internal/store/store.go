@@ -12,6 +12,7 @@ import (
 	"time"
 
 	"github.com/solarhell/hot-search-crawler/internal/crawl"
+	"github.com/solarhell/hot-search-crawler/internal/source"
 )
 
 // SchemaVersion 是 summary.json 的结构版本。
@@ -128,7 +129,7 @@ func (s *Store) BuildSummary(date string) (Summary, error) {
 	}
 
 	dir := filepath.Join(s.DataDir, date)
-	entries, err := os.ReadDir(dir)
+	files, err := hourFiles(dir)
 	if errors.Is(err, os.ErrNotExist) {
 		return summary, nil
 	}
@@ -136,114 +137,16 @@ func (s *Store) BuildSummary(date string) (Summary, error) {
 		return Summary{}, err
 	}
 
-	var files []string
-	for _, entry := range entries {
-		if entry.IsDir() {
-			continue
-		}
-		if isHourFile(entry.Name()) {
-			files = append(files, entry.Name())
-		}
-	}
-	sort.Strings(files)
-
-	type accumulator struct {
-		platform string
-		name     string
-		items    map[string]*SummaryItem
-	}
-	boards := make(map[string]*accumulator)
-	var boardOrder []*accumulator
-
+	agg := newAggregator()
 	for _, name := range files {
-		data, err := os.ReadFile(filepath.Join(dir, name))
-		if err != nil {
-			return Summary{}, err
+		snapshot, readErr := readSnapshot(dir, date, name)
+		if readErr != nil {
+			return Summary{}, readErr
 		}
-
-		var snapshot crawl.Snapshot
-		if err := json.Unmarshal(data, &snapshot); err != nil {
-			return Summary{}, fmt.Errorf("解析快照 %s/%s 失败: %w", date, name, err)
-		}
-
-		seenAt := snapshot.GeneratedAt.In(s.Location)
-		for _, board := range snapshot.Boards {
-			if !board.OK {
-				continue
-			}
-			acc, ok := boards[board.Platform]
-			if !ok {
-				acc = &accumulator{
-					platform: board.Platform,
-					name:     board.Name,
-					items:    make(map[string]*SummaryItem),
-				}
-				boards[board.Platform] = acc
-				boardOrder = append(boardOrder, acc)
-			}
-
-			seen := make(map[string]bool)
-			for _, item := range board.Items {
-				if item.Title == "" || seen[item.Title] {
-					continue
-				}
-				seen[item.Title] = true
-
-				existing, ok := acc.items[item.Title]
-				if !ok {
-					acc.items[item.Title] = &SummaryItem{
-						Title:       item.Title,
-						URL:         item.URL,
-						Hot:         item.Hot,
-						HotText:     item.HotText,
-						Tag:         item.Tag,
-						BestRank:    item.Rank,
-						FirstSeen:   seenAt,
-						LastSeen:    seenAt,
-						Appearances: 1,
-					}
-					continue
-				}
-
-				if item.Hot > existing.Hot {
-					existing.Hot = item.Hot
-				}
-				if item.HotText != "" {
-					existing.HotText = item.HotText
-				}
-				if existing.URL == "" {
-					existing.URL = item.URL
-				}
-				if existing.Tag == "" {
-					existing.Tag = item.Tag
-				}
-				if item.Rank > 0 && (existing.BestRank == 0 || item.Rank < existing.BestRank) {
-					existing.BestRank = item.Rank
-				}
-				if seenAt.Before(existing.FirstSeen) {
-					existing.FirstSeen = seenAt
-				}
-				if seenAt.After(existing.LastSeen) {
-					existing.LastSeen = seenAt
-				}
-				existing.Appearances++
-			}
-		}
+		agg.addSnapshot(snapshot, snapshot.GeneratedAt.In(s.Location))
 	}
 
-	for _, acc := range boardOrder {
-		items := make([]SummaryItem, 0, len(acc.items))
-		for _, item := range acc.items {
-			items = append(items, *item)
-		}
-		sortItems(items)
-		summary.Boards = append(summary.Boards, SummaryBoard{
-			Platform: acc.platform,
-			Name:     acc.name,
-			Items:    items,
-		})
-	}
-
+	summary.Boards = append(summary.Boards, agg.summaryBoards()...)
 	return summary, nil
 }
 
@@ -264,6 +167,153 @@ func HasData(summary Summary) bool {
 		}
 	}
 	return false
+}
+
+// hourFiles 返回目录下按名称排序的小时快照文件名。
+func hourFiles(dir string) ([]string, error) {
+	entries, err := os.ReadDir(dir)
+	if err != nil {
+		return nil, err
+	}
+
+	var files []string
+	for _, entry := range entries {
+		if entry.IsDir() {
+			continue
+		}
+		if isHourFile(entry.Name()) {
+			files = append(files, entry.Name())
+		}
+	}
+	sort.Strings(files)
+	return files, nil
+}
+
+func readSnapshot(dir, date, name string) (crawl.Snapshot, error) {
+	data, err := os.ReadFile(filepath.Join(dir, name))
+	if err != nil {
+		return crawl.Snapshot{}, err
+	}
+
+	var snapshot crawl.Snapshot
+	if decodeErr := json.Unmarshal(data, &snapshot); decodeErr != nil {
+		return crawl.Snapshot{}, fmt.Errorf("解析快照 %s/%s 失败: %w", date, name, decodeErr)
+	}
+	return snapshot, nil
+}
+
+// aggregator 按平台累积多个小时快照，保留平台首次出现的顺序。
+type aggregator struct {
+	boards map[string]*boardAccumulator
+	order  []*boardAccumulator
+}
+
+func newAggregator() *aggregator {
+	return &aggregator{
+		boards: make(map[string]*boardAccumulator),
+		order:  nil,
+	}
+}
+
+func (a *aggregator) addSnapshot(snapshot crawl.Snapshot, seenAt time.Time) {
+	for _, board := range snapshot.Boards {
+		if !board.OK {
+			continue
+		}
+		a.board(board.Platform, board.Name).addItems(board.Items, seenAt)
+	}
+}
+
+func (a *aggregator) board(platform, name string) *boardAccumulator {
+	acc, ok := a.boards[platform]
+	if !ok {
+		acc = &boardAccumulator{
+			platform: platform,
+			name:     name,
+			items:    make(map[string]*SummaryItem),
+		}
+		a.boards[platform] = acc
+		a.order = append(a.order, acc)
+	}
+	return acc
+}
+
+func (a *aggregator) summaryBoards() []SummaryBoard {
+	boards := make([]SummaryBoard, 0, len(a.order))
+	for _, acc := range a.order {
+		items := make([]SummaryItem, 0, len(acc.items))
+		for _, item := range acc.items {
+			items = append(items, *item)
+		}
+		sortItems(items)
+		boards = append(boards, SummaryBoard{
+			Platform: acc.platform,
+			Name:     acc.name,
+			Items:    items,
+		})
+	}
+	return boards
+}
+
+// boardAccumulator 累积单个平台当天出现过的热搜词。
+type boardAccumulator struct {
+	platform string
+	name     string
+	items    map[string]*SummaryItem
+}
+
+// addItems 合并一个小时快照里的条目；同一快照内重复的标题只计一次。
+func (acc *boardAccumulator) addItems(items []source.Item, seenAt time.Time) {
+	seen := make(map[string]bool)
+	for _, item := range items {
+		if item.Title == "" || seen[item.Title] {
+			continue
+		}
+		seen[item.Title] = true
+
+		existing, ok := acc.items[item.Title]
+		if !ok {
+			acc.items[item.Title] = &SummaryItem{
+				Title:       item.Title,
+				URL:         item.URL,
+				Hot:         item.Hot,
+				HotText:     item.HotText,
+				Tag:         item.Tag,
+				BestRank:    item.Rank,
+				FirstSeen:   seenAt,
+				LastSeen:    seenAt,
+				Appearances: 1,
+			}
+			continue
+		}
+		mergeItem(existing, item, seenAt)
+	}
+}
+
+// mergeItem 把同一标题的又一次出现合并进已有统计：取最高热度、最好名次。
+func mergeItem(existing *SummaryItem, item source.Item, seenAt time.Time) {
+	if item.Hot > existing.Hot {
+		existing.Hot = item.Hot
+	}
+	if item.HotText != "" {
+		existing.HotText = item.HotText
+	}
+	if existing.URL == "" {
+		existing.URL = item.URL
+	}
+	if existing.Tag == "" {
+		existing.Tag = item.Tag
+	}
+	if item.Rank > 0 && (existing.BestRank == 0 || item.Rank < existing.BestRank) {
+		existing.BestRank = item.Rank
+	}
+	if seenAt.Before(existing.FirstSeen) {
+		existing.FirstSeen = seenAt
+	}
+	if seenAt.After(existing.LastSeen) {
+		existing.LastSeen = seenAt
+	}
+	existing.Appearances++
 }
 
 func sortItems(items []SummaryItem) {
@@ -296,6 +346,7 @@ func writeJSON(path string, value any) error {
 
 func writeFileAtomic(path string, data []byte, perm os.FileMode) error {
 	dir := filepath.Dir(path)
+	//nolint:gosec // 快照和归档是公开数据，目录需对其他用户可读（GitHub Pages 产物、静态托管）
 	if err := os.MkdirAll(dir, 0o755); err != nil {
 		return err
 	}
@@ -307,16 +358,16 @@ func writeFileAtomic(path string, data []byte, perm os.FileMode) error {
 	tmpName := tmp.Name()
 	defer func() { _ = os.Remove(tmpName) }()
 
-	if _, err := tmp.Write(data); err != nil {
+	if _, writeErr := tmp.Write(data); writeErr != nil {
 		_ = tmp.Close()
-		return err
+		return writeErr
 	}
-	if err := tmp.Chmod(perm); err != nil {
+	if chmodErr := tmp.Chmod(perm); chmodErr != nil {
 		_ = tmp.Close()
-		return err
+		return chmodErr
 	}
-	if err := tmp.Close(); err != nil {
-		return err
+	if closeErr := tmp.Close(); closeErr != nil {
+		return closeErr
 	}
 	return os.Rename(tmpName, path)
 }
