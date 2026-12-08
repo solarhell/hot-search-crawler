@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-08 13:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-08 14:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -23,8 +23,8 @@
 6. [独生女转走母亲57万遗产遭外婆起诉](https://s.weibo.com/weibo?q=%23%E7%8B%AC%E7%94%9F%E5%A5%B3%E8%BD%AC%E8%B5%B0%E6%AF%8D%E4%BA%B257%E4%B8%87%E9%81%97%E4%BA%A7%E9%81%AD%E5%A4%96%E5%A9%86%E8%B5%B7%E8%AF%89%23) — 107.8万
 7. [珠海抬头就是航展名场面](https://s.weibo.com/weibo?q=%23%E7%8F%A0%E6%B5%B7%E6%8A%AC%E5%A4%B4%E5%B0%B1%E6%98%AF%E8%88%AA%E5%B1%95%E5%90%8D%E5%9C%BA%E9%9D%A2%23) — 97.8万 · 新
 8. [178厘米儿子不满14岁还得挂儿科](https://s.weibo.com/weibo?q=%23178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%23) — 91万 · 热
-9. [纽约地铁又一名亚裔遇袭](https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E4%B8%80%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD) — 84.5万 · 新
-10. [影视寒冬已经寒到电视剧里了](https://s.weibo.com/weibo?q=%E5%BD%B1%E8%A7%86%E5%AF%92%E5%86%AC%E5%B7%B2%E7%BB%8F%E5%AF%92%E5%88%B0%E7%94%B5%E8%A7%86%E5%89%A7%E9%87%8C%E4%BA%86) — 81.8万 · 新
+9. [前门照相馆](https://s.weibo.com/weibo?q=%23%E5%89%8D%E9%97%A8%E7%85%A7%E7%9B%B8%E9%A6%86%23) — 85.1万 · 新
+10. [纽约地铁又一名亚裔遇袭](https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E4%B8%80%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD) — 84.5万 · 新
 
 ### 抖音
 
