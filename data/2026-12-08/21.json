@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-08T21:24:29.224416286+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-08T21:24:30.282365073+08:00",
+      "elapsed_ms": 1057,
+      "items": [
+        {
+          "rank": 1,
+          "title": "腾讯音乐被曝流失6400万月活",
+          "url": "https://s.weibo.com/weibo?q=%E8%85%BE%E8%AE%AF%E9%9F%B3%E4%B9%90%E8%A2%AB%E6%9B%9D%E6%B5%81%E5%A4%B16400%E4%B8%87%E6%9C%88%E6%B4%BB",
+          "hot": 1384761,
+          "tag": "新"
+        },
+        {
+          "rank": 2,
+          "title": "黑人法官宽慰梁杰财案嫌犯被要求撤职",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%91%E4%BA%BA%E6%B3%95%E5%AE%98%E5%AE%BD%E6%85%B0%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E8%A2%AB%E8%A6%81%E6%B1%82%E6%92%A4%E8%81%8C%23",
+          "hot": 1114028
+        },
+        {
+          "rank": 3,
+          "title": "中国外贸彰显制造业大国硬核实力",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E5%BD%B0%E6%98%BE%E5%88%B6%E9%80%A0%E4%B8%9A%E5%A4%A7%E5%9B%BD%E7%A1%AC%E6%A0%B8%E5%AE%9E%E5%8A%9B%23",
+          "hot": 1108443,
+          "tag": "新"
+        },
+        {
+          "rank": 4,
+          "title": "谷爱凌声援梁杰财",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B0%B7%E7%88%B1%E5%87%8C%E5%A3%B0%E6%8F%B4%E6%A2%81%E6%9D%B0%E8%B4%A2%23",
+          "hot": 1102310,
+          "tag": "新"
+        },
+        {
+          "rank": 5,
+          "title": "轩染 退役",
+          "url": "https://s.weibo.com/weibo?q=%E8%BD%A9%E6%9F%93+%E9%80%80%E5%BD%B9",
+          "hot": 1094360
+        },
+        {
+          "rank": 6,
+          "title": "有华人因为梁杰财发声而丢掉工作了",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9C%89%E5%8D%8E%E4%BA%BA%E5%9B%A0%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%8F%91%E5%A3%B0%E8%80%8C%E4%B8%A2%E6%8E%89%E5%B7%A5%E4%BD%9C%E4%BA%86%23",
+          "hot": 1092167
+        },
+        {
+          "rank": 7,
+          "title": "沈佳润一声姐姐给田曦薇听美了",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E4%BD%B3%E6%B6%A6%E4%B8%80%E5%A3%B0%E5%A7%90%E5%A7%90%E7%BB%99%E7%94%B0%E6%9B%A6%E8%96%87%E5%90%AC%E7%BE%8E%E4%BA%86%23",
+          "hot": 1087353,
+          "tag": "综艺"
+        },
+        {
+          "rank": 8,
+          "title": "华人厨师纽约遇害案引关注",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E9%81%87%E5%AE%B3%E6%A1%88%E5%BC%95%E5%85%B3%E6%B3%A8",
+          "hot": 1078394,
+          "tag": "新"
+        },
+        {
+          "rank": 9,
+          "title": "批评盛饭学生老师已被停职",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%89%B9%E8%AF%84%E7%9B%9B%E9%A5%AD%E5%AD%A6%E7%94%9F%E8%80%81%E5%B8%88%E5%B7%B2%E8%A2%AB%E5%81%9C%E8%81%8C%23",
+          "hot": 1070247,
+          "tag": "新"
+        },
+        {
+          "rank": 10,
+          "title": "惠英红演戏 敢于扮丑",
+          "url": "https://s.weibo.com/weibo?q=%E6%83%A0%E8%8B%B1%E7%BA%A2%E6%BC%94%E6%88%8F+%E6%95%A2%E4%BA%8E%E6%89%AE%E4%B8%91",
+          "hot": 1065745,
+          "tag": "新"
+        },
+        {
+          "rank": 11,
+          "title": "众星悼念梁杰财",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BC%97%E6%98%9F%E6%82%BC%E5%BF%B5%E6%A2%81%E6%9D%B0%E8%B4%A2%23",
+          "hot": 1055690,
+          "tag": "热"
+        },
+        {
+          "rank": 12,
+          "title": "女童住院遭7次猥亵医院也应担责",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E4%BD%8F%E9%99%A2%E9%81%AD7%E6%AC%A1%E7%8C%A5%E4%BA%B5%E5%8C%BB%E9%99%A2%E4%B9%9F%E5%BA%94%E6%8B%85%E8%B4%A3%23",
+          "hot": 1052829
+        },
+        {
+          "rank": 13,
+          "title": "小罗伯特唐尼无视刘思慕韩网骂声一片",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9%E5%94%90%E5%B0%BC%E6%97%A0%E8%A7%86%E5%88%98%E6%80%9D%E6%85%95%E9%9F%A9%E7%BD%91%E9%AA%82%E5%A3%B0%E4%B8%80%E7%89%87%23",
+          "hot": 1045140,
+          "tag": "新"
+        },
+        {
+          "rank": 14,
+          "title": "纽约又有2名亚裔遇袭",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD%23",
+          "hot": 1035250,
+          "tag": "新"
+        },
+        {
+          "rank": 15,
+          "title": "机票跌成地板价",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9C%BA%E7%A5%A8%E8%B7%8C%E6%88%90%E5%9C%B0%E6%9D%BF%E4%BB%B7%23",
+          "hot": 1033602,
+          "tag": "新"
+        },
+        {
+          "rank": 16,
+          "title": "一中国公民日本横滨遇袭",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E6%97%A5%E6%9C%AC%E6%A8%AA%E6%BB%A8%E9%81%87%E8%A2%AD%23",
+          "hot": 1028594
+        },
+        {
+          "rank": 17,
+          "title": "孩子被喂布洛芬2年确诊肾病综合征",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E8%A2%AB%E5%96%82%E5%B8%83%E6%B4%9B%E8%8A%AC2%E5%B9%B4%E7%A1%AE%E8%AF%8A%E8%82%BE%E7%97%85%E7%BB%BC%E5%90%88%E5%BE%81%23",
+          "hot": 1017212
+        },
+        {
+          "rank": 18,
+          "title": "戚薇说田曦薇文字矫情",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%88%9A%E8%96%87%E8%AF%B4%E7%94%B0%E6%9B%A6%E8%96%87%E6%96%87%E5%AD%97%E7%9F%AB%E6%83%85%23",
+          "hot": 1015356,
+          "tag": "新"
+        },
+        {
+          "rank": 19,
+          "title": "华为智驾买断3.6万月租499",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E6%99%BA%E9%A9%BE%E4%B9%B0%E6%96%AD3.6%E4%B8%87%E6%9C%88%E7%A7%9F499",
+          "hot": 1007482
+        },
+        {
+          "rank": 20,
+          "title": "何浩楠当舅舅",
+          "url": "https://s.weibo.com/weibo?q=%E4%BD%95%E6%B5%A9%E6%A5%A0%E5%BD%93%E8%88%85%E8%88%85",
+          "hot": 998439
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-08T21:24:31.674624998+08:00",
+      "elapsed_ms": 2450,
+      "items": [
+        {
+          "rank": 1,
+          "title": "欧冠巴萨vs曼城",
+          "url": "https://www.douyin.com/search/%E6%AC%A7%E5%86%A0%E5%B7%B4%E8%90%A8vs%E6%9B%BC%E5%9F%8E",
+          "hot": 12128150,
+          "extra": {
+            "sentence_id": "2789178",
+            "event_time": 1796727333,
+            "label": 1,
+            "video_count": 2,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 2,
+          "title": "第十六届中国航展",
+          "url": "https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+          "hot": 12097346,
+          "extra": {
+            "video_count": 15,
+            "discuss_video_count": 1,
+            "sentence_id": "2767863",
+            "event_time": 1795766255,
+            "label": 3
+          }
+        },
+        {
+          "rank": 3,
+          "title": "前11月货物贸易进出口增长20.8%",
+          "url": "https://www.douyin.com/search/%E5%89%8D11%E6%9C%88%E8%B4%A7%E7%89%A9%E8%B4%B8%E6%98%93%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%A2%9E%E9%95%BF20.8%25",
+          "hot": 11069350,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2789387",
+            "event_time": 1796732444,
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 4,
+          "title": "勇士120:119险胜鹈鹕",
+          "url": "https://www.douyin.com/search/%E5%8B%87%E5%A3%AB120:119%E9%99%A9%E8%83%9C%E9%B9%88%E9%B9%95",
+          "hot": 10955038,
+          "extra": {
+            "video_count": 9,
+            "discuss_video_count": 1,
+            "sentence_id": "2787543",
+            "event_time": 1796694852,
+            "label": 3
+          }
+        },
+        {
+          "rank": 5,
+          "title": "U20亚洲杯抽签结果揭晓",
+          "url": "https://www.douyin.com/search/U20%E4%BA%9A%E6%B4%B2%E6%9D%AF%E6%8A%BD%E7%AD%BE%E7%BB%93%E6%9E%9C%E6%8F%AD%E6%99%93",
+          "hot": 10249468,
+          "extra": {
+            "label": 1,
+            "video_count": 8,
+            "discuss_video_count": 1,
+            "sentence_id": "2789328",
+            "event_time": 1796731019
+          }
+        },
+        {
+          "rank": 6,
+          "title": "单县鸡汤羊油饼烟火气十足",
+          "url": "https://www.douyin.com/search/%E5%8D%95%E5%8E%BF%E9%B8%A1%E6%B1%A4%E7%BE%8A%E6%B2%B9%E9%A5%BC%E7%83%9F%E7%81%AB%E6%B0%94%E5%8D%81%E8%B6%B3",
+          "hot": 10198113,
+          "extra": {
+            "label": 3,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2788714",
+            "event_time": 1796720109
+          }
+        },
+        {
+          "rank": 7,
+          "title": "2026我的旅途之最",
+          "url": "https://www.douyin.com/search/2026%E6%88%91%E7%9A%84%E6%97%85%E9%80%94%E4%B9%8B%E6%9C%80",
+          "hot": 8926058,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2786609",
+            "event_time": 1796631488,
+            "video_count": 6
+          }
+        },
+        {
+          "rank": 8,
+          "title": "多家车企智驾要收费了",
+          "url": "https://www.douyin.com/search/%E5%A4%9A%E5%AE%B6%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E8%A6%81%E6%94%B6%E8%B4%B9%E4%BA%86",
+          "hot": 8809624,
+          "extra": {
+            "event_time": 1796652813,
+            "label": 17,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2787292"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "许昕这把给甲亢哥整懵了",
+          "url": "https://www.douyin.com/search/%E8%AE%B8%E6%98%95%E8%BF%99%E6%8A%8A%E7%BB%99%E7%94%B2%E4%BA%A2%E5%93%A5%E6%95%B4%E6%87%B5%E4%BA%86",
+          "hot": 8611326,
+          "extra": {
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2787980",
+            "event_time": 1796703258
+          }
+        },
+        {
+          "rank": 10,
+          "title": "热爱生活的人永远闪闪发光",
+          "url": "https://www.douyin.com/search/%E7%83%AD%E7%88%B1%E7%94%9F%E6%B4%BB%E7%9A%84%E4%BA%BA%E6%B0%B8%E8%BF%9C%E9%97%AA%E9%97%AA%E5%8F%91%E5%85%89",
+          "hot": 8508063,
+          "extra": {
+            "event_time": 1796696603,
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2787633"
+          }
+        },
+        {
+          "rank": 11,
+          "title": "送你一朵雪玫瑰",
+          "url": "https://www.douyin.com/search/%E9%80%81%E4%BD%A0%E4%B8%80%E6%9C%B5%E9%9B%AA%E7%8E%AB%E7%91%B0",
+          "hot": 8227807,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2786170",
+            "event_time": 1796623594
+          }
+        },
+        {
+          "rank": 12,
+          "title": "冷都女穿搭精髓是一双靴子",
+          "url": "https://www.douyin.com/search/%E5%86%B7%E9%83%BD%E5%A5%B3%E7%A9%BF%E6%90%AD%E7%B2%BE%E9%AB%93%E6%98%AF%E4%B8%80%E5%8F%8C%E9%9D%B4%E5%AD%90",
+          "hot": 8115468,
+          "extra": {
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2785613",
+            "event_time": 1796609631
+          }
+        },
+        {
+          "rank": 13,
+          "title": "特朗普回应梁杰财案：凶手是禽兽",
+          "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%EF%BC%9A%E5%87%B6%E6%89%8B%E6%98%AF%E7%A6%BD%E5%85%BD",
+          "hot": 7946914,
+          "extra": {
+            "sentence_id": "2787671",
+            "event_time": 1796697107,
+            "video_count": 7,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 14,
+          "title": "欧冠维拉vs巴黎",
+          "url": "https://www.douyin.com/search/%E6%AC%A7%E5%86%A0%E7%BB%B4%E6%8B%89vs%E5%B7%B4%E9%BB%8E",
+          "hot": 7935409,
+          "extra": {
+            "label": 1,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2789185",
+            "event_time": 1796727377
+          }
+        },
+        {
+          "rank": 15,
+          "title": "甲亢哥和陈泽一起吃饭",
+          "url": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E5%92%8C%E9%99%88%E6%B3%BD%E4%B8%80%E8%B5%B7%E5%90%83%E9%A5%AD",
+          "hot": 7829355,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2789012",
+            "event_time": 1796724584
+          }
+        },
+        {
+          "rank": 16,
+          "title": "教师版七天",
+          "url": "https://www.douyin.com/search/%E6%95%99%E5%B8%88%E7%89%88%E4%B8%83%E5%A4%A9",
+          "hot": 7819439,
+          "extra": {
+            "label": 9,
+            "video_count": 6,
+            "discuss_video_count": 1,
+            "sentence_id": "2788552",
+            "event_time": 1796718236
+          }
+        },
+        {
+          "rank": 17,
+          "title": "最近掉发好严重",
+          "url": "https://www.douyin.com/search/%E6%9C%80%E8%BF%91%E6%8E%89%E5%8F%91%E5%A5%BD%E4%B8%A5%E9%87%8D",
+          "hot": 7805923,
+          "extra": {
+            "label": 9,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2786529",
+            "event_time": 1796630004
+          }
+        },
+        {
+          "rank": 18,
+          "title": "冬天的第一个超大大大草莓桶",
+          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AA%E8%B6%85%E5%A4%A7%E5%A4%A7%E5%A4%A7%E8%8D%89%E8%8E%93%E6%A1%B6",
+          "hot": 7802226,
+          "extra": {
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2785986",
+            "event_time": 1796618608,
+            "label": 5
+          }
+        },
+        {
+          "rank": 19,
+          "title": "新聊斋定档1216",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E8%81%8A%E6%96%8B%E5%AE%9A%E6%A1%A31216",
+          "hot": 7774081,
+          "extra": {
+            "label": 8,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2787915",
+            "event_time": 1796701943
+          }
+        },
+        {
+          "rank": 20,
+          "title": "欧冠曼联vsRB莱比锡",
+          "url": "https://www.douyin.com/search/%E6%AC%A7%E5%86%A0%E6%9B%BC%E8%81%94vsRB%E8%8E%B1%E6%AF%94%E9%94%A1",
+          "hot": 7772003,
+          "extra": {
+            "label": 1,
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2789191",
+            "event_time": 1796727417
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-08T21:24:30.115320945+08:00",
+      "elapsed_ms": 890,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
