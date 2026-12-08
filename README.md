@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-08 11:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-08 12:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [没有成本全是利润](https://s.weibo.com/weibo?q=%23%E6%B2%A1%E6%9C%89%E6%88%90%E6%9C%AC%E5%85%A8%E6%98%AF%E5%88%A9%E6%B6%A6%23) — 136.6万 · 新
-2. [桂D7B755隧道教科书式救援](https://s.weibo.com/weibo?q=%23%E6%A1%82D7B755%E9%9A%A7%E9%81%93%E6%95%99%E7%A7%91%E4%B9%A6%E5%BC%8F%E6%95%91%E6%8F%B4%23) — 130.6万 · 新
-3. [哥哥聊天只打字妹妹报警确认其遇害](https://s.weibo.com/weibo?q=%23%E5%93%A5%E5%93%A5%E8%81%8A%E5%A4%A9%E5%8F%AA%E6%89%93%E5%AD%97%E5%A6%B9%E5%A6%B9%E6%8A%A5%E8%AD%A6%E7%A1%AE%E8%AE%A4%E5%85%B6%E9%81%87%E5%AE%B3%23) — 111.8万 · 新
-4. [独生女转走母亲57万遗产遭外婆起诉](https://s.weibo.com/weibo?q=%23%E7%8B%AC%E7%94%9F%E5%A5%B3%E8%BD%AC%E8%B5%B0%E6%AF%8D%E4%BA%B257%E4%B8%87%E9%81%97%E4%BA%A7%E9%81%AD%E5%A4%96%E5%A9%86%E8%B5%B7%E8%AF%89%23) — 107.8万
-5. [178厘米儿子不满14岁还得挂儿科](https://s.weibo.com/weibo?q=%23178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%23) — 91万 · 热
-6. [纽约法官安慰17岁杀人嫌犯](https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E6%B3%95%E5%AE%98%E5%AE%89%E6%85%B017%E5%B2%81%E6%9D%80%E4%BA%BA%E5%AB%8C%E7%8A%AF) — 79.4万 · 新
-7. [前门照相馆](https://s.weibo.com/weibo?q=%23%E5%89%8D%E9%97%A8%E7%85%A7%E7%9B%B8%E9%A6%86%23) — 71.2万 · 新
-8. [文化中国行大雪节气](https://s.weibo.com/weibo?q=%23%E6%96%87%E5%8C%96%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94%23) — 71.2万
-9. [新跑男和五哈的出场费](https://s.weibo.com/weibo?q=%23%E6%96%B0%E8%B7%91%E7%94%B7%E5%92%8C%E4%BA%94%E5%93%88%E7%9A%84%E5%87%BA%E5%9C%BA%E8%B4%B9%23) — 66.6万 · 新
-10. [两名试飞员牺牲前说再做一遍一二三](https://s.weibo.com/weibo?q=%E4%B8%A4%E5%90%8D%E8%AF%95%E9%A3%9E%E5%91%98%E7%89%BA%E7%89%B2%E5%89%8D%E8%AF%B4%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D%E4%B8%80%E4%BA%8C%E4%B8%89) — 66.6万
+1. [人民日报谈赵丽颖等人担任体制内职务](https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%B0%88%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%AD%89%E4%BA%BA%E6%8B%85%E4%BB%BB%E4%BD%93%E5%88%B6%E5%86%85%E8%81%8C%E5%8A%A1%23) — 276.9万 · 新
+2. [没有成本全是利润](https://s.weibo.com/weibo?q=%23%E6%B2%A1%E6%9C%89%E6%88%90%E6%9C%AC%E5%85%A8%E6%98%AF%E5%88%A9%E6%B6%A6%23) — 136.6万 · 新
+3. [桂D7B755隧道教科书式救援](https://s.weibo.com/weibo?q=%23%E6%A1%82D7B755%E9%9A%A7%E9%81%93%E6%95%99%E7%A7%91%E4%B9%A6%E5%BC%8F%E6%95%91%E6%8F%B4%23) — 130.6万 · 新
+4. [哥哥聊天只打字妹妹报警确认其遇害](https://s.weibo.com/weibo?q=%23%E5%93%A5%E5%93%A5%E8%81%8A%E5%A4%A9%E5%8F%AA%E6%89%93%E5%AD%97%E5%A6%B9%E5%A6%B9%E6%8A%A5%E8%AD%A6%E7%A1%AE%E8%AE%A4%E5%85%B6%E9%81%87%E5%AE%B3%23) — 111.8万 · 新
+5. [独生女转走母亲57万遗产遭外婆起诉](https://s.weibo.com/weibo?q=%23%E7%8B%AC%E7%94%9F%E5%A5%B3%E8%BD%AC%E8%B5%B0%E6%AF%8D%E4%BA%B257%E4%B8%87%E9%81%97%E4%BA%A7%E9%81%AD%E5%A4%96%E5%A9%86%E8%B5%B7%E8%AF%89%23) — 107.8万
+6. [珠海抬头就是航展名场面](https://s.weibo.com/weibo?q=%23%E7%8F%A0%E6%B5%B7%E6%8A%AC%E5%A4%B4%E5%B0%B1%E6%98%AF%E8%88%AA%E5%B1%95%E5%90%8D%E5%9C%BA%E9%9D%A2%23) — 93万 · 新
+7. [178厘米儿子不满14岁还得挂儿科](https://s.weibo.com/weibo?q=%23178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%23) — 91万 · 热
+8. [在美华人与黑人矛盾激化](https://s.weibo.com/weibo?q=%23%E5%9C%A8%E7%BE%8E%E5%8D%8E%E4%BA%BA%E4%B8%8E%E9%BB%91%E4%BA%BA%E7%9F%9B%E7%9B%BE%E6%BF%80%E5%8C%96%23) — 85.2万
+9. [影视寒冬已经寒到电视剧里了](https://s.weibo.com/weibo?q=%E5%BD%B1%E8%A7%86%E5%AF%92%E5%86%AC%E5%B7%B2%E7%BB%8F%E5%AF%92%E5%88%B0%E7%94%B5%E8%A7%86%E5%89%A7%E9%87%8C%E4%BA%86) — 81.8万 · 新
+10. [纽约法官安慰17岁杀人嫌犯](https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E6%B3%95%E5%AE%98%E5%AE%89%E6%85%B017%E5%B2%81%E6%9D%80%E4%BA%BA%E5%AB%8C%E7%8A%AF) — 79.4万 · 新
 
 ### 抖音
 
@@ -33,11 +33,11 @@
 3. [这堂青春课跨越百年而来](https://www.douyin.com/search/%E8%BF%99%E5%A0%82%E9%9D%92%E6%98%A5%E8%AF%BE%E8%B7%A8%E8%B6%8A%E7%99%BE%E5%B9%B4%E8%80%8C%E6%9D%A5) — 1207.5万
 4. [歼35A飞行表演尾焰喷出马赫环](https://www.douyin.com/search/%E6%AD%BC35A%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94%E5%B0%BE%E7%84%B0%E5%96%B7%E5%87%BA%E9%A9%AC%E8%B5%AB%E7%8E%AF) — 1206.3万
 5. [特朗普批准为梁杰财家人发签证](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%B9%E5%87%86%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%AE%B6%E4%BA%BA%E5%8F%91%E7%AD%BE%E8%AF%81) — 1205.1万
-6. [英媒称曼城将被扣207分](https://www.douyin.com/search/%E8%8B%B1%E5%AA%92%E7%A7%B0%E6%9B%BC%E5%9F%8E%E5%B0%86%E8%A2%AB%E6%89%A3207%E5%88%86) — 1178.9万
-7. [程鑫凯100:58战胜尼克杨](https://www.douyin.com/search/%E7%A8%8B%E9%91%AB%E5%87%AF100:58%E6%88%98%E8%83%9C%E5%B0%BC%E5%85%8B%E6%9D%A8) — 1164.2万
-8. [2026我的旅途之最](https://www.douyin.com/search/2026%E6%88%91%E7%9A%84%E6%97%85%E9%80%94%E4%B9%8B%E6%9C%80) — 1136万
-9. [中国航展30年有何变化](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%9530%E5%B9%B4%E6%9C%89%E4%BD%95%E5%8F%98%E5%8C%96) — 1128.2万
-10. [勇士对阵鹈鹕](https://www.douyin.com/search/%E5%8B%87%E5%A3%AB%E5%AF%B9%E9%98%B5%E9%B9%88%E9%B9%95) — 1127.3万
+6. [勇士120:119险胜鹈鹕](https://www.douyin.com/search/%E5%8B%87%E5%A3%AB120:119%E9%99%A9%E8%83%9C%E9%B9%88%E9%B9%95) — 1202.6万
+7. [英媒称曼城将被扣207分](https://www.douyin.com/search/%E8%8B%B1%E5%AA%92%E7%A7%B0%E6%9B%BC%E5%9F%8E%E5%B0%86%E8%A2%AB%E6%89%A3207%E5%88%86) — 1178.9万
+8. [程鑫凯100:58战胜尼克杨](https://www.douyin.com/search/%E7%A8%8B%E9%91%AB%E5%87%AF100:58%E6%88%98%E8%83%9C%E5%B0%BC%E5%85%8B%E6%9D%A8) — 1164.2万
+9. [2026我的旅途之最](https://www.douyin.com/search/2026%E6%88%91%E7%9A%84%E6%97%85%E9%80%94%E4%B9%8B%E6%9C%80) — 1136万
+10. [中国航展30年有何变化](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%9530%E5%B9%B4%E6%9C%89%E4%BD%95%E5%8F%98%E5%8C%96) — 1130.1万
 
 ### 小红书
 
