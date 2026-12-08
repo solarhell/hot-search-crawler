@@ -31,9 +31,6 @@ const (
 	defaultInterval = 30 * time.Minute
 )
 
-// 文件名和日报统一使用北京时间，避免服务器时区不同导致目录漂移。
-var location = time.FixedZone("Asia/Shanghai", 8*3600)
-
 type config struct {
 	sources      string
 	top          int
@@ -80,7 +77,20 @@ func run(args []string, stdout, stderr io.Writer) int {
 }
 
 func runCrawl(args []string, stdout, stderr io.Writer, daemon bool) int {
-	cfg := &config{}
+	cfg := &config{
+		sources:      "",
+		top:          0,
+		dataDir:      "",
+		archiveDir:   "",
+		readme:       "",
+		updateReadme: false,
+		timeout:      0,
+		retries:      0,
+		dryRun:       false,
+		debug:        false,
+		live:         false,
+		interval:     0,
+	}
 	fs := flag.NewFlagSet("crawl", flag.ContinueOnError)
 	fs.SetOutput(stderr)
 	bindCommonFlags(fs, cfg)
@@ -106,20 +116,23 @@ func runCrawl(args []string, stdout, stderr io.Writer, daemon bool) int {
 		return 2
 	}
 
+	// 文件名和日报统一使用北京时间，避免服务器时区不同导致目录漂移。
+	location := time.FixedZone("Asia/Shanghai", 8*3600)
 	crawlOpts := crawl.Options{
 		Top:      cfg.top,
 		Timeout:  cfg.timeout,
 		Retries:  cfg.retries,
 		Location: location,
 		Logger:   logger,
+		Now:      time.Now,
 	}
 	st := store.New(cfg.dataDir, cfg.archiveDir, location)
 
 	if cfg.dryRun {
 		snapshot := crawl.Run(context.Background(), sources, crawlOpts)
-		data, err := json.Marshal(snapshot, jsontext.WithIndent("  "))
-		if err != nil {
-			logger.Error("序列化快照失败", "error", err)
+		data, marshalErr := json.Marshal(snapshot, jsontext.WithIndent("  "))
+		if marshalErr != nil {
+			logger.Error("序列化快照失败", "error", marshalErr)
 			return 1
 		}
 		_, _ = fmt.Fprintln(stdout, string(data))
@@ -148,9 +161,9 @@ func runOnce(
 	snapshot := crawl.Run(ctx, sources, crawlOpts)
 	okBoards := okCount(snapshot)
 	if okBoards == 0 {
-		logger.Error("所有平台抓取失败", "boards", len(snapshot.Boards))
+		logger.ErrorContext(ctx, "所有平台抓取失败", "boards", len(snapshot.Boards))
 	} else {
-		logger.Info("抓取完成", "ok_boards", okBoards, "total_boards", len(snapshot.Boards))
+		logger.InfoContext(ctx, "抓取完成", "ok_boards", okBoards, "total_boards", len(snapshot.Boards))
 	}
 
 	// 实时模式只写 latest.json，不生成小时快照、日报和 README，
@@ -161,50 +174,50 @@ func runOnce(
 		}
 		latestPath, err := st.WriteLatest(snapshot)
 		if err != nil {
-			logger.Error("写入实时快照失败", "error", err)
+			logger.ErrorContext(ctx, "写入实时快照失败", "error", err)
 			return 1
 		}
-		logger.Info("实时快照已写入", "path", latestPath)
+		logger.InfoContext(ctx, "实时快照已写入", "path", latestPath)
 		return 0
 	}
 
 	snapshotPath, err := st.WriteSnapshot(snapshot)
 	if err != nil {
-		logger.Error("写入小时快照失败", "error", err)
+		logger.ErrorContext(ctx, "写入小时快照失败", "error", err)
 		return 1
 	}
 	latestPath, err := st.WriteLatestHourly(snapshot)
 	if err != nil {
-		logger.Error("写入 latest-hourly.json 失败", "error", err)
+		logger.ErrorContext(ctx, "写入 latest-hourly.json 失败", "error", err)
 		return 1
 	}
 
 	summary, err := st.BuildSummary(st.Date(snapshot))
 	if err != nil {
-		logger.Error("聚合日报失败", "error", err)
+		logger.ErrorContext(ctx, "聚合日报失败", "error", err)
 		return 1
 	}
 	summaryPath, err := st.WriteSummary(summary)
 	if err != nil {
-		logger.Error("写入日报失败", "error", err)
+		logger.ErrorContext(ctx, "写入日报失败", "error", err)
 		return 1
 	}
-	logger.Info("数据已写入", "snapshot", snapshotPath, "latest_hourly", latestPath, "summary", summaryPath)
+	logger.InfoContext(ctx, "数据已写入", "snapshot", snapshotPath, "latest_hourly", latestPath, "summary", summaryPath)
 
 	if store.HasData(summary) {
-		archivePath, err := st.WriteArchive(summary)
-		if err != nil {
-			logger.Error("写入归档 Markdown 失败", "error", err)
+		archivePath, archiveErr := st.WriteArchive(summary)
+		if archiveErr != nil {
+			logger.ErrorContext(ctx, "写入归档 Markdown 失败", "error", archiveErr)
 			return 1
 		}
-		logger.Info("归档已写入", "path", archivePath)
+		logger.InfoContext(ctx, "归档已写入", "path", archivePath)
 
 		if cfg.updateReadme {
-			if err := st.UpdateReadme(cfg.readme, summary); err != nil {
-				logger.Error("更新 README 失败", "error", err)
+			if readmeErr := st.UpdateReadme(cfg.readme, summary); readmeErr != nil {
+				logger.ErrorContext(ctx, "更新 README 失败", "error", readmeErr)
 				return 1
 			}
-			logger.Info("README 已更新", "path", cfg.readme)
+			logger.InfoContext(ctx, "README 已更新", "path", cfg.readme)
 		}
 	}
 
@@ -246,10 +259,10 @@ func runDaemon(
 			wait = daemonBackoff(failures)
 		}
 
-		logger.Info("等待下一轮", "in", wait, "consecutive_failures", failures)
+		logger.InfoContext(ctx, "等待下一轮", "in", wait, "consecutive_failures", failures)
 		select {
 		case <-ctx.Done():
-			logger.Info("收到退出信号")
+			logger.InfoContext(ctx, "收到退出信号")
 			return 0
 		case <-time.After(wait):
 		}

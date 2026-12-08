@@ -19,35 +19,37 @@ const (
 	xiaohongshuThrottleRetry = 10 * time.Minute
 )
 
-// xiaohongshuHeaders 是一份抓包得到的 iOS 客户端请求指纹。
+// xiaohongshuHeaders 返回一份抓包得到的 iOS 客户端请求指纹。
 //
 // 小红书没有公开热榜接口，这里复用一个固定的设备指纹。同一指纹被间歇性
 // 限流是常态而不是故障，代码按限流处理。指纹可能随客户端升级失效，届时
 // 需要重新抓包更新，或通过 --sources 关闭该平台。
-var xiaohongshuHeaders = map[string]string{
-	"User-Agent":       "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.7(0x18000733) NetType/WIFI Language/zh_CN",
-	"Referer":          "https://app.xhs.cn/",
-	"xy-direction":     "22",
-	"xy-platform-info": "platform=iOS&version=8.7&build=8070515&deviceId=C323D3A5-6A27-4CE6-AA0E-51C9D4C26A24&bundle=com.xingin.discover",
-	"xy-common-params": "app_id=ECFAAF02&build=8070515&channel=AppStore&deviceId=C323D3A5-6A27-4CE6-AA0E-51C9D4C26A24&device_fingerprint=20230920120211bd7b71a80778509cf4211099ea911000010d2f20f6050264&device_fingerprint1=20230920120211bd7b71a80778509cf4211099ea911000010d2f20f6050264&device_model=phone&fid=1695182528-0-0-63b29d709954a1bb8c8733eb2fb58f29&gid=7dc4f3d168c355f1a886c54a898c6ef21fe7b9a847359afc77fc24ad&identifier_flag=0&lang=zh-Hans&launch_id=716882697&platform=iOS&project_id=ECFAAF&sid=session.1695189743787849952190&t=1695190591&teenager=0&tz=Asia/Shanghai&uis=light&version=8.7",
-	"shield":           "XYAAAAAQAAAAEAAABTAAAAUzUWEe4xG1IYD9/c+qCLOlKGmTtFa+lG434Oe+FTRagxxoaz6rUWSZ3+juJYz8RZqct+oNMyZQxLEBaBEL+H3i0RhOBVGrauzVSARchIWFYwbwkV",
+func xiaohongshuHeaders() map[string]string {
+	return map[string]string{
+		"User-Agent":       "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.7(0x18000733) NetType/WIFI Language/zh_CN",
+		headerReferer:      "https://app.xhs.cn/",
+		"xy-direction":     "22",
+		"xy-platform-info": "platform=iOS&version=8.7&build=8070515&deviceId=C323D3A5-6A27-4CE6-AA0E-51C9D4C26A24&bundle=com.xingin.discover",
+		"xy-common-params": "app_id=ECFAAF02&build=8070515&channel=AppStore&deviceId=C323D3A5-6A27-4CE6-AA0E-51C9D4C26A24&device_fingerprint=20230920120211bd7b71a80778509cf4211099ea911000010d2f20f6050264&device_fingerprint1=20230920120211bd7b71a80778509cf4211099ea911000010d2f20f6050264&device_model=phone&fid=1695182528-0-0-63b29d709954a1bb8c8733eb2fb58f29&gid=7dc4f3d168c355f1a886c54a898c6ef21fe7b9a847359afc77fc24ad&identifier_flag=0&lang=zh-Hans&launch_id=716882697&platform=iOS&project_id=ECFAAF&sid=session.1695189743787849952190&t=1695190591&teenager=0&tz=Asia/Shanghai&uis=light&version=8.7",
+		"shield":           "XYAAAAAQAAAAEAAABTAAAAUzUWEe4xG1IYD9/c+qCLOlKGmTtFa+lG434Oe+FTRagxxoaz6rUWSZ3+juJYz8RZqct+oNMyZQxLEBaBEL+H3i0RhOBVGrauzVSARchIWFYwbwkV",
+	}
 }
 
 type xiaohongshuSource struct {
-	endpoint string
+	cfg sourceConfig
 }
 
 // NewXiaohongshu 创建小红书数据源。
-func NewXiaohongshu() Source {
-	return &xiaohongshuSource{endpoint: xiaohongshuEndpoint}
+func NewXiaohongshu(opts ...Option) Source {
+	return &xiaohongshuSource{cfg: newSourceConfig(xiaohongshuEndpoint, opts)}
 }
 
 func (s *xiaohongshuSource) ID() string   { return "xiaohongshu" }
 func (s *xiaohongshuSource) Name() string { return "小红书" }
 func (s *xiaohongshuSource) Fetch(ctx context.Context, limit int) ([]Item, error) {
-	body, err := getBody(ctx, s.endpoint, requestOptions{
+	body, err := getBody(ctx, s.cfg, requestOptions{
 		impersonate: false,
-		headers:     xiaohongshuHeaders,
+		headers:     xiaohongshuHeaders(),
 	})
 	if err != nil {
 		return nil, fmt.Errorf("请求小红书热搜失败: %w", err)

@@ -1,12 +1,18 @@
-package source
+package source_test
 
 import (
 	"errors"
+	"net/http"
+	"net/http/httptest"
 	"os"
 	"strings"
 	"testing"
 	"time"
+
+	"github.com/solarhell/hot-search-crawler/internal/source"
 )
+
+type newSourceFunc func(opts ...source.Option) source.Source
 
 func readFixture(t *testing.T, name string) []byte {
 	t.Helper()
@@ -17,7 +23,51 @@ func readFixture(t *testing.T, name string) []byte {
 	return data
 }
 
+// fetchFrom 起一个只返回固定响应的假服务端，经公开的 Fetch 抓取并返回结果。
+// check 在服务端收到请求时调用，用于断言实际发出的请求。
+func fetchFrom(
+	t *testing.T,
+	newSource newSourceFunc,
+	status int,
+	body []byte,
+	limit int,
+	check func(r *http.Request),
+) ([]source.Item, error) {
+	t.Helper()
+	server := httptest.NewTestServer(t, http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if check != nil {
+			check(r)
+		}
+		w.Header().Set("Content-Type", "application/json")
+		w.WriteHeader(status)
+		_, _ = w.Write(body)
+	}))
+	client := server.Client()
+
+	src := newSource(source.WithEndpoint(server.URL+"/hot"), source.WithHTTPClient(client))
+	return src.Fetch(t.Context(), limit)
+}
+
+func expectRequest(t *testing.T, headers map[string]string) func(r *http.Request) {
+	t.Helper()
+	return func(r *http.Request) {
+		if r.Method != http.MethodGet {
+			t.Errorf("method = %s, want GET", r.Method)
+		}
+		if r.URL.Path != "/hot" {
+			t.Errorf("path = %s, want /hot", r.URL.Path)
+		}
+		for key, want := range headers {
+			if got := r.Header.Get(key); got != want {
+				t.Errorf("header %s = %q, want %q", key, got, want)
+			}
+		}
+	}
+}
+
 func TestParseHotText(t *testing.T) {
+	t.Parallel()
+
 	cases := []struct {
 		input string
 		want  int64
@@ -34,16 +84,22 @@ func TestParseHotText(t *testing.T) {
 		{"暂无", 0},
 	}
 	for _, tc := range cases {
-		if got := ParseHotText(tc.input); got != tc.want {
-			t.Errorf("ParseHotText(%q) = %d, want %d", tc.input, got, tc.want)
-		}
+		t.Run(tc.input, func(t *testing.T) {
+			t.Parallel()
+			if got := source.ParseHotText(tc.input); got != tc.want {
+				t.Errorf("ParseHotText(%q) = %d, want %d", tc.input, got, tc.want)
+			}
+		})
 	}
 }
 
-func TestParseWeibo(t *testing.T) {
-	items, err := parseWeibo(readFixture(t, "weibo.json"), 10)
+func TestWeiboFetch(t *testing.T) {
+	t.Parallel()
+
+	items, err := fetchFrom(t, source.NewWeibo, http.StatusOK, readFixture(t, "weibo.json"), 10,
+		expectRequest(t, map[string]string{"Referer": "https://weibo.com/"}))
 	if err != nil {
-		t.Fatalf("parseWeibo: %v", err)
+		t.Fatalf("Fetch: %v", err)
 	}
 
 	// 广告（is_ad=1）必须被过滤。
@@ -64,24 +120,45 @@ func TestParseWeibo(t *testing.T) {
 	}
 }
 
-func TestParseWeiboLimitAndStatus(t *testing.T) {
-	items, err := parseWeibo(readFixture(t, "weibo.json"), 1)
+func TestWeiboFetchLimit(t *testing.T) {
+	t.Parallel()
+
+	items, err := fetchFrom(t, source.NewWeibo, http.StatusOK, readFixture(t, "weibo.json"), 1, nil)
 	if err != nil {
-		t.Fatalf("parseWeibo: %v", err)
+		t.Fatalf("Fetch: %v", err)
 	}
 	if len(items) != 1 {
 		t.Fatalf("items = %d, want 1", len(items))
 	}
+}
 
-	if _, err := parseWeibo([]byte(`{"ok":0}`), 10); err == nil {
+func TestWeiboFetchBadStatus(t *testing.T) {
+	t.Parallel()
+
+	if _, err := fetchFrom(t, source.NewWeibo, http.StatusOK, []byte(`{"ok":0}`), 10, nil); err == nil {
 		t.Fatal("ok=0 应返回错误")
 	}
 }
 
-func TestParseDouyin(t *testing.T) {
-	items, err := parseDouyin(readFixture(t, "douyin.json"), 10)
+func TestFetchHTTPError(t *testing.T) {
+	t.Parallel()
+
+	_, err := fetchFrom(t, source.NewDouyin, http.StatusBadGateway, []byte("bad gateway"), 10, nil)
+	if err == nil {
+		t.Fatal("非 2xx 状态码应返回错误")
+	}
+	if !strings.Contains(err.Error(), "HTTP 502") {
+		t.Errorf("err = %v, want HTTP 502", err)
+	}
+}
+
+func TestDouyinFetch(t *testing.T) {
+	t.Parallel()
+
+	items, err := fetchFrom(t, source.NewDouyin, http.StatusOK, readFixture(t, "douyin.json"), 10,
+		expectRequest(t, map[string]string{"Referer": "https://www.douyin.com/"}))
 	if err != nil {
-		t.Fatalf("parseDouyin: %v", err)
+		t.Fatalf("Fetch: %v", err)
 	}
 
 	if len(items) != 2 {
@@ -101,10 +178,16 @@ func TestParseDouyin(t *testing.T) {
 	}
 }
 
-func TestParseXiaohongshu(t *testing.T) {
-	items, err := parseXiaohongshu(readFixture(t, "xiaohongshu.json"), 10)
+func TestXiaohongshuFetch(t *testing.T) {
+	t.Parallel()
+
+	items, err := fetchFrom(t, source.NewXiaohongshu, http.StatusOK, readFixture(t, "xiaohongshu.json"), 10,
+		expectRequest(t, map[string]string{
+			"Referer":      "https://app.xhs.cn/",
+			"Xy-Direction": "22",
+		}))
 	if err != nil {
-		t.Fatalf("parseXiaohongshu: %v", err)
+		t.Fatalf("Fetch: %v", err)
 	}
 
 	if len(items) != 2 {
@@ -127,16 +210,18 @@ func TestParseXiaohongshu(t *testing.T) {
 	}
 }
 
-func TestParseXiaohongshuThrottled(t *testing.T) {
-	_, err := parseXiaohongshu(readFixture(t, "xiaohongshu_throttled.json"), 10)
+func TestXiaohongshuFetchThrottled(t *testing.T) {
+	t.Parallel()
+
+	_, err := fetchFrom(t, source.NewXiaohongshu, http.StatusOK, readFixture(t, "xiaohongshu_throttled.json"), 10, nil)
 	if err == nil {
 		t.Fatal("限流响应应返回错误")
 	}
-	if !errors.Is(err, ErrThrottled) {
+	if !errors.Is(err, source.ErrThrottled) || !source.IsThrottled(err) {
 		t.Fatalf("err = %v, want ErrThrottled", err)
 	}
 
-	var throttled *ThrottledError
+	var throttled *source.ThrottledError
 	if !errors.As(err, &throttled) {
 		t.Fatalf("err = %T, want *ThrottledError", err)
 	}
@@ -146,7 +231,9 @@ func TestParseXiaohongshuThrottled(t *testing.T) {
 }
 
 func TestParseRegistry(t *testing.T) {
-	all, err := Parse("")
+	t.Parallel()
+
+	all, err := source.Parse("")
 	if err != nil {
 		t.Fatalf("Parse(empty): %v", err)
 	}
@@ -154,7 +241,7 @@ func TestParseRegistry(t *testing.T) {
 		t.Fatalf("all = %d, want 3", len(all))
 	}
 
-	selected, err := Parse("weibo, xiaohongshu,weibo")
+	selected, err := source.Parse("weibo, xiaohongshu,weibo")
 	if err != nil {
 		t.Fatalf("Parse: %v", err)
 	}
@@ -162,7 +249,7 @@ func TestParseRegistry(t *testing.T) {
 		t.Fatalf("selected = %+v", selected)
 	}
 
-	if _, err := Parse("weibo,unknown"); err == nil {
+	if _, unknownErr := source.Parse("weibo,unknown"); unknownErr == nil {
 		t.Fatal("未知平台应返回错误")
 	}
 }

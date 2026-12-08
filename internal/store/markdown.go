@@ -144,20 +144,19 @@ func trimTrailingZero(s string) string {
 	return strings.TrimSuffix(s, ".0")
 }
 
-var markdownEscaper = strings.NewReplacer(
-	`\`, `\\`,
-	`[`, `\[`,
-	`]`, `\]`,
-	`*`, `\*`,
-	`_`, `\_`,
-	"`", "\\`",
-	`<`, `\<`,
-	`>`, `\>`,
-	"\n", " ",
-)
-
 func escapeMarkdown(s string) string {
-	return markdownEscaper.Replace(s)
+	replacer := strings.NewReplacer(
+		`\`, `\\`,
+		`[`, `\[`,
+		`]`, `\]`,
+		`*`, `\*`,
+		`_`, `\_`,
+		"`", "\\`",
+		`<`, `\<`,
+		`>`, `\>`,
+		"\n", " ",
+	)
+	return replacer.Replace(s)
 }
 
 func escapeTable(s string) string {

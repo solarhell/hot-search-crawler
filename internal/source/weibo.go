@@ -14,21 +14,21 @@ const weiboEndpoint = "https://weibo.com/ajax/side/hotSearch"
 // 接口返回的 realtime 列表里混有广告（is_ad=1，且 realpos 为空），
 // 必须过滤掉，否则广告会占据榜单名次。
 type weiboSource struct {
-	endpoint string
+	cfg sourceConfig
 }
 
 // NewWeibo 创建微博数据源。
-func NewWeibo() Source {
-	return &weiboSource{endpoint: weiboEndpoint}
+func NewWeibo(opts ...Option) Source {
+	return &weiboSource{cfg: newSourceConfig(weiboEndpoint, opts)}
 }
 
 func (s *weiboSource) ID() string   { return "weibo" }
 func (s *weiboSource) Name() string { return "微博" }
 func (s *weiboSource) Fetch(ctx context.Context, limit int) ([]Item, error) {
-	body, err := getBody(ctx, s.endpoint, requestOptions{
+	body, err := getBody(ctx, s.cfg, requestOptions{
 		impersonate: true,
 		headers: map[string]string{
-			"Referer": "https://weibo.com/",
+			headerReferer: "https://weibo.com/",
 		},
 	})
 	if err != nil {
@@ -82,11 +82,13 @@ func parseWeibo(body []byte, limit int) ([]Item, error) {
 		}
 
 		items = append(items, Item{
-			Rank:  len(items) + 1,
-			Title: raw.Word,
-			URL:   "https://s.weibo.com/weibo?q=" + url.QueryEscape(scheme),
-			Hot:   raw.Num,
-			Tag:   tag,
+			Rank:    len(items) + 1,
+			Title:   raw.Word,
+			URL:     "https://s.weibo.com/weibo?q=" + url.QueryEscape(scheme),
+			Hot:     raw.Num,
+			HotText: "",
+			Tag:     tag,
+			Extra:   nil,
 		})
 	}
 
