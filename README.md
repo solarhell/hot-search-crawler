@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-09 08:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-09 09:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [梁杰财案15岁女嫌犯面带微笑出庭](https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8815%E5%B2%81%E5%A5%B3%E5%AB%8C%E7%8A%AF%E9%9D%A2%E5%B8%A6%E5%BE%AE%E7%AC%91%E5%87%BA%E5%BA%AD%23) — 139.2万 · 新
-2. [纽约又有2名亚裔遇袭](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD%23) — 114.4万 · 热
+2. [纽约又有2名亚裔遇袭](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD%23) — 115.7万 · 热
 3. [谷爱凌称催发声是霸凌](https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E7%A7%B0%E5%82%AC%E5%8F%91%E5%A3%B0%E6%98%AF%E9%9C%B8%E5%87%8C) — 105.6万 · 新
-4. [多部门介入顺丰货到付款乱象](https://s.weibo.com/weibo?q=%23%E5%A4%9A%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5%E9%A1%BA%E4%B8%B0%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E4%B9%B1%E8%B1%A1%23) — 82.6万 · 热
-5. [中国外贸彰显制造业大国硬核实力](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E5%BD%B0%E6%98%BE%E5%88%B6%E9%80%A0%E4%B8%9A%E5%A4%A7%E5%9B%BD%E7%A1%AC%E6%A0%B8%E5%AE%9E%E5%8A%9B%23) — 66.7万
-6. [梁杰财家属要求不要前去慰问](https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%AE%B6%E5%B1%9E%E8%A6%81%E6%B1%82%E4%B8%8D%E8%A6%81%E5%89%8D%E5%8E%BB%E6%85%B0%E9%97%AE) — 65.7万 · 热
-7. [明年经济工作这些部署和你有关](https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E8%BF%99%E4%BA%9B%E9%83%A8%E7%BD%B2%E5%92%8C%E4%BD%A0%E6%9C%89%E5%85%B3%23) — 64.9万
-8. [中国女性在日被殴打画面曝光](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%80%A7%E5%9C%A8%E6%97%A5%E8%A2%AB%E6%AE%B4%E6%89%93%E7%94%BB%E9%9D%A2%E6%9B%9D%E5%85%89%23) — 63.4万 · 新
-9. [机票跌成地板价](https://s.weibo.com/weibo?q=%23%E6%9C%BA%E7%A5%A8%E8%B7%8C%E6%88%90%E5%9C%B0%E6%9D%BF%E4%BB%B7%23) — 62.7万
-10. [提醒在日本的中国公民注意安全](https://s.weibo.com/weibo?q=%E6%8F%90%E9%86%92%E5%9C%A8%E6%97%A5%E6%9C%AC%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E6%B3%A8%E6%84%8F%E5%AE%89%E5%85%A8) — 61.4万
+4. [音乐平台疯狂收费的代价](https://s.weibo.com/weibo?q=%23%E9%9F%B3%E4%B9%90%E5%B9%B3%E5%8F%B0%E7%96%AF%E7%8B%82%E6%94%B6%E8%B4%B9%E7%9A%84%E4%BB%A3%E4%BB%B7%23) — 85.3万 · 新
+5. [多部门介入顺丰货到付款乱象](https://s.weibo.com/weibo?q=%23%E5%A4%9A%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5%E9%A1%BA%E4%B8%B0%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E4%B9%B1%E8%B1%A1%23) — 82.6万 · 热
+6. [中国外贸彰显制造业大国硬核实力](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E5%BD%B0%E6%98%BE%E5%88%B6%E9%80%A0%E4%B8%9A%E5%A4%A7%E5%9B%BD%E7%A1%AC%E6%A0%B8%E5%AE%9E%E5%8A%9B%23) — 66.7万
+7. [梁杰财家属要求不要前去慰问](https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%AE%B6%E5%B1%9E%E8%A6%81%E6%B1%82%E4%B8%8D%E8%A6%81%E5%89%8D%E5%8E%BB%E6%85%B0%E9%97%AE) — 65.7万 · 热
+8. [明年经济工作这些部署和你有关](https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E8%BF%99%E4%BA%9B%E9%83%A8%E7%BD%B2%E5%92%8C%E4%BD%A0%E6%9C%89%E5%85%B3%23) — 64.9万
+9. [中国女性在日被殴打画面曝光](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%80%A7%E5%9C%A8%E6%97%A5%E8%A2%AB%E6%AE%B4%E6%89%93%E7%94%BB%E9%9D%A2%E6%9B%9D%E5%85%89%23) — 63.4万 · 新
+10. [机票跌成地板价](https://s.weibo.com/weibo?q=%23%E6%9C%BA%E7%A5%A8%E8%B7%8C%E6%88%90%E5%9C%B0%E6%9D%BF%E4%BB%B7%23) — 62.7万
 
 ### 抖音
 
@@ -37,7 +37,7 @@
 7. [拜仁3:5不敌布拉格斯拉维亚](https://www.douyin.com/search/%E6%8B%9C%E4%BB%813:5%E4%B8%8D%E6%95%8C%E5%B8%83%E6%8B%89%E6%A0%BC%E6%96%AF%E6%8B%89%E7%BB%B4%E4%BA%9A) — 1051.4万
 8. [TE VIT对阵JDG GEN](https://www.douyin.com/search/TE%20VIT%E5%AF%B9%E9%98%B5JDG%20GEN) — 1045.3万
 9. [单县鸡汤羊油饼烟火气十足](https://www.douyin.com/search/%E5%8D%95%E5%8E%BF%E9%B8%A1%E6%B1%A4%E7%BE%8A%E6%B2%B9%E9%A5%BC%E7%83%9F%E7%81%AB%E6%B0%94%E5%8D%81%E8%B6%B3) — 1021.4万
-10. [情侣羽绒服OOTD](https://www.douyin.com/search/%E6%83%85%E4%BE%A3%E7%BE%BD%E7%BB%92%E6%9C%8DOOTD) — 927.1万
+10. [情侣羽绒服OOTD](https://www.douyin.com/search/%E6%83%85%E4%BE%A3%E7%BE%BD%E7%BB%92%E6%9C%8DOOTD) — 927.5万
 
 ### 小红书
 
