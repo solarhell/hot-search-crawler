@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-09 12:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-09 13:25**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -20,11 +20,11 @@
 3. [梁杰财案嫌犯出庭时玩手机](https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E5%87%BA%E5%BA%AD%E6%97%B6%E7%8E%A9%E6%89%8B%E6%9C%BA%23) — 118.7万 · 新
 4. [人民日报就梁杰财遇袭身亡发文](https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%B0%B1%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8F%91%E6%96%87) — 116.2万 · 新
 5. [纽约又有2名亚裔遇袭](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD%23) — 115.7万 · 热
-6. [音乐平台疯狂收费的代价](https://s.weibo.com/weibo?q=%23%E9%9F%B3%E4%B9%90%E5%B9%B3%E5%8F%B0%E7%96%AF%E7%8B%82%E6%94%B6%E8%B4%B9%E7%9A%84%E4%BB%A3%E4%BB%B7%23) — 113.2万 · 新
-7. [谷爱凌称催发声是霸凌](https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E7%A7%B0%E5%82%AC%E5%8F%91%E5%A3%B0%E6%98%AF%E9%9C%B8%E5%87%8C) — 105.6万 · 新
-8. [流浪地球3首支片段](https://s.weibo.com/weibo?q=%23%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E9%A6%96%E6%94%AF%E7%89%87%E6%AE%B5%23) — 91万 · 电影
-9. [多部门介入顺丰货到付款乱象](https://s.weibo.com/weibo?q=%23%E5%A4%9A%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5%E9%A1%BA%E4%B8%B0%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E4%B9%B1%E8%B1%A1%23) — 84.2万 · 热
-10. [数说中国外贸动力澎湃](https://s.weibo.com/weibo?q=%23%E6%95%B0%E8%AF%B4%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E5%8A%A8%E5%8A%9B%E6%BE%8E%E6%B9%83%23) — 71.3万 · 新
+6. [国防部回应解放军2027年攻台](https://s.weibo.com/weibo?q=%23%E5%9B%BD%E9%98%B2%E9%83%A8%E5%9B%9E%E5%BA%94%E8%A7%A3%E6%94%BE%E5%86%9B2027%E5%B9%B4%E6%94%BB%E5%8F%B0%23) — 114.7万 · 新
+7. [音乐平台疯狂收费的代价](https://s.weibo.com/weibo?q=%23%E9%9F%B3%E4%B9%90%E5%B9%B3%E5%8F%B0%E7%96%AF%E7%8B%82%E6%94%B6%E8%B4%B9%E7%9A%84%E4%BB%A3%E4%BB%B7%23) — 113.2万 · 新
+8. [谷爱凌称催发声是霸凌](https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E7%A7%B0%E5%82%AC%E5%8F%91%E5%A3%B0%E6%98%AF%E9%9C%B8%E5%87%8C) — 105.6万 · 新
+9. [流浪地球3首支片段](https://s.weibo.com/weibo?q=%23%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E9%A6%96%E6%94%AF%E7%89%87%E6%AE%B5%23) — 91万 · 电影
+10. [长剧营销已死](https://s.weibo.com/weibo?q=%23%E9%95%BF%E5%89%A7%E8%90%A5%E9%94%80%E5%B7%B2%E6%AD%BB%23) — 85.5万 · 新
 
 ### 抖音
 
@@ -36,8 +36,8 @@
 6. [欧冠巴萨vs曼城](https://www.douyin.com/search/%E6%AC%A7%E5%86%A0%E5%B7%B4%E8%90%A8vs%E6%9B%BC%E5%9F%8E) — 1166.5万
 7. [拜仁3:5不敌布拉格斯拉维亚](https://www.douyin.com/search/%E6%8B%9C%E4%BB%813:5%E4%B8%8D%E6%95%8C%E5%B8%83%E6%8B%89%E6%A0%BC%E6%96%AF%E6%8B%89%E7%BB%B4%E4%BA%9A) — 1166.4万
 8. [苹果糖成新晋热门甜品](https://www.douyin.com/search/%E8%8B%B9%E6%9E%9C%E7%B3%96%E6%88%90%E6%96%B0%E6%99%8B%E7%83%AD%E9%97%A8%E7%94%9C%E5%93%81) — 1092.5万
-9. [TE VIT对阵JDG GEN](https://www.douyin.com/search/TE%20VIT%E5%AF%B9%E9%98%B5JDG%20GEN) — 1045.3万
-10. [WTT香港总决赛今日开赛](https://www.douyin.com/search/WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B) — 1030.3万
+9. [WTT香港总决赛今日开赛](https://www.douyin.com/search/WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B) — 1082.3万
+10. [TE VIT对阵JDG GEN](https://www.douyin.com/search/TE%20VIT%E5%AF%B9%E9%98%B5JDG%20GEN) — 1045.3万
 
 ### 小红书
 
