@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-09 21:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-09 22:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -19,12 +19,12 @@
 2. [特朗普称梁杰财遇害案不需要调查](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E6%A1%88%E4%B8%8D%E9%9C%80%E8%A6%81%E8%B0%83%E6%9F%A5%23) — 179.6万 · 新
 3. [字节内部全员信](https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%82%E5%86%85%E9%83%A8%E5%85%A8%E5%91%98%E4%BF%A1%23) — 159.9万 · 新
 4. [梁杰财案15岁女嫌犯面带微笑出庭](https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8815%E5%B2%81%E5%A5%B3%E5%AB%8C%E7%8A%AF%E9%9D%A2%E5%B8%A6%E5%BE%AE%E7%AC%91%E5%87%BA%E5%BA%AD%23) — 139.2万 · 新
-5. [梁杰财案嫌犯出庭时玩手机](https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E5%87%BA%E5%BA%AD%E6%97%B6%E7%8E%A9%E6%89%8B%E6%9C%BA%23) — 118.7万 · 新
-6. [顺丰被曝明知骗局仍配合发货](https://s.weibo.com/weibo?q=%23%E9%A1%BA%E4%B8%B0%E8%A2%AB%E6%9B%9D%E6%98%8E%E7%9F%A5%E9%AA%97%E5%B1%80%E4%BB%8D%E9%85%8D%E5%90%88%E5%8F%91%E8%B4%A7%23) — 118.4万 · 新
-7. [人民日报就梁杰财遇袭身亡发文](https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%B0%B1%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8F%91%E6%96%87) — 116.2万 · 新
-8. [纽约又有2名亚裔遇袭](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD%23) — 115.7万 · 热
-9. [马航MH370可能坠落地](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E5%8F%AF%E8%83%BD%E5%9D%A0%E8%90%BD%E5%9C%B0%23) — 115万 · 新
-10. [国防部回应解放军2027年攻台](https://s.weibo.com/weibo?q=%23%E5%9B%BD%E9%98%B2%E9%83%A8%E5%9B%9E%E5%BA%94%E8%A7%A3%E6%94%BE%E5%86%9B2027%E5%B9%B4%E6%94%BB%E5%8F%B0%23) — 114.7万 · 新
+5. [上海74岁富豪在家门口遇害](https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B774%E5%B2%81%E5%AF%8C%E8%B1%AA%E5%9C%A8%E5%AE%B6%E9%97%A8%E5%8F%A3%E9%81%87%E5%AE%B3%23) — 129.8万 · 新
+6. [梁杰财案嫌犯出庭时玩手机](https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E5%87%BA%E5%BA%AD%E6%97%B6%E7%8E%A9%E6%89%8B%E6%9C%BA%23) — 118.7万 · 新
+7. [顺丰被曝明知骗局仍配合发货](https://s.weibo.com/weibo?q=%23%E9%A1%BA%E4%B8%B0%E8%A2%AB%E6%9B%9D%E6%98%8E%E7%9F%A5%E9%AA%97%E5%B1%80%E4%BB%8D%E9%85%8D%E5%90%88%E5%8F%91%E8%B4%A7%23) — 118.4万 · 新
+8. [人民日报就梁杰财遇袭身亡发文](https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%B0%B1%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8F%91%E6%96%87) — 116.2万 · 新
+9. [纽约又有2名亚裔遇袭](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD%23) — 115.7万 · 热
+10. [马航MH370可能坠落地](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E5%8F%AF%E8%83%BD%E5%9D%A0%E8%90%BD%E5%9C%B0%23) — 115万 · 新
 
 ### 抖音
 
