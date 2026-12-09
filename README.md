@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-09 13:25**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-09 14:11**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -37,7 +37,7 @@
 7. [拜仁3:5不敌布拉格斯拉维亚](https://www.douyin.com/search/%E6%8B%9C%E4%BB%813:5%E4%B8%8D%E6%95%8C%E5%B8%83%E6%8B%89%E6%A0%BC%E6%96%AF%E6%8B%89%E7%BB%B4%E4%BA%9A) — 1166.4万
 8. [苹果糖成新晋热门甜品](https://www.douyin.com/search/%E8%8B%B9%E6%9E%9C%E7%B3%96%E6%88%90%E6%96%B0%E6%99%8B%E7%83%AD%E9%97%A8%E7%94%9C%E5%93%81) — 1092.5万
 9. [WTT香港总决赛今日开赛](https://www.douyin.com/search/WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B) — 1082.3万
-10. [TE VIT对阵JDG GEN](https://www.douyin.com/search/TE%20VIT%E5%AF%B9%E9%98%B5JDG%20GEN) — 1045.3万
+10. [凯尔特人首次晋级NBA杯决赛](https://www.douyin.com/search/%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA%E9%A6%96%E6%AC%A1%E6%99%8B%E7%BA%A7NBA%E6%9D%AF%E5%86%B3%E8%B5%9B) — 1080.8万
 
 ### 小红书
 
