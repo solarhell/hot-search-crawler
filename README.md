@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-10 01:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-10 02:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -35,8 +35,8 @@
 5. [这是我的跨年穿搭](https://www.douyin.com/search/%E8%BF%99%E6%98%AF%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 1060.1万
 6. [胡先煦听伯伯的话咱去天津](https://www.douyin.com/search/%E8%83%A1%E5%85%88%E7%85%A6%E5%90%AC%E4%BC%AF%E4%BC%AF%E7%9A%84%E8%AF%9D%E5%92%B1%E5%8E%BB%E5%A4%A9%E6%B4%A5) — 1054.7万
 7. [CUBAL北化47:76清华](https://www.douyin.com/search/CUBAL%E5%8C%97%E5%8C%9647:76%E6%B8%85%E5%8D%8E) — 943.5万
-8. [三角洲纵横巅峰赛即将上线](https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E7%BA%B5%E6%A8%AA%E5%B7%85%E5%B3%B0%E8%B5%9B%E5%8D%B3%E5%B0%86%E4%B8%8A%E7%BA%BF) — 937.9万
-9. [飞行员郑鑫处置险情荣立一等功](https://www.douyin.com/search/%E9%A3%9E%E8%A1%8C%E5%91%98%E9%83%91%E9%91%AB%E5%A4%84%E7%BD%AE%E9%99%A9%E6%83%85%E8%8D%A3%E7%AB%8B%E4%B8%80%E7%AD%89%E5%8A%9F) — 937.7万
+8. [三角洲纵横巅峰赛即将上线](https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E7%BA%B5%E6%A8%AA%E5%B7%85%E5%B3%B0%E8%B5%9B%E5%8D%B3%E5%B0%86%E4%B8%8A%E7%BA%BF) — 941.5万
+9. [飞行员郑鑫处置险情荣立一等功](https://www.douyin.com/search/%E9%A3%9E%E8%A1%8C%E5%91%98%E9%83%91%E9%91%AB%E5%A4%84%E7%BD%AE%E9%99%A9%E6%83%85%E8%8D%A3%E7%AB%8B%E4%B8%80%E7%AD%89%E5%8A%9F) — 937.8万
 10. [专访前驯鲸师邵然](https://www.douyin.com/search/%E4%B8%93%E8%AE%BF%E5%89%8D%E9%A9%AF%E9%B2%B8%E5%B8%88%E9%82%B5%E7%84%B6) — 923.3万
 
 ### 小红书
