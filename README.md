@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-09 23:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-10 00:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [杨有林受贿22.14亿余元](https://s.weibo.com/weibo?q=%23%E6%9D%A8%E6%9C%89%E6%9E%97%E5%8F%97%E8%B4%BF22.14%E4%BA%BF%E4%BD%99%E5%85%83%23) — 241万 · 新
-2. [特朗普称梁杰财遇害案不需要调查](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E6%A1%88%E4%B8%8D%E9%9C%80%E8%A6%81%E8%B0%83%E6%9F%A5%23) — 179.6万 · 新
-3. [字节内部全员信](https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%82%E5%86%85%E9%83%A8%E5%85%A8%E5%91%98%E4%BF%A1%23) — 159.9万 · 新
-4. [梁杰财案15岁女嫌犯面带微笑出庭](https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8815%E5%B2%81%E5%A5%B3%E5%AB%8C%E7%8A%AF%E9%9D%A2%E5%B8%A6%E5%BE%AE%E7%AC%91%E5%87%BA%E5%BA%AD%23) — 139.2万 · 新
-5. [上海74岁富豪在家门口遇害](https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B774%E5%B2%81%E5%AF%8C%E8%B1%AA%E5%9C%A8%E5%AE%B6%E9%97%A8%E5%8F%A3%E9%81%87%E5%AE%B3%23) — 129.8万 · 新
-6. [梁杰财案嫌犯出庭时玩手机](https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E5%87%BA%E5%BA%AD%E6%97%B6%E7%8E%A9%E6%89%8B%E6%9C%BA%23) — 118.7万 · 新
-7. [顺丰被曝明知骗局仍配合发货](https://s.weibo.com/weibo?q=%23%E9%A1%BA%E4%B8%B0%E8%A2%AB%E6%9B%9D%E6%98%8E%E7%9F%A5%E9%AA%97%E5%B1%80%E4%BB%8D%E9%85%8D%E5%90%88%E5%8F%91%E8%B4%A7%23) — 118.4万 · 新
-8. [人民日报就梁杰财遇袭身亡发文](https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%B0%B1%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8F%91%E6%96%87) — 116.2万 · 新
-9. [纽约又有2名亚裔遇袭](https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD%23) — 115.7万 · 热
-10. [马航MH370可能坠落地](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E5%8F%AF%E8%83%BD%E5%9D%A0%E8%90%BD%E5%9C%B0%23) — 115万 · 新
+1. [字节办公椅闲鱼炒到350](https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E5%8A%9E%E5%85%AC%E6%A4%85%E9%97%B2%E9%B1%BC%E7%82%92%E5%88%B0350) — 93.2万 · 新
+2. [云初令 后会友期](https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4+%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F) — 68.9万 · 新
+3. [航展现场93岁老兵向运20b郑重敬礼](https://s.weibo.com/weibo?q=%23%E8%88%AA%E5%B1%95%E7%8E%B0%E5%9C%BA93%E5%B2%81%E8%80%81%E5%85%B5%E5%90%91%E8%BF%9020b%E9%83%91%E9%87%8D%E6%95%AC%E7%A4%BC%23) — 54.9万
+4. [33点评Faker](https://s.weibo.com/weibo?q=33%E7%82%B9%E8%AF%84Faker) — 51万
+5. [虞书欣真瓜主来了](https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%9C%9F%E7%93%9C%E4%B8%BB%E6%9D%A5%E4%BA%86%23) — 40.9万 · 热
+6. [离职沟通会上手机突然恢复出厂设置](https://s.weibo.com/weibo?q=%23%E7%A6%BB%E8%81%8C%E6%B2%9F%E9%80%9A%E4%BC%9A%E4%B8%8A%E6%89%8B%E6%9C%BA%E7%AA%81%E7%84%B6%E6%81%A2%E5%A4%8D%E5%87%BA%E5%8E%82%E8%AE%BE%E7%BD%AE%23) — 40.8万
+7. [时隔一年C罗再次回应甲亢哥中国行](https://s.weibo.com/weibo?q=%23%E6%97%B6%E9%9A%94%E4%B8%80%E5%B9%B4C%E7%BD%97%E5%86%8D%E6%AC%A1%E5%9B%9E%E5%BA%94%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%AD%E5%9B%BD%E8%A1%8C%23) — 40.5万
+8. [星光大赏阵容](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%98%B5%E5%AE%B9) — 40.3万 · 盛典
+9. [被捅77刀女工儿子不相信妈妈去世](https://s.weibo.com/weibo?q=%23%E8%A2%AB%E6%8D%8577%E5%88%80%E5%A5%B3%E5%B7%A5%E5%84%BF%E5%AD%90%E4%B8%8D%E7%9B%B8%E4%BF%A1%E5%A6%88%E5%A6%88%E5%8E%BB%E4%B8%96%23) — 40.3万 · 热
+10. [马航MH370可能坠落地](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E5%8F%AF%E8%83%BD%E5%9D%A0%E8%90%BD%E5%9C%B0%23) — 40万
 
 ### 抖音
 
-1. [WTT香港总决赛今日开赛](https://www.douyin.com/search/WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B) — 1229万
-2. [61岁中国籍女性在日本横滨遇袭](https://www.douyin.com/search/61%E5%B2%81%E4%B8%AD%E5%9B%BD%E7%B1%8D%E5%A5%B3%E6%80%A7%E5%9C%A8%E6%97%A5%E6%9C%AC%E6%A8%AA%E6%BB%A8%E9%81%87%E8%A2%AD) — 1224.7万
-3. [王者荣耀回应皮肤被泄露事件](https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E5%9B%9E%E5%BA%94%E7%9A%AE%E8%82%A4%E8%A2%AB%E6%B3%84%E9%9C%B2%E4%BA%8B%E4%BB%B6) — 1212.1万
-4. [苹果糖成新晋热门甜品](https://www.douyin.com/search/%E8%8B%B9%E6%9E%9C%E7%B3%96%E6%88%90%E6%96%B0%E6%99%8B%E7%83%AD%E9%97%A8%E7%94%9C%E5%93%81) — 1211.4万
-5. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 1211.2万
-6. [巴萨2:1曼城](https://www.douyin.com/search/%E5%B7%B4%E8%90%A82:1%E6%9B%BC%E5%9F%8E) — 1209.5万
-7. [“22亿巨贪”杨有林被执行死刑](https://www.douyin.com/search/%E2%80%9C22%E4%BA%BF%E5%B7%A8%E8%B4%AA%E2%80%9D%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91) — 1209万
-8. [拜仁3:5不敌布拉格斯拉维亚](https://www.douyin.com/search/%E6%8B%9C%E4%BB%813:5%E4%B8%8D%E6%95%8C%E5%B8%83%E6%8B%89%E6%A0%BC%E6%96%AF%E6%8B%89%E7%BB%B4%E4%BA%9A) — 1188.9万
-9. [前11月货物贸易进出口增长20.8%](https://www.douyin.com/search/%E5%89%8D11%E6%9C%88%E8%B4%A7%E7%89%A9%E8%B4%B8%E6%98%93%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%A2%9E%E9%95%BF20.8%25) — 1184.9万
-10. [我国持续推进高水平对外开放](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%8C%81%E7%BB%AD%E6%8E%A8%E8%BF%9B%E9%AB%98%E6%B0%B4%E5%B9%B3%E5%AF%B9%E5%A4%96%E5%BC%80%E6%94%BE) — 1170.9万
+1. [61岁中国籍女性在日本横滨遇袭](https://www.douyin.com/search/61%E5%B2%81%E4%B8%AD%E5%9B%BD%E7%B1%8D%E5%A5%B3%E6%80%A7%E5%9C%A8%E6%97%A5%E6%9C%AC%E6%A8%AA%E6%BB%A8%E9%81%87%E8%A2%AD) — 1212.8万
+2. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 1197.2万
+3. [建设统一大市场如何让百姓有感有得](https://www.douyin.com/search/%E5%BB%BA%E8%AE%BE%E7%BB%9F%E4%B8%80%E5%A4%A7%E5%B8%82%E5%9C%BA%E5%A6%82%E4%BD%95%E8%AE%A9%E7%99%BE%E5%A7%93%E6%9C%89%E6%84%9F%E6%9C%89%E5%BE%97) — 1145.1万
+4. [漠河迎-40℃极寒天气](https://www.douyin.com/search/%E6%BC%A0%E6%B2%B3%E8%BF%8E-40%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94) — 1137.2万
+5. [这是我的跨年穿搭](https://www.douyin.com/search/%E8%BF%99%E6%98%AF%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 1060.1万
+6. [胡先煦听伯伯的话咱去天津](https://www.douyin.com/search/%E8%83%A1%E5%85%88%E7%85%A6%E5%90%AC%E4%BC%AF%E4%BC%AF%E7%9A%84%E8%AF%9D%E5%92%B1%E5%8E%BB%E5%A4%A9%E6%B4%A5) — 1054.7万
+7. [CUBAL北化47:76清华](https://www.douyin.com/search/CUBAL%E5%8C%97%E5%8C%9647:76%E6%B8%85%E5%8D%8E) — 943.5万
+8. [专访前驯鲸师邵然](https://www.douyin.com/search/%E4%B8%93%E8%AE%BF%E5%89%8D%E9%A9%AF%E9%B2%B8%E5%B8%88%E9%82%B5%E7%84%B6) — 923.3万
+9. [宗师称有打职业规划](https://www.douyin.com/search/%E5%AE%97%E5%B8%88%E7%A7%B0%E6%9C%89%E6%89%93%E8%81%8C%E4%B8%9A%E8%A7%84%E5%88%92) — 917.7万
+10. [单县鸡汤羊油饼烟火气十足](https://www.douyin.com/search/%E5%8D%95%E5%8E%BF%E9%B8%A1%E6%B1%A4%E7%BE%8A%E6%B2%B9%E9%A5%BC%E7%83%9F%E7%81%AB%E6%B0%94%E5%8D%81%E8%B6%B3) — 914.7万
 
 ### 小红书
 
@@ -52,7 +52,7 @@
 9. [原来古诗词里的河南真的存在](https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8) — 727.8万 · 热
 10. [蒸出了奶香爆米花馒头](https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4) — 716.2万 · 热
 
-[完整快照](data/latest-hourly.json) · [今日归档](archives/2026-12-09.md)
+[完整快照](data/latest-hourly.json) · [今日归档](archives/2026-12-10.md)
 <!-- END HOTSEARCH -->
 
 ## 特性
