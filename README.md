@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-10 18:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-10 19:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [学生老师互扇巴掌因学生玩手游引起](https://s.weibo.com/weibo?q=%23%E5%AD%A6%E7%94%9F%E8%80%81%E5%B8%88%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C%E5%9B%A0%E5%AD%A6%E7%94%9F%E7%8E%A9%E6%89%8B%E6%B8%B8%E5%BC%95%E8%B5%B7%23) — 308.7万 · 新
 2. [中国网友名言又震惊韩网](https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%BD%91%E5%8F%8B%E5%90%8D%E8%A8%80%E5%8F%88%E9%9C%87%E6%83%8A%E9%9F%A9%E7%BD%91) — 195.9万 · 新
-3. [烟台科技学院师生互扇处理结果](https://s.weibo.com/weibo?q=%E7%83%9F%E5%8F%B0%E7%A7%91%E6%8A%80%E5%AD%A6%E9%99%A2%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E5%A4%84%E7%90%86%E7%BB%93%E6%9E%9C) — 178.8万 · 新
-4. [被解聘老师称感到寒心丢人](https://s.weibo.com/weibo?q=%23%E8%A2%AB%E8%A7%A3%E8%81%98%E8%80%81%E5%B8%88%E7%A7%B0%E6%84%9F%E5%88%B0%E5%AF%92%E5%BF%83%E4%B8%A2%E4%BA%BA%23) — 160.2万 · 新
-5. [女子告男友强奸后复合遇害一审开庭](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%91%8A%E7%94%B7%E5%8F%8B%E5%BC%BA%E5%A5%B8%E5%90%8E%E5%A4%8D%E5%90%88%E9%81%87%E5%AE%B3%E4%B8%80%E5%AE%A1%E5%BC%80%E5%BA%AD%23) — 123.7万 · 新
-6. [英雄联盟](https://s.weibo.com/weibo?q=%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F) — 118.6万 · 新
-7. [山东艺考被曝多名考生睫毛被剪掉](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E4%B8%9C%E8%89%BA%E8%80%83%E8%A2%AB%E6%9B%9D%E5%A4%9A%E5%90%8D%E8%80%83%E7%94%9F%E7%9D%AB%E6%AF%9B%E8%A2%AB%E5%89%AA%E6%8E%89%23) — 117.7万 · 新
-8. [闻到这8种气味请立刻离开](https://s.weibo.com/weibo?q=%E9%97%BB%E5%88%B0%E8%BF%998%E7%A7%8D%E6%B0%94%E5%91%B3%E8%AF%B7%E7%AB%8B%E5%88%BB%E7%A6%BB%E5%BC%80) — 117.3万 · 新
-9. [33白小纯太敢说了](https://s.weibo.com/weibo?q=%2333%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%AA%E6%95%A2%E8%AF%B4%E4%BA%86%23) — 111.1万 · 新
-10. [华为星芒降价](https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BA%E6%98%9F%E8%8A%92%E9%99%8D%E4%BB%B7%23) — 104.2万 · 新
+3. [爱奇艺崩了](https://s.weibo.com/weibo?q=%E7%88%B1%E5%A5%87%E8%89%BA%E5%B4%A9%E4%BA%86) — 195.2万 · 新
+4. [烟台科技学院师生互扇处理结果](https://s.weibo.com/weibo?q=%E7%83%9F%E5%8F%B0%E7%A7%91%E6%8A%80%E5%AD%A6%E9%99%A2%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E5%A4%84%E7%90%86%E7%BB%93%E6%9E%9C) — 178.8万 · 新
+5. [被解聘老师称感到寒心丢人](https://s.weibo.com/weibo?q=%23%E8%A2%AB%E8%A7%A3%E8%81%98%E8%80%81%E5%B8%88%E7%A7%B0%E6%84%9F%E5%88%B0%E5%AF%92%E5%BF%83%E4%B8%A2%E4%BA%BA%23) — 160.2万 · 新
+6. [女子告男友强奸后复合遇害一审开庭](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%91%8A%E7%94%B7%E5%8F%8B%E5%BC%BA%E5%A5%B8%E5%90%8E%E5%A4%8D%E5%90%88%E9%81%87%E5%AE%B3%E4%B8%80%E5%AE%A1%E5%BC%80%E5%BA%AD%23) — 123.7万 · 新
+7. [英雄联盟](https://s.weibo.com/weibo?q=%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F) — 118.6万 · 新
+8. [山东艺考被曝多名考生睫毛被剪掉](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E4%B8%9C%E8%89%BA%E8%80%83%E8%A2%AB%E6%9B%9D%E5%A4%9A%E5%90%8D%E8%80%83%E7%94%9F%E7%9D%AB%E6%AF%9B%E8%A2%AB%E5%89%AA%E6%8E%89%23) — 117.7万 · 新
+9. [闻到这8种气味请立刻离开](https://s.weibo.com/weibo?q=%E9%97%BB%E5%88%B0%E8%BF%998%E7%A7%8D%E6%B0%94%E5%91%B3%E8%AF%B7%E7%AB%8B%E5%88%BB%E7%A6%BB%E5%BC%80) — 117.3万 · 新
+10. [33白小纯太敢说了](https://s.weibo.com/weibo?q=%2333%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%AA%E6%95%A2%E8%AF%B4%E4%BA%86%23) — 111.1万 · 新
 
 ### 抖音
 
