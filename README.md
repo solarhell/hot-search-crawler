@@ -11,27 +11,27 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-10 09:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-10 10:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [英雄联盟](https://s.weibo.com/weibo?q=%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F) — 118.6万 · 新
 2. [闻到这8种气味请立刻离开](https://s.weibo.com/weibo?q=%E9%97%BB%E5%88%B0%E8%BF%998%E7%A7%8D%E6%B0%94%E5%91%B3%E8%AF%B7%E7%AB%8B%E5%88%BB%E7%A6%BB%E5%BC%80) — 117.3万 · 新
-3. [解码中国能源安全底气](https://s.weibo.com/weibo?q=%23%E8%A7%A3%E7%A0%81%E4%B8%AD%E5%9B%BD%E8%83%BD%E6%BA%90%E5%AE%89%E5%85%A8%E5%BA%95%E6%B0%94%23) — 94.3万
-4. [字节办公椅闲鱼炒到350](https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E5%8A%9E%E5%85%AC%E6%A4%85%E9%97%B2%E9%B1%BC%E7%82%92%E5%88%B0350) — 93.2万 · 新
-5. [美联储加息落地金价跳水](https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF%E8%90%BD%E5%9C%B0%E9%87%91%E4%BB%B7%E8%B7%B3%E6%B0%B4) — 93万 · 新
-6. [学生盛饭被批评事件学校诚恳致歉](https://s.weibo.com/weibo?q=%23%E5%AD%A6%E7%94%9F%E7%9B%9B%E9%A5%AD%E8%A2%AB%E6%89%B9%E8%AF%84%E4%BA%8B%E4%BB%B6%E5%AD%A6%E6%A0%A1%E8%AF%9A%E6%81%B3%E8%87%B4%E6%AD%89%23) — 77.7万 · 新
-7. [云初令 后会友期](https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4+%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F) — 68.9万 · 新
-8. [后会友期一副好牌打得稀烂](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%80%E5%89%AF%E5%A5%BD%E7%89%8C%E6%89%93%E5%BE%97%E7%A8%80%E7%83%82%23) — 66万 · 新
+3. [后会友期一副好牌打得稀烂](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%80%E5%89%AF%E5%A5%BD%E7%89%8C%E6%89%93%E5%BE%97%E7%A8%80%E7%83%82%23) — 102.1万 · 新
+4. [解码中国能源安全底气](https://s.weibo.com/weibo?q=%23%E8%A7%A3%E7%A0%81%E4%B8%AD%E5%9B%BD%E8%83%BD%E6%BA%90%E5%AE%89%E5%85%A8%E5%BA%95%E6%B0%94%23) — 94.3万
+5. [字节办公椅闲鱼炒到350](https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E5%8A%9E%E5%85%AC%E6%A4%85%E9%97%B2%E9%B1%BC%E7%82%92%E5%88%B0350) — 93.2万 · 新
+6. [美联储加息落地金价跳水](https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF%E8%90%BD%E5%9C%B0%E9%87%91%E4%BB%B7%E8%B7%B3%E6%B0%B4) — 93万 · 新
+7. [学生盛饭被批评事件学校诚恳致歉](https://s.weibo.com/weibo?q=%23%E5%AD%A6%E7%94%9F%E7%9B%9B%E9%A5%AD%E8%A2%AB%E6%89%B9%E8%AF%84%E4%BA%8B%E4%BB%B6%E5%AD%A6%E6%A0%A1%E8%AF%9A%E6%81%B3%E8%87%B4%E6%AD%89%23) — 77.7万 · 新
+8. [云初令 后会友期](https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4+%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F) — 68.9万 · 新
 9. [A股稳市政策](https://s.weibo.com/weibo?q=A%E8%82%A1%E7%A8%B3%E5%B8%82%E6%94%BF%E7%AD%96) — 62.3万 · 新
-10. [航展现场93岁老兵向运20b郑重敬礼](https://s.weibo.com/weibo?q=%23%E8%88%AA%E5%B1%95%E7%8E%B0%E5%9C%BA93%E5%B2%81%E8%80%81%E5%85%B5%E5%90%91%E8%BF%9020b%E9%83%91%E9%87%8D%E6%95%AC%E7%A4%BC%23) — 54.9万
+10. [爱奇艺首日热度破8000的剧](https://s.weibo.com/weibo?q=%23%E7%88%B1%E5%A5%87%E8%89%BA%E9%A6%96%E6%97%A5%E7%83%AD%E5%BA%A6%E7%A0%B48000%E7%9A%84%E5%89%A7%23) — 59.8万 · 新
 
 ### 抖音
 
 1. [61岁中国籍女性在日本横滨遇袭](https://www.douyin.com/search/61%E5%B2%81%E4%B8%AD%E5%9B%BD%E7%B1%8D%E5%A5%B3%E6%80%A7%E5%9C%A8%E6%97%A5%E6%9C%AC%E6%A8%AA%E6%BB%A8%E9%81%87%E8%A2%AD) — 1215.8万
 2. [美联储宣布加息25个基点](https://www.douyin.com/search/%E7%BE%8E%E8%81%94%E5%82%A8%E5%AE%A3%E5%B8%83%E5%8A%A0%E6%81%AF25%E4%B8%AA%E5%9F%BA%E7%82%B9) — 1215.1万
-3. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 1210.8万
-4. [漠河迎-40℃极寒天气](https://www.douyin.com/search/%E6%BC%A0%E6%B2%B3%E8%BF%8E-40%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94) — 1205.5万
+3. [漠河迎-40℃极寒天气](https://www.douyin.com/search/%E6%BC%A0%E6%B2%B3%E8%BF%8E-40%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94) — 1214.8万
+4. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 1210.8万
 5. [建设统一大市场如何让百姓有感有得](https://www.douyin.com/search/%E5%BB%BA%E8%AE%BE%E7%BB%9F%E4%B8%80%E5%A4%A7%E5%B8%82%E5%9C%BA%E5%A6%82%E4%BD%95%E8%AE%A9%E7%99%BE%E5%A7%93%E6%9C%89%E6%84%9F%E6%9C%89%E5%BE%97) — 1176.7万
 6. [多特蒙德2:1国际米兰](https://www.douyin.com/search/%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B72:1%E5%9B%BD%E9%99%85%E7%B1%B3%E5%85%B0) — 1130.1万
 7. [欧冠多特蒙德vs国际米兰](https://www.douyin.com/search/%E6%AC%A7%E5%86%A0%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7vs%E5%9B%BD%E9%99%85%E7%B1%B3%E5%85%B0) — 1079.8万
