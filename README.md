@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-11 04:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-11 05:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -33,10 +33,10 @@
 3. [2026中国经济热词来了](https://www.douyin.com/search/2026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%83%AD%E8%AF%8D%E6%9D%A5%E4%BA%86) — 1136.3万
 4. [巴克莱预测美联储明年3月再加息](https://www.douyin.com/search/%E5%B7%B4%E5%85%8B%E8%8E%B1%E9%A2%84%E6%B5%8B%E7%BE%8E%E8%81%94%E5%82%A8%E6%98%8E%E5%B9%B43%E6%9C%88%E5%86%8D%E5%8A%A0%E6%81%AF) — 1135.5万
 5. [英伟达回应黄仁勋降薪](https://www.douyin.com/search/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94%E9%BB%84%E4%BB%81%E5%8B%8B%E9%99%8D%E8%96%AA) — 1132.1万
-6. [碣石民俗巡游太震撼了](https://www.douyin.com/search/%E7%A2%A3%E7%9F%B3%E6%B0%91%E4%BF%97%E5%B7%A1%E6%B8%B8%E5%A4%AA%E9%9C%87%E6%92%BC%E4%BA%86) — 1051万
-7. [LEV 3:0 TE](https://www.douyin.com/search/LEV%203:0%20TE) — 1049.2万
-8. [大学英语四六级考前必看](https://www.douyin.com/search/%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E5%85%AD%E7%BA%A7%E8%80%83%E5%89%8D%E5%BF%85%E7%9C%8B) — 1045.3万
-9. [带你玩懂三角洲S12赛季](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E7%8E%A9%E6%87%82%E4%B8%89%E8%A7%92%E6%B4%B2S12%E8%B5%9B%E5%AD%A3) — 937.1万
+6. [碣石民俗巡游太震撼了](https://www.douyin.com/search/%E7%A2%A3%E7%9F%B3%E6%B0%91%E4%BF%97%E5%B7%A1%E6%B8%B8%E5%A4%AA%E9%9C%87%E6%92%BC%E4%BA%86) — 1117.4万
+7. [带你玩懂三角洲S12赛季](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E7%8E%A9%E6%87%82%E4%B8%89%E8%A7%92%E6%B4%B2S12%E8%B5%9B%E5%AD%A3) — 1105.5万
+8. [LEV 3:0 TE](https://www.douyin.com/search/LEV%203:0%20TE) — 1049.2万
+9. [大学英语四六级考前必看](https://www.douyin.com/search/%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E5%85%AD%E7%BA%A7%E8%80%83%E5%89%8D%E5%BF%85%E7%9C%8B) — 1045.3万
 10. [冬天一起去汤泉咕嘟咕嘟](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E4%B8%80%E8%B5%B7%E5%8E%BB%E6%B1%A4%E6%B3%89%E5%92%95%E5%98%9F%E5%92%95%E5%98%9F) — 936.8万
 
 ### 小红书
