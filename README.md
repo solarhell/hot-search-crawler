@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-10 22:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-10 23:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -37,7 +37,7 @@
 7. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 1212万
 8. [建设统一大市场如何让百姓有感有得](https://www.douyin.com/search/%E5%BB%BA%E8%AE%BE%E7%BB%9F%E4%B8%80%E5%A4%A7%E5%B8%82%E5%9C%BA%E5%A6%82%E4%BD%95%E8%AE%A9%E7%99%BE%E5%A7%93%E6%9C%89%E6%84%9F%E6%9C%89%E5%BE%97) — 1176.7万
 9. [就业“蓄水池”又添新活水](https://www.douyin.com/search/%E5%B0%B1%E4%B8%9A%E2%80%9C%E8%93%84%E6%B0%B4%E6%B1%A0%E2%80%9D%E5%8F%88%E6%B7%BB%E6%96%B0%E6%B4%BB%E6%B0%B4) — 1159.2万
-10. [这才是地方美食的实力](https://www.douyin.com/search/%E8%BF%99%E6%89%8D%E6%98%AF%E5%9C%B0%E6%96%B9%E7%BE%8E%E9%A3%9F%E7%9A%84%E5%AE%9E%E5%8A%9B) — 1150.1万
+10. [这才是地方美食的实力](https://www.douyin.com/search/%E8%BF%99%E6%89%8D%E6%98%AF%E5%9C%B0%E6%96%B9%E7%BE%8E%E9%A3%9F%E7%9A%84%E5%AE%9E%E5%8A%9B) — 1152.5万
 
 ### 小红书
 
