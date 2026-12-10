@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-10 15:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-10 16:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -31,13 +31,13 @@
 1. [漠河迎-40℃极寒天气](https://www.douyin.com/search/%E6%BC%A0%E6%B2%B3%E8%BF%8E-40%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94) — 1216万
 2. [61岁中国籍女性在日本横滨遇袭](https://www.douyin.com/search/61%E5%B2%81%E4%B8%AD%E5%9B%BD%E7%B1%8D%E5%A5%B3%E6%80%A7%E5%9C%A8%E6%97%A5%E6%9C%AC%E6%A8%AA%E6%BB%A8%E9%81%87%E8%A2%AD) — 1215.8万
 3. [美联储宣布加息25个基点](https://www.douyin.com/search/%E7%BE%8E%E8%81%94%E5%82%A8%E5%AE%A3%E5%B8%83%E5%8A%A0%E6%81%AF25%E4%B8%AA%E5%9F%BA%E7%82%B9) — 1215.1万
-4. [皇马4:2阿森纳](https://www.douyin.com/search/%E7%9A%87%E9%A9%AC4:2%E9%98%BF%E6%A3%AE%E7%BA%B3) — 1212.3万
-5. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 1210.8万
+4. [皇马4:2阿森纳](https://www.douyin.com/search/%E7%9A%87%E9%A9%AC4:2%E9%98%BF%E6%A3%AE%E7%BA%B3) — 1212.4万
+5. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 1212万
 6. [建设统一大市场如何让百姓有感有得](https://www.douyin.com/search/%E5%BB%BA%E8%AE%BE%E7%BB%9F%E4%B8%80%E5%A4%A7%E5%B8%82%E5%9C%BA%E5%A6%82%E4%BD%95%E8%AE%A9%E7%99%BE%E5%A7%93%E6%9C%89%E6%84%9F%E6%9C%89%E5%BE%97) — 1176.7万
 7. [就业“蓄水池”又添新活水](https://www.douyin.com/search/%E5%B0%B1%E4%B8%9A%E2%80%9C%E8%93%84%E6%B0%B4%E6%B1%A0%E2%80%9D%E5%8F%88%E6%B7%BB%E6%96%B0%E6%B4%BB%E6%B0%B4) — 1159.2万
 8. [多特蒙德2:1国际米兰](https://www.douyin.com/search/%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B72:1%E5%9B%BD%E9%99%85%E7%B1%B3%E5%85%B0) — 1130.1万
-9. [英伟达回应黄仁勋降薪](https://www.douyin.com/search/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94%E9%BB%84%E4%BB%81%E5%8B%8B%E9%99%8D%E8%96%AA) — 1096.8万
-10. [欧冠多特蒙德vs国际米兰](https://www.douyin.com/search/%E6%AC%A7%E5%86%A0%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7vs%E5%9B%BD%E9%99%85%E7%B1%B3%E5%85%B0) — 1079.8万
+9. [大国重器 以命铸之](https://www.douyin.com/search/%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%20%E4%BB%A5%E5%91%BD%E9%93%B8%E4%B9%8B) — 1115.3万
+10. [英伟达回应黄仁勋降薪](https://www.douyin.com/search/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94%E9%BB%84%E4%BB%81%E5%8B%8B%E9%99%8D%E8%96%AA) — 1096.8万
 
 ### 小红书
 
