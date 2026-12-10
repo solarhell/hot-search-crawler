@@ -11,12 +11,12 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-10 21:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-10 22:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [学生老师互扇巴掌因学生玩手游引起](https://s.weibo.com/weibo?q=%23%E5%AD%A6%E7%94%9F%E8%80%81%E5%B8%88%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C%E5%9B%A0%E5%AD%A6%E7%94%9F%E7%8E%A9%E6%89%8B%E6%B8%B8%E5%BC%95%E8%B5%B7%23) — 308.7万 · 新
-2. [夫妻长期凌晨1点睡觉先后患癌](https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E5%87%8C%E6%99%A81%E7%82%B9%E7%9D%A1%E8%A7%89%E5%85%88%E5%90%8E%E6%82%A3%E7%99%8C%23) — 225.9万 · 新
+2. [夫妻长期凌晨1点睡觉先后患癌](https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E5%87%8C%E6%99%A81%E7%82%B9%E7%9D%A1%E8%A7%89%E5%85%88%E5%90%8E%E6%82%A3%E7%99%8C%23) — 248.3万 · 新
 3. [中国网友名言又震惊韩网](https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%BD%91%E5%8F%8B%E5%90%8D%E8%A8%80%E5%8F%88%E9%9C%87%E6%83%8A%E9%9F%A9%E7%BD%91) — 195.9万 · 新
 4. [爱奇艺崩了](https://s.weibo.com/weibo?q=%E7%88%B1%E5%A5%87%E8%89%BA%E5%B4%A9%E4%BA%86) — 195.2万 · 新
 5. [烟台科技学院师生互扇处理结果](https://s.weibo.com/weibo?q=%E7%83%9F%E5%8F%B0%E7%A7%91%E6%8A%80%E5%AD%A6%E9%99%A2%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E5%A4%84%E7%90%86%E7%BB%93%E6%9E%9C) — 178.8万 · 新
