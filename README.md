@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-11 22:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-11 23:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -24,7 +24,7 @@
 7. [明年经济工作这些内容与你我有关](https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E8%BF%99%E4%BA%9B%E5%86%85%E5%AE%B9%E4%B8%8E%E4%BD%A0%E6%88%91%E6%9C%89%E5%85%B3%23) — 119万 · 新
 8. [始祖鸟回应情侣购物被销售夸儿子真帅](https://s.weibo.com/weibo?q=%23%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%9B%9E%E5%BA%94%E6%83%85%E4%BE%A3%E8%B4%AD%E7%89%A9%E8%A2%AB%E9%94%80%E5%94%AE%E5%A4%B8%E5%84%BF%E5%AD%90%E7%9C%9F%E5%B8%85%23) — 118.1万 · 新
 9. [美股](https://s.weibo.com/weibo?q=%E7%BE%8E%E8%82%A1) — 118.1万 · 新
-10. [DYG官宣钟意加入](https://s.weibo.com/weibo?q=DYG%E5%AE%98%E5%AE%A3%E9%92%9F%E6%84%8F%E5%8A%A0%E5%85%A5) — 116.9万 · 新
+10. [茶百道出苹果糖引争议](https://s.weibo.com/weibo?q=%23%E8%8C%B6%E7%99%BE%E9%81%93%E5%87%BA%E8%8B%B9%E6%9E%9C%E7%B3%96%E5%BC%95%E4%BA%89%E8%AE%AE%23) — 117.1万 · 新
 
 ### 抖音
 
