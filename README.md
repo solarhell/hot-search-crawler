@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-11 12:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-11 13:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -19,12 +19,12 @@
 2. [妈妈嫉妒女儿过得好去看心理医生](https://s.weibo.com/weibo?q=%E5%A6%88%E5%A6%88%E5%AB%89%E5%A6%92%E5%A5%B3%E5%84%BF%E8%BF%87%E5%BE%97%E5%A5%BD%E5%8E%BB%E7%9C%8B%E5%BF%83%E7%90%86%E5%8C%BB%E7%94%9F) — 157.5万 · 新
 3. [希尔顿千金嫌保姆点54美元龙虾](https://s.weibo.com/weibo?q=%E5%B8%8C%E5%B0%94%E9%A1%BF%E5%8D%83%E9%87%91%E5%AB%8C%E4%BF%9D%E5%A7%86%E7%82%B954%E7%BE%8E%E5%85%83%E9%BE%99%E8%99%BE) — 149.9万 · 新
 4. [白小纯回应公务员作息](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%9B%9E%E5%BA%94%E5%85%AC%E5%8A%A1%E5%91%98%E4%BD%9C%E6%81%AF) — 137.5万 · 新
-5. [中国制造持续向新向优](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%23) — 121.9万
-6. [明年经济工作这些内容与你我有关](https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E8%BF%99%E4%BA%9B%E5%86%85%E5%AE%B9%E4%B8%8E%E4%BD%A0%E6%88%91%E6%9C%89%E5%85%B3%23) — 119万 · 新
-7. [始祖鸟回应情侣购物被销售夸儿子真帅](https://s.weibo.com/weibo?q=%23%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%9B%9E%E5%BA%94%E6%83%85%E4%BE%A3%E8%B4%AD%E7%89%A9%E8%A2%AB%E9%94%80%E5%94%AE%E5%A4%B8%E5%84%BF%E5%AD%90%E7%9C%9F%E5%B8%85%23) — 118.1万 · 新
-8. [美股](https://s.weibo.com/weibo?q=%E7%BE%8E%E8%82%A1) — 118.1万 · 新
-9. [爱吃苹果糖的人天塌了](https://s.weibo.com/weibo?q=%23%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86%23) — 110万 · 新
-10. [夫妻长期凌晨1点睡觉先后患癌](https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E5%87%8C%E6%99%A81%E7%82%B9%E7%9D%A1%E8%A7%89%E5%85%88%E5%90%8E%E6%82%A3%E7%99%8C%23) — 105.3万 · 热
+5. [白小纯叫青稚庆波](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8F%AB%E9%9D%92%E7%A8%9A%E5%BA%86%E6%B3%A2) — 126.6万 · 新
+6. [中国制造持续向新向优](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%23) — 121.9万
+7. [明年经济工作这些内容与你我有关](https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E8%BF%99%E4%BA%9B%E5%86%85%E5%AE%B9%E4%B8%8E%E4%BD%A0%E6%88%91%E6%9C%89%E5%85%B3%23) — 119万 · 新
+8. [始祖鸟回应情侣购物被销售夸儿子真帅](https://s.weibo.com/weibo?q=%23%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%9B%9E%E5%BA%94%E6%83%85%E4%BE%A3%E8%B4%AD%E7%89%A9%E8%A2%AB%E9%94%80%E5%94%AE%E5%A4%B8%E5%84%BF%E5%AD%90%E7%9C%9F%E5%B8%85%23) — 118.1万 · 新
+9. [美股](https://s.weibo.com/weibo?q=%E7%BE%8E%E8%82%A1) — 118.1万 · 新
+10. [爱吃苹果糖的人天塌了](https://s.weibo.com/weibo?q=%23%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86%23) — 110万 · 新
 
 ### 抖音
 
@@ -33,11 +33,11 @@
 3. [美股三大指数全线下挫](https://www.douyin.com/search/%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E5%85%A8%E7%BA%BF%E4%B8%8B%E6%8C%AB) — 1205.3万
 4. [发改委宣布油价本次不作调整](https://www.douyin.com/search/%E5%8F%91%E6%94%B9%E5%A7%94%E5%AE%A3%E5%B8%83%E6%B2%B9%E4%BB%B7%E6%9C%AC%E6%AC%A1%E4%B8%8D%E4%BD%9C%E8%B0%83%E6%95%B4) — 1200.1万
 5. [2026TGA年度游戏颁奖典礼](https://www.douyin.com/search/2026TGA%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F%E9%A2%81%E5%A5%96%E5%85%B8%E7%A4%BC) — 1198.5万
-6. [影之刃零获TGA最佳动作游戏](https://www.douyin.com/search/%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F) — 1183.9万
+6. [影之刃零获TGA最佳动作游戏](https://www.douyin.com/search/%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F) — 1188.1万
 7. [2026中国经济热词来了](https://www.douyin.com/search/2026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%83%AD%E8%AF%8D%E6%9D%A5%E4%BA%86) — 1170万
-8. [现货黄金跌破3700美元](https://www.douyin.com/search/%E7%8E%B0%E8%B4%A7%E9%BB%84%E9%87%91%E8%B7%8C%E7%A0%B43700%E7%BE%8E%E5%85%83) — 1158万
-9. [残阵活塞大胜76人](https://www.douyin.com/search/%E6%AE%8B%E9%98%B5%E6%B4%BB%E5%A1%9E%E5%A4%A7%E8%83%9C76%E4%BA%BA) — 1154.3万
-10. [2026何以中国理想都城](https://www.douyin.com/search/2026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E) — 1138万
+8. [天津迎来了真正的宣发期](https://www.douyin.com/search/%E5%A4%A9%E6%B4%A5%E8%BF%8E%E6%9D%A5%E4%BA%86%E7%9C%9F%E6%AD%A3%E7%9A%84%E5%AE%A3%E5%8F%91%E6%9C%9F) — 1166.6万
+9. [2026何以中国理想都城](https://www.douyin.com/search/2026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E) — 1161.3万
+10. [现货黄金跌破3700美元](https://www.douyin.com/search/%E7%8E%B0%E8%B4%A7%E9%BB%84%E9%87%91%E8%B7%8C%E7%A0%B43700%E7%BE%8E%E5%85%83) — 1158万
 
 ### 小红书
 
