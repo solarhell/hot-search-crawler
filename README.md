@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-12 02:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-12 03:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -34,10 +34,10 @@
 4. [AG战胜VIT晋级决赛](https://www.douyin.com/search/AG%E6%88%98%E8%83%9CVIT%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B) — 1112.3万
 5. [DYG官宣钟意加入](https://www.douyin.com/search/DYG%E5%AE%98%E5%AE%A3%E9%92%9F%E6%84%8F%E5%8A%A0%E5%85%A5) — 1055.6万
 6. [在阿勒泰这样玩雪才有意思](https://www.douyin.com/search/%E5%9C%A8%E9%98%BF%E5%8B%92%E6%B3%B0%E8%BF%99%E6%A0%B7%E7%8E%A9%E9%9B%AA%E6%89%8D%E6%9C%89%E6%84%8F%E6%80%9D) — 1050.9万
-7. [内塔尼亚胡下台意味着什么](https://www.douyin.com/search/%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88) — 1048.1万
-8. [四六级作文预测](https://www.douyin.com/search/%E5%9B%9B%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87%E9%A2%84%E6%B5%8B) — 935.2万
-9. [高山的鸟儿在唱着我的歌](https://www.douyin.com/search/%E9%AB%98%E5%B1%B1%E7%9A%84%E9%B8%9F%E5%84%BF%E5%9C%A8%E5%94%B1%E7%9D%80%E6%88%91%E7%9A%84%E6%AD%8C) — 930.4万
-10. [抖王杯S3投票开启](https://www.douyin.com/search/%E6%8A%96%E7%8E%8B%E6%9D%AFS3%E6%8A%95%E7%A5%A8%E5%BC%80%E5%90%AF) — 926.9万
+7. [四六级作文预测](https://www.douyin.com/search/%E5%9B%9B%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87%E9%A2%84%E6%B5%8B) — 1048.2万
+8. [内塔尼亚胡下台意味着什么](https://www.douyin.com/search/%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88) — 1048.1万
+9. [黄河石林的弯挡不住上进的心](https://www.douyin.com/search/%E9%BB%84%E6%B2%B3%E7%9F%B3%E6%9E%97%E7%9A%84%E5%BC%AF%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%8A%E8%BF%9B%E7%9A%84%E5%BF%83) — 937万
+10. [高山的鸟儿在唱着我的歌](https://www.douyin.com/search/%E9%AB%98%E5%B1%B1%E7%9A%84%E9%B8%9F%E5%84%BF%E5%9C%A8%E5%94%B1%E7%9D%80%E6%88%91%E7%9A%84%E6%AD%8C) — 930.4万
 
 ### 小红书
 
