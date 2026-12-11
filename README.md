@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-11 09:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-11 10:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -21,10 +21,10 @@
 4. [美股](https://s.weibo.com/weibo?q=%E7%BE%8E%E8%82%A1) — 118.1万 · 新
 5. [爱吃苹果糖的人天塌了](https://s.weibo.com/weibo?q=%23%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86%23) — 110万 · 新
 6. [夫妻长期凌晨1点睡觉先后患癌](https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E5%87%8C%E6%99%A81%E7%82%B9%E7%9D%A1%E8%A7%89%E5%85%88%E5%90%8E%E6%82%A3%E7%99%8C%23) — 105.3万 · 热
-7. [内塔尼亚胡正式下台](https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%AD%A3%E5%BC%8F%E4%B8%8B%E5%8F%B0%23) — 78.3万 · 新
-8. [曝iPhone20Pro有4款机型](https://s.weibo.com/weibo?q=%E6%9B%9DiPhone20Pro%E6%9C%894%E6%AC%BE%E6%9C%BA%E5%9E%8B) — 65.1万 · 新
-9. [被解聘教师签名写无所畏惧就没软肋](https://s.weibo.com/weibo?q=%23%E8%A2%AB%E8%A7%A3%E8%81%98%E6%95%99%E5%B8%88%E7%AD%BE%E5%90%8D%E5%86%99%E6%97%A0%E6%89%80%E7%95%8F%E6%83%A7%E5%B0%B1%E6%B2%A1%E8%BD%AF%E8%82%8B%23) — 63.3万 · 新
-10. [中国小镇遥控器硬控全球市场](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%B0%8F%E9%95%87%E9%81%A5%E6%8E%A7%E5%99%A8%E7%A1%AC%E6%8E%A7%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA%23) — 58.7万
+7. [TGA](https://s.weibo.com/weibo?q=TGA) — 99.8万 · 新
+8. [内塔尼亚胡正式下台](https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%AD%A3%E5%BC%8F%E4%B8%8B%E5%8F%B0%23) — 78.3万 · 新
+9. [明年经济工作这些内容与你我有关](https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E8%BF%99%E4%BA%9B%E5%86%85%E5%AE%B9%E4%B8%8E%E4%BD%A0%E6%88%91%E6%9C%89%E5%85%B3%23) — 71.1万 · 新
+10. [曝iPhone20Pro有4款机型](https://s.weibo.com/weibo?q=%E6%9B%9DiPhone20Pro%E6%9C%894%E6%AC%BE%E6%9C%BA%E5%9E%8B) — 65.1万 · 新
 
 ### 抖音
 
@@ -32,12 +32,12 @@
 2. [日本高度关注四川舰即将入列](https://www.douyin.com/search/%E6%97%A5%E6%9C%AC%E9%AB%98%E5%BA%A6%E5%85%B3%E6%B3%A8%E5%9B%9B%E5%B7%9D%E8%88%B0%E5%8D%B3%E5%B0%86%E5%85%A5%E5%88%97) — 1205.4万
 3. [美股三大指数全线下挫](https://www.douyin.com/search/%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E5%85%A8%E7%BA%BF%E4%B8%8B%E6%8C%AB) — 1205.3万
 4. [发改委宣布油价本次不作调整](https://www.douyin.com/search/%E5%8F%91%E6%94%B9%E5%A7%94%E5%AE%A3%E5%B8%83%E6%B2%B9%E4%BB%B7%E6%9C%AC%E6%AC%A1%E4%B8%8D%E4%BD%9C%E8%B0%83%E6%95%B4) — 1200.1万
-5. [2026中国经济热词来了](https://www.douyin.com/search/2026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%83%AD%E8%AF%8D%E6%9D%A5%E4%BA%86) — 1170万
-6. [巴克莱预测美联储明年3月再加息](https://www.douyin.com/search/%E5%B7%B4%E5%85%8B%E8%8E%B1%E9%A2%84%E6%B5%8B%E7%BE%8E%E8%81%94%E5%82%A8%E6%98%8E%E5%B9%B43%E6%9C%88%E5%86%8D%E5%8A%A0%E6%81%AF) — 1135.5万
-7. [碣石民俗巡游太震撼了](https://www.douyin.com/search/%E7%A2%A3%E7%9F%B3%E6%B0%91%E4%BF%97%E5%B7%A1%E6%B8%B8%E5%A4%AA%E9%9C%87%E6%92%BC%E4%BA%86) — 1132.9万
-8. [英伟达回应黄仁勋降薪](https://www.douyin.com/search/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94%E9%BB%84%E4%BB%81%E5%8B%8B%E9%99%8D%E8%96%AA) — 1132.1万
-9. [带你玩懂三角洲S12赛季](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E7%8E%A9%E6%87%82%E4%B8%89%E8%A7%92%E6%B4%B2S12%E8%B5%9B%E5%AD%A3) — 1105.5万
-10. [现货黄金跌破3700美元](https://www.douyin.com/search/%E7%8E%B0%E8%B4%A7%E9%BB%84%E9%87%91%E8%B7%8C%E7%A0%B43700%E7%BE%8E%E5%85%83) — 1054.1万
+5. [2026TGA年度游戏颁奖典礼](https://www.douyin.com/search/2026TGA%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F%E9%A2%81%E5%A5%96%E5%85%B8%E7%A4%BC) — 1198.5万
+6. [2026中国经济热词来了](https://www.douyin.com/search/2026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%83%AD%E8%AF%8D%E6%9D%A5%E4%BA%86) — 1170万
+7. [现货黄金跌破3700美元](https://www.douyin.com/search/%E7%8E%B0%E8%B4%A7%E9%BB%84%E9%87%91%E8%B7%8C%E7%A0%B43700%E7%BE%8E%E5%85%83) — 1158万
+8. [2026何以中国理想都城](https://www.douyin.com/search/2026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E) — 1138万
+9. [巴克莱预测美联储明年3月再加息](https://www.douyin.com/search/%E5%B7%B4%E5%85%8B%E8%8E%B1%E9%A2%84%E6%B5%8B%E7%BE%8E%E8%81%94%E5%82%A8%E6%98%8E%E5%B9%B43%E6%9C%88%E5%86%8D%E5%8A%A0%E6%81%AF) — 1135.5万
+10. [碣石民俗巡游太震撼了](https://www.douyin.com/search/%E7%A2%A3%E7%9F%B3%E6%B0%91%E4%BF%97%E5%B7%A1%E6%B8%B8%E5%A4%AA%E9%9C%87%E6%92%BC%E4%BA%86) — 1132.9万
 
 ### 小红书
 
