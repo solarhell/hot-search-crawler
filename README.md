@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-11 07:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-11 08:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [中央定调生育政策](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96%23) — 167.7万 · 热
-2. [夫妻长期凌晨1点睡觉先后患癌](https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E5%87%8C%E6%99%A81%E7%82%B9%E7%9D%A1%E8%A7%89%E5%85%88%E5%90%8E%E6%82%A3%E7%99%8C%23) — 105.3万 · 热
-3. [爱吃苹果糖的人天塌了](https://s.weibo.com/weibo?q=%23%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86%23) — 70.9万 · 新
-4. [中国小镇遥控器硬控全球市场](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%B0%8F%E9%95%87%E9%81%A5%E6%8E%A7%E5%99%A8%E7%A1%AC%E6%8E%A7%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA%23) — 58.7万
-5. [中国制造持续向新向优](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%23) — 57万
-6. [suk直播ob白小纯吃鸡](https://s.weibo.com/weibo?q=%23suk%E7%9B%B4%E6%92%ADob%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%90%83%E9%B8%A1%23) — 35.5万 · 新
-7. [中国经济交出亮眼成绩单](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%BA%A4%E5%87%BA%E4%BA%AE%E7%9C%BC%E6%88%90%E7%BB%A9%E5%8D%95%23) — 33.9万
-8. [适当提高退休人员基本养老金](https://s.weibo.com/weibo?q=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91) — 31.1万
-9. [小米手表6](https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%89%8B%E8%A1%A86) — 27.6万
-10. [后会友期 无聊](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E6%97%A0%E8%81%8A) — 26.8万 · 新
+1. [中央定调生育政策](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96%23) — 206.9万 · 热
+2. [美股](https://s.weibo.com/weibo?q=%E7%BE%8E%E8%82%A1) — 118.1万 · 新
+3. [中国制造持续向新向优](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%23) — 106.8万
+4. [夫妻长期凌晨1点睡觉先后患癌](https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E5%87%8C%E6%99%A81%E7%82%B9%E7%9D%A1%E8%A7%89%E5%85%88%E5%90%8E%E6%82%A3%E7%99%8C%23) — 105.3万 · 热
+5. [爱吃苹果糖的人天塌了](https://s.weibo.com/weibo?q=%23%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86%23) — 99.2万 · 新
+6. [内塔尼亚胡正式下台](https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%AD%A3%E5%BC%8F%E4%B8%8B%E5%8F%B0%23) — 69.9万 · 新
+7. [被解聘教师签名写无所畏惧就没软肋](https://s.weibo.com/weibo?q=%23%E8%A2%AB%E8%A7%A3%E8%81%98%E6%95%99%E5%B8%88%E7%AD%BE%E5%90%8D%E5%86%99%E6%97%A0%E6%89%80%E7%95%8F%E6%83%A7%E5%B0%B1%E6%B2%A1%E8%BD%AF%E8%82%8B%23) — 63.3万 · 新
+8. [中国小镇遥控器硬控全球市场](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%B0%8F%E9%95%87%E9%81%A5%E6%8E%A7%E5%99%A8%E7%A1%AC%E6%8E%A7%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA%23) — 58.7万
+9. [许飞在机场大厅哭到凌晨1点](https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%9C%A8%E6%9C%BA%E5%9C%BA%E5%A4%A7%E5%8E%85%E5%93%AD%E5%88%B0%E5%87%8C%E6%99%A81%E7%82%B9) — 41.3万 · 热
+10. [玛莎拉蒂纯电挂尊界标](https://s.weibo.com/weibo?q=%E7%8E%9B%E8%8E%8E%E6%8B%89%E8%92%82%E7%BA%AF%E7%94%B5%E6%8C%82%E5%B0%8A%E7%95%8C%E6%A0%87) — 40.4万 · 新
 
 ### 抖音
 
-1. [日本高度关注四川舰即将入列](https://www.douyin.com/search/%E6%97%A5%E6%9C%AC%E9%AB%98%E5%BA%A6%E5%85%B3%E6%B3%A8%E5%9B%9B%E5%B7%9D%E8%88%B0%E5%8D%B3%E5%B0%86%E5%85%A5%E5%88%97) — 1205.4万
-2. [发改委宣布油价本次不作调整](https://www.douyin.com/search/%E5%8F%91%E6%94%B9%E5%A7%94%E5%AE%A3%E5%B8%83%E6%B2%B9%E4%BB%B7%E6%9C%AC%E6%AC%A1%E4%B8%8D%E4%BD%9C%E8%B0%83%E6%95%B4) — 1188.5万
-3. [以色列新一届政府成立](https://www.douyin.com/search/%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E4%B8%80%E5%B1%8A%E6%94%BF%E5%BA%9C%E6%88%90%E7%AB%8B) — 1148.5万
-4. [2026中国经济热词来了](https://www.douyin.com/search/2026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%83%AD%E8%AF%8D%E6%9D%A5%E4%BA%86) — 1136.3万
-5. [巴克莱预测美联储明年3月再加息](https://www.douyin.com/search/%E5%B7%B4%E5%85%8B%E8%8E%B1%E9%A2%84%E6%B5%8B%E7%BE%8E%E8%81%94%E5%82%A8%E6%98%8E%E5%B9%B43%E6%9C%88%E5%86%8D%E5%8A%A0%E6%81%AF) — 1135.5万
-6. [碣石民俗巡游太震撼了](https://www.douyin.com/search/%E7%A2%A3%E7%9F%B3%E6%B0%91%E4%BF%97%E5%B7%A1%E6%B8%B8%E5%A4%AA%E9%9C%87%E6%92%BC%E4%BA%86) — 1132.9万
-7. [英伟达回应黄仁勋降薪](https://www.douyin.com/search/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94%E9%BB%84%E4%BB%81%E5%8B%8B%E9%99%8D%E8%96%AA) — 1132.1万
-8. [带你玩懂三角洲S12赛季](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E7%8E%A9%E6%87%82%E4%B8%89%E8%A7%92%E6%B4%B2S12%E8%B5%9B%E5%AD%A3) — 1105.5万
-9. [杨瀚森被下放至撕裂之城混音](https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E8%A2%AB%E4%B8%8B%E6%94%BE%E8%87%B3%E6%92%95%E8%A3%82%E4%B9%8B%E5%9F%8E%E6%B7%B7%E9%9F%B3) — 1053万
-10. [用非遗好物接住新年好运](https://www.douyin.com/search/%E7%94%A8%E9%9D%9E%E9%81%97%E5%A5%BD%E7%89%A9%E6%8E%A5%E4%BD%8F%E6%96%B0%E5%B9%B4%E5%A5%BD%E8%BF%90) — 1050.5万
+1. [以色列新一届政府成立](https://www.douyin.com/search/%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E4%B8%80%E5%B1%8A%E6%94%BF%E5%BA%9C%E6%88%90%E7%AB%8B) — 1205.7万
+2. [日本高度关注四川舰即将入列](https://www.douyin.com/search/%E6%97%A5%E6%9C%AC%E9%AB%98%E5%BA%A6%E5%85%B3%E6%B3%A8%E5%9B%9B%E5%B7%9D%E8%88%B0%E5%8D%B3%E5%B0%86%E5%85%A5%E5%88%97) — 1205.4万
+3. [发改委宣布油价本次不作调整](https://www.douyin.com/search/%E5%8F%91%E6%94%B9%E5%A7%94%E5%AE%A3%E5%B8%83%E6%B2%B9%E4%BB%B7%E6%9C%AC%E6%AC%A1%E4%B8%8D%E4%BD%9C%E8%B0%83%E6%95%B4) — 1188.5万
+4. [美股三大指数全线下挫](https://www.douyin.com/search/%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E5%85%A8%E7%BA%BF%E4%B8%8B%E6%8C%AB) — 1183万
+5. [2026中国经济热词来了](https://www.douyin.com/search/2026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%83%AD%E8%AF%8D%E6%9D%A5%E4%BA%86) — 1170万
+6. [巴克莱预测美联储明年3月再加息](https://www.douyin.com/search/%E5%B7%B4%E5%85%8B%E8%8E%B1%E9%A2%84%E6%B5%8B%E7%BE%8E%E8%81%94%E5%82%A8%E6%98%8E%E5%B9%B43%E6%9C%88%E5%86%8D%E5%8A%A0%E6%81%AF) — 1135.5万
+7. [碣石民俗巡游太震撼了](https://www.douyin.com/search/%E7%A2%A3%E7%9F%B3%E6%B0%91%E4%BF%97%E5%B7%A1%E6%B8%B8%E5%A4%AA%E9%9C%87%E6%92%BC%E4%BA%86) — 1132.9万
+8. [英伟达回应黄仁勋降薪](https://www.douyin.com/search/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94%E9%BB%84%E4%BB%81%E5%8B%8B%E9%99%8D%E8%96%AA) — 1132.1万
+9. [带你玩懂三角洲S12赛季](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E7%8E%A9%E6%87%82%E4%B8%89%E8%A7%92%E6%B4%B2S12%E8%B5%9B%E5%AD%A3) — 1105.5万
+10. [杨瀚森被下放至撕裂之城混音](https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E8%A2%AB%E4%B8%8B%E6%94%BE%E8%87%B3%E6%92%95%E8%A3%82%E4%B9%8B%E5%9F%8E%E6%B7%B7%E9%9F%B3) — 1053万
 
 ### 小红书
 
