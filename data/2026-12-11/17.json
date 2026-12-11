@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-11T17:24:36.37401947+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-11T17:24:37.418100149+08:00",
+      "elapsed_ms": 1044,
+      "items": [
+        {
+          "rank": 1,
+          "title": "九尾官宣加入DRGTCG",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E5%AE%98%E5%AE%A3%E5%8A%A0%E5%85%A5DRGTCG%23",
+          "hot": 1167633,
+          "tag": "新"
+        },
+        {
+          "rank": 2,
+          "title": "奶茶店 苹果糖",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%B6%E8%8C%B6%E5%BA%97+%E8%8B%B9%E6%9E%9C%E7%B3%96",
+          "hot": 891818,
+          "tag": "新"
+        },
+        {
+          "rank": 3,
+          "title": "2026何以中国理想都城",
+          "url": "https://s.weibo.com/weibo?q=%232026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E%23",
+          "hot": 857784
+        },
+        {
+          "rank": 4,
+          "title": "装修师傅你睡了吗我睡不着",
+          "url": "https://s.weibo.com/weibo?q=%E8%A3%85%E4%BF%AE%E5%B8%88%E5%82%85%E4%BD%A0%E7%9D%A1%E4%BA%86%E5%90%97%E6%88%91%E7%9D%A1%E4%B8%8D%E7%9D%80",
+          "hot": 832912,
+          "tag": "热"
+        },
+        {
+          "rank": 5,
+          "title": "英伟达芯片改售为租",
+          "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E6%94%B9%E5%94%AE%E4%B8%BA%E7%A7%9F",
+          "hot": 723121
+        },
+        {
+          "rank": 6,
+          "title": "张萌让青稚把她删了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%AE%A9%E9%9D%92%E7%A8%9A%E6%8A%8A%E5%A5%B9%E5%88%A0%E4%BA%86%23",
+          "hot": 687169,
+          "tag": "热"
+        },
+        {
+          "rank": 7,
+          "title": "谷江山宣布结婚",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B0%B7%E6%B1%9F%E5%B1%B1%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%23",
+          "hot": 656910,
+          "tag": "新"
+        },
+        {
+          "rank": 8,
+          "title": "DYG官宣钟意加入",
+          "url": "https://s.weibo.com/weibo?q=DYG%E5%AE%98%E5%AE%A3%E9%92%9F%E6%84%8F%E5%8A%A0%E5%85%A5",
+          "hot": 516356
+        },
+        {
+          "rank": 9,
+          "title": "王楚钦孙颖莎就俩就俩",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E%E5%B0%B1%E4%BF%A9%E5%B0%B1%E4%BF%A9",
+          "hot": 317270
+        },
+        {
+          "rank": 10,
+          "title": "疾风劲草 网友评年度最佳",
+          "url": "https://s.weibo.com/weibo?q=%E7%96%BE%E9%A3%8E%E5%8A%B2%E8%8D%89+%E7%BD%91%E5%8F%8B%E8%AF%84%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3",
+          "hot": 314577,
+          "tag": "剧集"
+        },
+        {
+          "rank": 11,
+          "title": "特朗普质问梁杰财案肇事者家属",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%B4%A8%E9%97%AE%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E8%82%87%E4%BA%8B%E8%80%85%E5%AE%B6%E5%B1%9E%23",
+          "hot": 314423,
+          "tag": "热"
+        },
+        {
+          "rank": 12,
+          "title": "谷江山发文道歉",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B0%B7%E6%B1%9F%E5%B1%B1%E5%8F%91%E6%96%87%E9%81%93%E6%AD%89%23",
+          "hot": 314130,
+          "tag": "新"
+        },
+        {
+          "rank": 13,
+          "title": "早田希娜说王曼昱是无法逾越的高墙",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%97%A9%E7%94%B0%E5%B8%8C%E5%A8%9C%E8%AF%B4%E7%8E%8B%E6%9B%BC%E6%98%B1%E6%98%AF%E6%97%A0%E6%B3%95%E9%80%BE%E8%B6%8A%E7%9A%84%E9%AB%98%E5%A2%99%23",
+          "hot": 313095
+        },
+        {
+          "rank": 14,
+          "title": "云初令直播",
+          "url": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4%E7%9B%B4%E6%92%AD",
+          "hot": 312935,
+          "tag": "剧集"
+        },
+        {
+          "rank": 15,
+          "title": "花少北 复活",
+          "url": "https://s.weibo.com/weibo?q=%E8%8A%B1%E5%B0%91%E5%8C%97+%E5%A4%8D%E6%B4%BB",
+          "hot": 312596
+        },
+        {
+          "rank": 16,
+          "title": "王菲谢霆锋香港返京",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%8F%B2%E8%B0%A2%E9%9C%86%E9%94%8B%E9%A6%99%E6%B8%AF%E8%BF%94%E4%BA%AC%23",
+          "hot": 312078,
+          "tag": "新"
+        },
+        {
+          "rank": 17,
+          "title": "千万美元捐款不属于梁杰财遗产",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%83%E4%B8%87%E7%BE%8E%E5%85%83%E6%8D%90%E6%AC%BE%E4%B8%8D%E5%B1%9E%E4%BA%8E%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%97%E4%BA%A7%23",
+          "hot": 311940,
+          "tag": "新"
+        },
+        {
+          "rank": 18,
+          "title": "脱口秀最伟大的梗",
+          "url": "https://s.weibo.com/weibo?q=%E8%84%B1%E5%8F%A3%E7%A7%80%E6%9C%80%E4%BC%9F%E5%A4%A7%E7%9A%84%E6%A2%97",
+          "hot": 311419
+        },
+        {
+          "rank": 19,
+          "title": "Suk直播间引战弹幕被禁言",
+          "url": "https://s.weibo.com/weibo?q=%23Suk%E7%9B%B4%E6%92%AD%E9%97%B4%E5%BC%95%E6%88%98%E5%BC%B9%E5%B9%95%E8%A2%AB%E7%A6%81%E8%A8%80%23",
+          "hot": 311164,
+          "tag": "新"
+        },
+        {
+          "rank": 20,
+          "title": "安洗莹赛后落泪",
+          "url": "https://s.weibo.com/weibo?q=%E5%AE%89%E6%B4%97%E8%8E%B9%E8%B5%9B%E5%90%8E%E8%90%BD%E6%B3%AA",
+          "hot": 310754,
+          "tag": "新"
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-11T17:24:38.373235906+08:00",
+      "elapsed_ms": 1999,
+      "items": [
+        {
+          "rank": 1,
+          "title": "习近平将赴美出席G20峰会",
+          "url": "https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E8%B5%B4%E7%BE%8E%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A",
+          "hot": 11737837,
+          "extra": {
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2797492",
+            "event_time": 1796972726
+          }
+        },
+        {
+          "rank": 2,
+          "title": "第十六届中国航展",
+          "url": "https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+          "hot": 11546446,
+          "extra": {
+            "video_count": 15,
+            "discuss_video_count": 1,
+            "sentence_id": "2767863",
+            "event_time": 1795766255,
+            "label": 3
+          }
+        },
+        {
+          "rank": 3,
+          "title": "中央经济工作会议的四个答案",
+          "url": "https://www.douyin.com/search/%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E7%9A%84%E5%9B%9B%E4%B8%AA%E7%AD%94%E6%A1%88",
+          "hot": 11163397,
+          "extra": {
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2797438",
+            "event_time": 1796971631
+          }
+        },
+        {
+          "rank": 4,
+          "title": "勇士142:117大胜掘金",
+          "url": "https://www.douyin.com/search/%E5%8B%87%E5%A3%AB142:117%E5%A4%A7%E8%83%9C%E6%8E%98%E9%87%91",
+          "hot": 11099983,
+          "extra": {
+            "event_time": 1796972340,
+            "label": 1,
+            "video_count": 4,
+            "discuss_video_count": 1,
+            "sentence_id": "2797474"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "天津迎来了真正的宣发期",
+          "url": "https://www.douyin.com/search/%E5%A4%A9%E6%B4%A5%E8%BF%8E%E6%9D%A5%E4%BA%86%E7%9C%9F%E6%AD%A3%E7%9A%84%E5%AE%A3%E5%8F%91%E6%9C%9F",
+          "hot": 10531339,
+          "extra": {
+            "event_time": 1796955009,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2796503"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "王祉怡2:0终结安洗莹57连胜",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E7%A5%89%E6%80%A12:0%E7%BB%88%E7%BB%93%E5%AE%89%E6%B4%97%E8%8E%B957%E8%BF%9E%E8%83%9C",
+          "hot": 10520285,
+          "extra": {
+            "event_time": 1796970402,
+            "video_count": 11,
+            "discuss_video_count": 1,
+            "sentence_id": "2797374"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "王楚钦孙颖莎晋级混双决赛",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E%E6%99%8B%E7%BA%A7%E6%B7%B7%E5%8F%8C%E5%86%B3%E8%B5%9B",
+          "hot": 9368921,
+          "extra": {
+            "video_count": 7,
+            "discuss_video_count": 1,
+            "sentence_id": "2797276",
+            "event_time": 1796969378
+          }
+        },
+        {
+          "rank": 8,
+          "title": "新疆三文鱼这回鲜到眼前了",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E7%96%86%E4%B8%89%E6%96%87%E9%B1%BC%E8%BF%99%E5%9B%9E%E9%B2%9C%E5%88%B0%E7%9C%BC%E5%89%8D%E4%BA%86",
+          "hot": 9349844,
+          "extra": {
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2796680",
+            "event_time": 1796957348
+          }
+        },
+        {
+          "rank": 9,
+          "title": "火箭127:113快船",
+          "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD127:113%E5%BF%AB%E8%88%B9",
+          "hot": 9288793,
+          "extra": {
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2796946",
+            "event_time": 1796962618
+          }
+        },
+        {
+          "rank": 10,
+          "title": "影之刃零获TGA最佳动作游戏",
+          "url": "https://www.douyin.com/search/%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F",
+          "hot": 9265273,
+          "extra": {
+            "video_count": 11,
+            "discuss_video_count": 1,
+            "sentence_id": "2796458",
+            "event_time": 1796954141
+          }
+        },
+        {
+          "rank": 11,
+          "title": "乔治后撤三分绝杀湖人",
+          "url": "https://www.douyin.com/search/%E4%B9%94%E6%B2%BB%E5%90%8E%E6%92%A4%E4%B8%89%E5%88%86%E7%BB%9D%E6%9D%80%E6%B9%96%E4%BA%BA",
+          "hot": 9250649,
+          "extra": {
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2797281",
+            "event_time": 1796969409
+          }
+        },
+        {
+          "rank": 12,
+          "title": "特朗普签行政令严管少年暴徒",
+          "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E8%A1%8C%E6%94%BF%E4%BB%A4%E4%B8%A5%E7%AE%A1%E5%B0%91%E5%B9%B4%E6%9A%B4%E5%BE%92",
+          "hot": 9237176,
+          "extra": {
+            "label": 3,
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2796302",
+            "event_time": 1796951266
+          }
+        },
+        {
+          "rank": 13,
+          "title": "脑机接口技术大揭秘",
+          "url": "https://www.douyin.com/search/%E8%84%91%E6%9C%BA%E6%8E%A5%E5%8F%A3%E6%8A%80%E6%9C%AF%E5%A4%A7%E6%8F%AD%E7%A7%98",
+          "hot": 9207800,
+          "extra": {
+            "label": 16,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2797117",
+            "event_time": 1796966523
+          }
+        },
+        {
+          "rank": 14,
+          "title": "双人成行2官宣2028年发售",
+          "url": "https://www.douyin.com/search/%E5%8F%8C%E4%BA%BA%E6%88%90%E8%A1%8C2%E5%AE%98%E5%AE%A32028%E5%B9%B4%E5%8F%91%E5%94%AE",
+          "hot": 9192861,
+          "extra": {
+            "video_count": 7,
+            "discuss_video_count": 1,
+            "sentence_id": "2796768",
+            "event_time": 1796959032
+          }
+        },
+        {
+          "rank": 15,
+          "title": "残阵活塞大胜76人",
+          "url": "https://www.douyin.com/search/%E6%AE%8B%E9%98%B5%E6%B4%BB%E5%A1%9E%E5%A4%A7%E8%83%9C76%E4%BA%BA",
+          "hot": 9147077,
+          "extra": {
+            "sentence_id": "2796618",
+            "event_time": 1796956169,
+            "video_count": 3,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 16,
+          "title": "抖王杯S3投票开启",
+          "url": "https://www.douyin.com/search/%E6%8A%96%E7%8E%8B%E6%9D%AFS3%E6%8A%95%E7%A5%A8%E5%BC%80%E5%90%AF",
+          "hot": 9141047,
+          "extra": {
+            "label": 3,
+            "video_count": 4,
+            "discuss_video_count": 1,
+            "sentence_id": "2796948",
+            "event_time": 1796962637
+          }
+        },
+        {
+          "rank": 17,
+          "title": "王婆说媒现场来了位戏腔才女",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%A9%86%E8%AF%B4%E5%AA%92%E7%8E%B0%E5%9C%BA%E6%9D%A5%E4%BA%86%E4%BD%8D%E6%88%8F%E8%85%94%E6%89%8D%E5%A5%B3",
+          "hot": 9127880,
+          "extra": {
+            "label": 1,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2797645",
+            "event_time": 1796974727
+          }
+        },
+        {
+          "rank": 18,
+          "title": "最后一天速通英语四六级",
+          "url": "https://www.douyin.com/search/%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9%E9%80%9F%E9%80%9A%E8%8B%B1%E8%AF%AD%E5%9B%9B%E5%85%AD%E7%BA%A7",
+          "hot": 9125442,
+          "extra": {
+            "label": 1,
+            "video_count": 6,
+            "discuss_video_count": 1,
+            "sentence_id": "2797404",
+            "event_time": 1796970969
+          }
+        },
+        {
+          "rank": 19,
+          "title": "喜人奇妙夜3今日开播",
+          "url": "https://www.douyin.com/search/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3%E4%BB%8A%E6%97%A5%E5%BC%80%E6%92%AD",
+          "hot": 9117670,
+          "extra": {
+            "label": 1,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2796996",
+            "event_time": 1796963560
+          }
+        },
+        {
+          "rank": 20,
+          "title": "疾风劲草大结局",
+          "url": "https://www.douyin.com/search/%E7%96%BE%E9%A3%8E%E5%8A%B2%E8%8D%89%E5%A4%A7%E7%BB%93%E5%B1%80",
+          "hot": 9111701,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2797397",
+            "event_time": 1796970882
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-11T17:24:36.983544036+08:00",
+      "elapsed_ms": 609,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
