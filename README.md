@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-12 16:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-12 17:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -21,8 +21,8 @@
 4. [青知讲说人](https://s.weibo.com/weibo?q=%E9%9D%92%E7%9F%A5%E8%AE%B2%E8%AF%B4%E4%BA%BA) — 176.4万
 5. [近十年真爆剧仅15部](https://s.weibo.com/weibo?q=%E8%BF%91%E5%8D%81%E5%B9%B4%E7%9C%9F%E7%88%86%E5%89%A7%E4%BB%8515%E9%83%A8) — 142.9万 · 新
 6. [四级答案](https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%E7%AD%94%E6%A1%88) — 125.4万 · 新
-7. [网友喊话茶百道下架苹果糖](https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E8%8C%B6%E7%99%BE%E9%81%93%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96%23) — 115.3万 · 新
-8. [六级](https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7) — 113.8万 · 沸
+7. [六级](https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7) — 115.9万 · 沸
+8. [网友喊话茶百道下架苹果糖](https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E8%8C%B6%E7%99%BE%E9%81%93%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96%23) — 115.3万 · 新
 9. [闪婚后丈夫发现妻子患精神分裂症](https://s.weibo.com/weibo?q=%23%E9%97%AA%E5%A9%9A%E5%90%8E%E4%B8%88%E5%A4%AB%E5%8F%91%E7%8E%B0%E5%A6%BB%E5%AD%90%E6%82%A3%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%97%87%23) — 111万 · 热
 10. [茶百道出苹果糖引争议](https://s.weibo.com/weibo?q=%23%E8%8C%B6%E7%99%BE%E9%81%93%E5%87%BA%E8%8B%B9%E6%9E%9C%E7%B3%96%E5%BC%95%E4%BA%89%E8%AE%AE%23) — 94万 · 热
 
@@ -37,7 +37,7 @@
 7. [8个数看中国经济今年成绩](https://www.douyin.com/search/8%E4%B8%AA%E6%95%B0%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%BB%8A%E5%B9%B4%E6%88%90%E7%BB%A9) — 1149.7万
 8. [内塔尼亚胡下台意味着什么](https://www.douyin.com/search/%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88) — 1147.2万
 9. [四六级作文预测](https://www.douyin.com/search/%E5%9B%9B%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87%E9%A2%84%E6%B5%8B) — 1120.9万
-10. [天津迎来了真正的宣发期](https://www.douyin.com/search/%E5%A4%A9%E6%B4%A5%E8%BF%8E%E6%9D%A5%E4%BA%86%E7%9C%9F%E6%AD%A3%E7%9A%84%E5%AE%A3%E5%8F%91%E6%9C%9F) — 1115.7万
+10. [从“主动”看中国经济三大趋势](https://www.douyin.com/search/%E4%BB%8E%E2%80%9C%E4%B8%BB%E5%8A%A8%E2%80%9D%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%B8%89%E5%A4%A7%E8%B6%8B%E5%8A%BF) — 1119.9万
 
 ### 小红书
 
