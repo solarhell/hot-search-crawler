@@ -11,16 +11,16 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-12 07:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-12 08:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [茶百道出苹果糖引争议](https://s.weibo.com/weibo?q=%23%E8%8C%B6%E7%99%BE%E9%81%93%E5%87%BA%E8%8B%B9%E6%9E%9C%E7%B3%96%E5%BC%95%E4%BA%89%E8%AE%AE%23) — 94万 · 热
-2. [闪婚后丈夫发现妻子患精神分裂症](https://s.weibo.com/weibo?q=%23%E9%97%AA%E5%A9%9A%E5%90%8E%E4%B8%88%E5%A4%AB%E5%8F%91%E7%8E%B0%E5%A6%BB%E5%AD%90%E6%82%A3%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%97%87%23) — 78.7万 · 热
-3. [娄底南站一女子衣服被夹遭高铁拖行](https://s.weibo.com/weibo?q=%23%E5%A8%84%E5%BA%95%E5%8D%97%E7%AB%99%E4%B8%80%E5%A5%B3%E5%AD%90%E8%A1%A3%E6%9C%8D%E8%A2%AB%E5%A4%B9%E9%81%AD%E9%AB%98%E9%93%81%E6%8B%96%E8%A1%8C%23) — 68.3万
-4. [网友喊话茶百道下架苹果糖](https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E8%8C%B6%E7%99%BE%E9%81%93%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96%23) — 57万 · 新
-5. [一文速览中央经济工作会议要点](https://s.weibo.com/weibo?q=%23%E4%B8%80%E6%96%87%E9%80%9F%E8%A7%88%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E8%A6%81%E7%82%B9%23) — 52.2万
-6. [2026何以中国理想都城](https://s.weibo.com/weibo?q=%232026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E%23) — 45.8万
+1. [闪婚后丈夫发现妻子患精神分裂症](https://s.weibo.com/weibo?q=%23%E9%97%AA%E5%A9%9A%E5%90%8E%E4%B8%88%E5%A4%AB%E5%8F%91%E7%8E%B0%E5%A6%BB%E5%AD%90%E6%82%A3%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%97%87%23) — 111万 · 热
+2. [茶百道出苹果糖引争议](https://s.weibo.com/weibo?q=%23%E8%8C%B6%E7%99%BE%E9%81%93%E5%87%BA%E8%8B%B9%E6%9E%9C%E7%B3%96%E5%BC%95%E4%BA%89%E8%AE%AE%23) — 94万 · 热
+3. [网友喊话茶百道下架苹果糖](https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E8%8C%B6%E7%99%BE%E9%81%93%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96%23) — 82.2万 · 新
+4. [娄底南站一女子衣服被夹遭高铁拖行](https://s.weibo.com/weibo?q=%23%E5%A8%84%E5%BA%95%E5%8D%97%E7%AB%99%E4%B8%80%E5%A5%B3%E5%AD%90%E8%A1%A3%E6%9C%8D%E8%A2%AB%E5%A4%B9%E9%81%AD%E9%AB%98%E9%93%81%E6%8B%96%E8%A1%8C%23) — 68.3万
+5. [2026何以中国理想都城](https://s.weibo.com/weibo?q=%232026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E%23) — 63.3万
+6. [一文速览中央经济工作会议要点](https://s.weibo.com/weibo?q=%23%E4%B8%80%E6%96%87%E9%80%9F%E8%A7%88%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E8%A6%81%E7%82%B9%23) — 52.2万
 7. [声生不息全员串许飞](https://s.weibo.com/weibo?q=%23%E5%A3%B0%E7%94%9F%E4%B8%8D%E6%81%AF%E5%85%A8%E5%91%98%E4%B8%B2%E8%AE%B8%E9%A3%9E%23) — 32.6万 · 综艺
 8. [什么是肝吸虫](https://s.weibo.com/weibo?q=%23%E4%BB%80%E4%B9%88%E6%98%AF%E8%82%9D%E5%90%B8%E8%99%AB%23) — 32.6万 · 新
 9. [小酒窝 朝玉阶](https://s.weibo.com/weibo?q=%E5%B0%8F%E9%85%92%E7%AA%9D+%E6%9C%9D%E7%8E%89%E9%98%B6) — 32.6万 · 剧集
@@ -32,8 +32,8 @@
 2. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 1182.1万
 3. [金砖国家治国理政研讨会举办](https://www.douyin.com/search/%E9%87%91%E7%A0%96%E5%9B%BD%E5%AE%B6%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%A0%94%E8%AE%A8%E4%BC%9A%E4%B8%BE%E5%8A%9E) — 1159万
 4. [内塔尼亚胡下台意味着什么](https://www.douyin.com/search/%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88) — 1147.2万
-5. [AG战胜VIT晋级决赛](https://www.douyin.com/search/AG%E6%88%98%E8%83%9CVIT%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B) — 1112.3万
-6. [四六级作文预测](https://www.douyin.com/search/%E5%9B%9B%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87%E9%A2%84%E6%B5%8B) — 1084.3万
+5. [四六级作文预测](https://www.douyin.com/search/%E5%9B%9B%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87%E9%A2%84%E6%B5%8B) — 1120.9万
+6. [AG战胜VIT晋级决赛](https://www.douyin.com/search/AG%E6%88%98%E8%83%9CVIT%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B) — 1112.3万
 7. [DYG官宣钟意加入](https://www.douyin.com/search/DYG%E5%AE%98%E5%AE%A3%E9%92%9F%E6%84%8F%E5%8A%A0%E5%85%A5) — 1079.2万
 8. [在阿勒泰这样玩雪才有意思](https://www.douyin.com/search/%E5%9C%A8%E9%98%BF%E5%8B%92%E6%B3%B0%E8%BF%99%E6%A0%B7%E7%8E%A9%E9%9B%AA%E6%89%8D%E6%9C%89%E6%84%8F%E6%80%9D) — 1050.9万
 9. [AI续写炎帝在大千世界的故事](https://www.douyin.com/search/AI%E7%BB%AD%E5%86%99%E7%82%8E%E5%B8%9D%E5%9C%A8%E5%A4%A7%E5%8D%83%E4%B8%96%E7%95%8C%E7%9A%84%E6%95%85%E4%BA%8B) — 967.5万
