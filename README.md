@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-13 03:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-13 04:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -32,8 +32,8 @@
 2. [四级翻译](https://www.douyin.com/search/%E5%9B%9B%E7%BA%A7%E7%BF%BB%E8%AF%91) — 1211万
 3. [六级听力](https://www.douyin.com/search/%E5%85%AD%E7%BA%A7%E5%90%AC%E5%8A%9B) — 1210.2万
 4. [中国为全球经济注入新动能](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E4%B8%BA%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E6%B3%A8%E5%85%A5%E6%96%B0%E5%8A%A8%E8%83%BD) — 1208.6万
-5. [吕德华英雄会S2冠军之争](https://www.douyin.com/search/%E5%90%95%E5%BE%B7%E5%8D%8E%E8%8B%B1%E9%9B%84%E4%BC%9AS2%E5%86%A0%E5%86%9B%E4%B9%8B%E4%BA%89) — 1174.2万
-6. [我的冬日雪景已上线](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%86%AC%E6%97%A5%E9%9B%AA%E6%99%AF%E5%B7%B2%E4%B8%8A%E7%BA%BF) — 1158.7万
+5. [我的冬日雪景已上线](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%86%AC%E6%97%A5%E9%9B%AA%E6%99%AF%E5%B7%B2%E4%B8%8A%E7%BA%BF) — 1199万
+6. [吕德华英雄会S2冠军之争](https://www.douyin.com/search/%E5%90%95%E5%BE%B7%E5%8D%8E%E8%8B%B1%E9%9B%84%E4%BC%9AS2%E5%86%A0%E5%86%9B%E4%B9%8B%E4%BA%89) — 1174.2万
 7. [盘点航展多国飞行队名场面](https://www.douyin.com/search/%E7%9B%98%E7%82%B9%E8%88%AA%E5%B1%95%E5%A4%9A%E5%9B%BD%E9%A3%9E%E8%A1%8C%E9%98%9F%E5%90%8D%E5%9C%BA%E9%9D%A2) — 1077.3万
 8. [穿了和穿搭是两回事](https://www.douyin.com/search/%E7%A9%BF%E4%BA%86%E5%92%8C%E7%A9%BF%E6%90%AD%E6%98%AF%E4%B8%A4%E5%9B%9E%E4%BA%8B) — 966万
 9. [黄河石林的弯挡不住上进的心](https://www.douyin.com/search/%E9%BB%84%E6%B2%B3%E7%9F%B3%E6%9E%97%E7%9A%84%E5%BC%AF%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%8A%E8%BF%9B%E7%9A%84%E5%BF%83) — 949.2万
