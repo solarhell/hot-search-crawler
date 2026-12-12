@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-12 23:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-13 00:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [四级翻译](https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%E7%BF%BB%E8%AF%91) — 1149.5万 · 爆
-2. [六级](https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7) — 1078.5万 · 沸
-3. [四级作文](https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%E4%BD%9C%E6%96%87) — 296.7万 · 新
-4. [六级答案](https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E7%AD%94%E6%A1%88) — 289.8万 · 新
-5. [中国经济主动背后的三大趋势](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%B8%BB%E5%8A%A8%E8%83%8C%E5%90%8E%E7%9A%84%E4%B8%89%E5%A4%A7%E8%B6%8B%E5%8A%BF%23) — 249.9万 · 新
-6. [六级作文](https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87) — 235万 · 新
-7. [四级 催婚](https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7+%E5%82%AC%E5%A9%9A) — 195.2万 · 新
-8. [青知讲说人](https://s.weibo.com/weibo?q=%E9%9D%92%E7%9F%A5%E8%AE%B2%E8%AF%B4%E4%BA%BA) — 176.4万
-9. [近十年真爆剧仅15部](https://s.weibo.com/weibo?q=%E8%BF%91%E5%8D%81%E5%B9%B4%E7%9C%9F%E7%88%86%E5%89%A7%E4%BB%8515%E9%83%A8) — 142.9万 · 新
-10. [国家电网报案](https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E7%94%B5%E7%BD%91%E6%8A%A5%E6%A1%88%23) — 129.7万 · 新
+1. [坐飞机带充电宝要求再升级](https://s.weibo.com/weibo?q=%23%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%23) — 92.2万
+2. [深圳野猪闯入肯德基被击毙](https://s.weibo.com/weibo?q=%E6%B7%B1%E5%9C%B3%E9%87%8E%E7%8C%AA%E9%97%AF%E5%85%A5%E8%82%AF%E5%BE%B7%E5%9F%BA%E8%A2%AB%E5%87%BB%E6%AF%99) — 65.4万
+3. [中央经济工作会议民生看点](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E6%B0%91%E7%94%9F%E7%9C%8B%E7%82%B9%23) — 51.6万
+4. [花两万买衣服后悔多年突然和解了](https://s.weibo.com/weibo?q=%E8%8A%B1%E4%B8%A4%E4%B8%87%E4%B9%B0%E8%A1%A3%E6%9C%8D%E5%90%8E%E6%82%94%E5%A4%9A%E5%B9%B4%E7%AA%81%E7%84%B6%E5%92%8C%E8%A7%A3%E4%BA%86) — 46.1万 · 新
+5. [王嘉尔演唱会取消](https://s.weibo.com/weibo?q=%E7%8E%8B%E5%98%89%E5%B0%94%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8F%96%E6%B6%88) — 42.4万 · 热
+6. [发现大家入冬后的保暖思路好清晰](https://s.weibo.com/weibo?q=%E5%8F%91%E7%8E%B0%E5%A4%A7%E5%AE%B6%E5%85%A5%E5%86%AC%E5%90%8E%E7%9A%84%E4%BF%9D%E6%9A%96%E6%80%9D%E8%B7%AF%E5%A5%BD%E6%B8%85%E6%99%B0) — 36.1万
+7. [充电宝 新国标](https://s.weibo.com/weibo?q=%E5%85%85%E7%94%B5%E5%AE%9D+%E6%96%B0%E5%9B%BD%E6%A0%87) — 34.9万
+8. [王子璇吃瓜吃懵了](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E5%90%83%E7%93%9C%E5%90%83%E6%87%B5%E4%BA%86%23) — 34.9万 · 新
+9. [塞尔维亚爆炸已超1000人受伤](https://s.weibo.com/weibo?q=%23%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E5%B7%B2%E8%B6%851000%E4%BA%BA%E5%8F%97%E4%BC%A4%23) — 34.9万
+10. [六级答案](https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E7%AD%94%E6%A1%88) — 34.8万
 
 ### 抖音
 
-1. [六级作文](https://www.douyin.com/search/%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87) — 1223.5万
-2. [普京与特朗普通话谈新年停火](https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D%E8%B0%88%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB) — 1217.4万
-3. [四级翻译](https://www.douyin.com/search/%E5%9B%9B%E7%BA%A7%E7%BF%BB%E8%AF%91) — 1209.1万
-4. [王楚钦孙颖莎获总决赛混双冠军](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E%E8%8E%B7%E6%80%BB%E5%86%B3%E8%B5%9B%E6%B7%B7%E5%8F%8C%E5%86%A0%E5%86%9B) — 1208.6万
-5. [LEV战胜AG夺冠](https://www.douyin.com/search/LEV%E6%88%98%E8%83%9CAG%E5%A4%BA%E5%86%A0) — 1208.1万
-6. [AG对阵LEV](https://www.douyin.com/search/AG%E5%AF%B9%E9%98%B5LEV) — 1204.1万
-7. [习近平将赴美出席G20峰会](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E8%B5%B4%E7%BE%8E%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A) — 1203.7万
-8. [黄河石林的弯挡不住上进的心](https://www.douyin.com/search/%E9%BB%84%E6%B2%B3%E7%9F%B3%E6%9E%97%E7%9A%84%E5%BC%AF%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%8A%E8%BF%9B%E7%9A%84%E5%BF%83) — 1198.9万
-9. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 1182.1万
-10. [中国为全球经济注入新动能](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E4%B8%BA%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E6%B3%A8%E5%85%A5%E6%96%B0%E5%8A%A8%E8%83%BD) — 1181.5万
+1. [六级作文](https://www.douyin.com/search/%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87) — 1212.6万
+2. [四级翻译](https://www.douyin.com/search/%E5%9B%9B%E7%BA%A7%E7%BF%BB%E8%AF%91) — 1211万
+3. [中国为全球经济注入新动能](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E4%B8%BA%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E6%B3%A8%E5%85%A5%E6%96%B0%E5%8A%A8%E8%83%BD) — 1208.6万
+4. [我的冬日雪景已上线](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%86%AC%E6%97%A5%E9%9B%AA%E6%99%AF%E5%B7%B2%E4%B8%8A%E7%BA%BF) — 1154.6万
+5. [六级听力](https://www.douyin.com/search/%E5%85%AD%E7%BA%A7%E5%90%AC%E5%8A%9B) — 1080.2万
+6. [盘点航展多国飞行队名场面](https://www.douyin.com/search/%E7%9B%98%E7%82%B9%E8%88%AA%E5%B1%95%E5%A4%9A%E5%9B%BD%E9%A3%9E%E8%A1%8C%E9%98%9F%E5%90%8D%E5%9C%BA%E9%9D%A2) — 1064.1万
+7. [黄河石林的弯挡不住上进的心](https://www.douyin.com/search/%E9%BB%84%E6%B2%B3%E7%9F%B3%E6%9E%97%E7%9A%84%E5%BC%AF%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%8A%E8%BF%9B%E7%9A%84%E5%BF%83) — 949.2万
+8. [穿了和穿搭是两回事](https://www.douyin.com/search/%E7%A9%BF%E4%BA%86%E5%92%8C%E7%A9%BF%E6%90%AD%E6%98%AF%E4%B8%A4%E5%9B%9E%E4%BA%8B) — 913.6万
+9. [在阿勒泰这样玩雪才有意思](https://www.douyin.com/search/%E5%9C%A8%E9%98%BF%E5%8B%92%E6%B3%B0%E8%BF%99%E6%A0%B7%E7%8E%A9%E9%9B%AA%E6%89%8D%E6%9C%89%E6%84%8F%E6%80%9D) — 912.1万
+10. [吕德华英雄会S2冠军之争](https://www.douyin.com/search/%E5%90%95%E5%BE%B7%E5%8D%8E%E8%8B%B1%E9%9B%84%E4%BC%9AS2%E5%86%A0%E5%86%9B%E4%B9%8B%E4%BA%89) — 911万
 
 ### 小红书
 
@@ -52,7 +52,7 @@
 9. [原来古诗词里的河南真的存在](https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8) — 727.8万 · 热
 10. [蒸出了奶香爆米花馒头](https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4) — 716.2万 · 热
 
-[完整快照](data/latest-hourly.json) · [今日归档](archives/2026-12-12.md)
+[完整快照](data/latest-hourly.json) · [今日归档](archives/2026-12-13.md)
 <!-- END HOTSEARCH -->
 
 ## 特性
