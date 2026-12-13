@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-13 21:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-13 22:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [王楚钦3比4雨果](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A63%E6%AF%944%E9%9B%A8%E6%9E%9C%23) — 252.2万 · 新
-2. [奥迪A4L跌到19.5万](https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AAA4L%E8%B7%8C%E5%88%B019.5%E4%B8%87) — 131.9万 · 新
-3. [南京大屠杀](https://s.weibo.com/weibo?q=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80) — 116.3万 · 新
-4. [星光大赏](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F) — 115万 · 新
-5. [仅3C认证的充电宝或不能登机](https://s.weibo.com/weibo?q=%23%E4%BB%853C%E8%AE%A4%E8%AF%81%E7%9A%84%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%96%E4%B8%8D%E8%83%BD%E7%99%BB%E6%9C%BA%23) — 112.1万 · 新
-6. [国家公祭日](https://s.weibo.com/weibo?q=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5) — 110.1万 · 新
-7. [国家公祭日南京地铁有1站只过不停](https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C%23) — 109.5万 · 新
-8. [GPT6.3让冯骥直呼惨绝人寰](https://s.weibo.com/weibo?q=%23GPT6.3%E8%AE%A9%E5%86%AF%E9%AA%A5%E7%9B%B4%E5%91%BC%E6%83%A8%E7%BB%9D%E4%BA%BA%E5%AF%B0%23) — 108.5万 · 新
-9. [王楚钦懊恼打丢关键球用头撞球桌](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%87%8A%E6%81%BC%E6%89%93%E4%B8%A2%E5%85%B3%E9%94%AE%E7%90%83%E7%94%A8%E5%A4%B4%E6%92%9E%E7%90%83%E6%A1%8C%23) — 104.7万 · 新
-10. [坐飞机带充电宝要求再升级](https://s.weibo.com/weibo?q=%23%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%23) — 92.2万
+2. [孙颖莎夺冠](https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%A4%BA%E5%86%A0) — 178.4万 · 新
+3. [奥迪A4L跌到19.5万](https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AAA4L%E8%B7%8C%E5%88%B019.5%E4%B8%87) — 131.9万 · 新
+4. [南京大屠杀](https://s.weibo.com/weibo?q=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80) — 116.3万 · 新
+5. [星光大赏](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F) — 115万 · 新
+6. [仅3C认证的充电宝或不能登机](https://s.weibo.com/weibo?q=%23%E4%BB%853C%E8%AE%A4%E8%AF%81%E7%9A%84%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%96%E4%B8%8D%E8%83%BD%E7%99%BB%E6%9C%BA%23) — 112.1万 · 新
+7. [国家公祭日](https://s.weibo.com/weibo?q=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5) — 110.1万 · 新
+8. [国家公祭日南京地铁有1站只过不停](https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C%23) — 109.5万 · 新
+9. [GPT6.3让冯骥直呼惨绝人寰](https://s.weibo.com/weibo?q=%23GPT6.3%E8%AE%A9%E5%86%AF%E9%AA%A5%E7%9B%B4%E5%91%BC%E6%83%A8%E7%BB%9D%E4%BA%BA%E5%AF%B0%23) — 108.5万 · 新
+10. [王楚钦懊恼打丢关键球用头撞球桌](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%87%8A%E6%81%BC%E6%89%93%E4%B8%A2%E5%85%B3%E9%94%AE%E7%90%83%E7%94%A8%E5%A4%B4%E6%92%9E%E7%90%83%E6%A1%8C%23) — 104.7万 · 新
 
 ### 抖音
 

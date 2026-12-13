@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-13T22:24:33.367462298+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-13T22:24:34.418347+08:00",
+      "elapsed_ms": 1050,
+      "items": [
+        {
+          "rank": 1,
+          "title": "孙颖莎夺冠",
+          "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%A4%BA%E5%86%A0",
+          "hot": 1784045,
+          "tag": "新"
+        },
+        {
+          "rank": 2,
+          "title": "英国首相囤大量水和狗粮备战风险",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E5%9B%A4%E5%A4%A7%E9%87%8F%E6%B0%B4%E5%92%8C%E7%8B%97%E7%B2%AE%E5%A4%87%E6%88%98%E9%A3%8E%E9%99%A9%23",
+          "hot": 910826,
+          "tag": "新"
+        },
+        {
+          "rank": 3,
+          "title": "中央经济工作会议五个深意",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E4%BA%94%E4%B8%AA%E6%B7%B1%E6%84%8F%23",
+          "hot": 742880,
+          "tag": "新"
+        },
+        {
+          "rank": 4,
+          "title": "医保不再为价高药多付费",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9%23",
+          "hot": 733412
+        },
+        {
+          "rank": 5,
+          "title": "孙颖莎vs王艺迪决赛",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8Evs%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%86%B3%E8%B5%9B%23",
+          "hot": 707617
+        },
+        {
+          "rank": 6,
+          "title": "云初令删掉了施暴镜头",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%91%E5%88%9D%E4%BB%A4%E5%88%A0%E6%8E%89%E4%BA%86%E6%96%BD%E6%9A%B4%E9%95%9C%E5%A4%B4%23",
+          "hot": 684711,
+          "tag": "剧集"
+        },
+        {
+          "rank": 7,
+          "title": "奥迪A4L跌到19.5万",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AAA4L%E8%B7%8C%E5%88%B019.5%E4%B8%87",
+          "hot": 679976
+        },
+        {
+          "rank": 8,
+          "title": "仅3C认证的充电宝或不能登机",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%853C%E8%AE%A4%E8%AF%81%E7%9A%84%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%96%E4%B8%8D%E8%83%BD%E7%99%BB%E6%9C%BA%23",
+          "hot": 651470
+        },
+        {
+          "rank": 9,
+          "title": "中国航空航天持续突破",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E6%8C%81%E7%BB%AD%E7%AA%81%E7%A0%B4%23",
+          "hot": 626143,
+          "tag": "新"
+        },
+        {
+          "rank": 10,
+          "title": "星光大赏各剧组出席演员",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%90%84%E5%89%A7%E7%BB%84%E5%87%BA%E5%B8%AD%E6%BC%94%E5%91%98%23",
+          "hot": 619648,
+          "tag": "盛典"
+        },
+        {
+          "rank": 11,
+          "title": "曝娜然婚纱价格一万多",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%BA%B1%E4%BB%B7%E6%A0%BC%E4%B8%80%E4%B8%87%E5%A4%9A%23",
+          "hot": 592329,
+          "tag": "热"
+        },
+        {
+          "rank": 12,
+          "title": "金晨综艺效果口碑",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E7%BB%BC%E8%89%BA%E6%95%88%E6%9E%9C%E5%8F%A3%E7%A2%91%23",
+          "hot": 578496,
+          "tag": "热"
+        },
+        {
+          "rank": 13,
+          "title": "韩男团发半分钟接吻视频预热新歌",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E7%94%B7%E5%9B%A2%E5%8F%91%E5%8D%8A%E5%88%86%E9%92%9F%E6%8E%A5%E5%90%BB%E8%A7%86%E9%A2%91%E9%A2%84%E7%83%AD%E6%96%B0%E6%AD%8C%23",
+          "hot": 566730,
+          "tag": "新"
+        },
+        {
+          "rank": 14,
+          "title": "人民日报评师生互扇耳光辞退教师",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E8%80%B3%E5%85%89%E8%BE%9E%E9%80%80%E6%95%99%E5%B8%88%23",
+          "hot": 538016,
+          "tag": "新"
+        },
+        {
+          "rank": 15,
+          "title": "张伦硕说王嘉尔病得比较严重",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BC%A6%E7%A1%95%E8%AF%B4%E7%8E%8B%E5%98%89%E5%B0%94%E7%97%85%E5%BE%97%E6%AF%94%E8%BE%83%E4%B8%A5%E9%87%8D%23",
+          "hot": 536278,
+          "tag": "新"
+        },
+        {
+          "rank": 16,
+          "title": "王一博素颜穿人字拖",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E7%B4%A0%E9%A2%9C%E7%A9%BF%E4%BA%BA%E5%AD%97%E6%8B%96%23",
+          "hot": 373548,
+          "tag": "新"
+        },
+        {
+          "rank": 17,
+          "title": "王楚钦说雨果赢球实至名归",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E8%AF%B4%E9%9B%A8%E6%9E%9C%E8%B5%A2%E7%90%83%E5%AE%9E%E8%87%B3%E5%90%8D%E5%BD%92%23",
+          "hot": 314657,
+          "tag": "新"
+        },
+        {
+          "rank": 18,
+          "title": "内娱流量是不是老龄化了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E6%B5%81%E9%87%8F%E6%98%AF%E4%B8%8D%E6%98%AF%E8%80%81%E9%BE%84%E5%8C%96%E4%BA%86%23",
+          "hot": 295488
+        },
+        {
+          "rank": 19,
+          "title": "孙颖莎庆祝动作",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E5%BA%86%E7%A5%9D%E5%8A%A8%E4%BD%9C%23",
+          "hot": 294664,
+          "tag": "新"
+        },
+        {
+          "rank": 20,
+          "title": "冯骥评GPT6.3 5分钟搓王者",
+          "url": "https://s.weibo.com/weibo?q=%E5%86%AF%E9%AA%A5%E8%AF%84GPT6.3+5%E5%88%86%E9%92%9F%E6%90%93%E7%8E%8B%E8%80%85",
+          "hot": 294537
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-13T22:24:35.084048614+08:00",
+      "elapsed_ms": 1716,
+      "items": [
+        {
+          "rank": 1,
+          "title": "习近平赴美国出席G20峰会",
+          "url": "https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A",
+          "hot": 12099314,
+          "extra": {
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2802277",
+            "event_time": 1797129286
+          }
+        },
+        {
+          "rank": 2,
+          "title": "四个关键问题带你了解G20",
+          "url": "https://www.douyin.com/search/%E5%9B%9B%E4%B8%AA%E5%85%B3%E9%94%AE%E9%97%AE%E9%A2%98%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3G20",
+          "hot": 11378561,
+          "extra": {
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2803535",
+            "event_time": 1797165881
+          }
+        },
+        {
+          "rank": 3,
+          "title": "共享中国高质量发展新机遇",
+          "url": "https://www.douyin.com/search/%E5%85%B1%E4%BA%AB%E4%B8%AD%E5%9B%BD%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E6%96%B0%E6%9C%BA%E9%81%87",
+          "hot": 9270828,
+          "extra": {
+            "sentence_id": "2803536",
+            "event_time": 1797165965,
+            "video_count": 1,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 4,
+          "title": "万能美萌围巾系法",
+          "url": "https://www.douyin.com/search/%E4%B8%87%E8%83%BD%E7%BE%8E%E8%90%8C%E5%9B%B4%E5%B7%BE%E7%B3%BB%E6%B3%95",
+          "hot": 9159469,
+          "extra": {
+            "label": 3,
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2802816",
+            "event_time": 1797142240
+          }
+        },
+        {
+          "rank": 5,
+          "title": "浙BA苍南战胜临海",
+          "url": "https://www.douyin.com/search/%E6%B5%99BA%E8%8B%8D%E5%8D%97%E6%88%98%E8%83%9C%E4%B8%B4%E6%B5%B7",
+          "hot": 9136807,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2803431",
+            "event_time": 1797162254,
+            "label": 1,
+            "video_count": 9
+          }
+        },
+        {
+          "rank": 6,
+          "title": "南京大屠杀死难者国家公祭日",
+          "url": "https://www.douyin.com/search/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%AD%BB%E9%9A%BE%E8%80%85%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5",
+          "hot": 9120069,
+          "extra": {
+            "video_count": 12,
+            "discuss_video_count": 1,
+            "sentence_id": "2801804",
+            "event_time": 1797117787
+          }
+        },
+        {
+          "rank": 7,
+          "title": "第十六届中国航展",
+          "url": "https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+          "hot": 9089621,
+          "extra": {
+            "video_count": 15,
+            "discuss_video_count": 1,
+            "sentence_id": "2767863",
+            "event_time": 1795766255
+          }
+        },
+        {
+          "rank": 8,
+          "title": "UFC335洛佩斯58秒KO奥利维拉",
+          "url": "https://www.douyin.com/search/UFC335%E6%B4%9B%E4%BD%A9%E6%96%AF58%E7%A7%92KO%E5%A5%A5%E5%88%A9%E7%BB%B4%E6%8B%89",
+          "hot": 9049343,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2803085",
+            "event_time": 1797149736,
+            "label": 3,
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 9,
+          "title": "孙颖莎获WTT香港总决赛女单冠军",
+          "url": "https://www.douyin.com/search/%E5%AD%99%E9%A2%96%E8%8E%8E%E8%8E%B7WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B",
+          "hot": 9034004,
+          "extra": {
+            "sentence_id": "2803594",
+            "event_time": 1797169310,
+            "label": 1,
+            "video_count": 5,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 10,
+          "title": "湖北将迎大到暴雪局地大暴雪",
+          "url": "https://www.douyin.com/search/%E6%B9%96%E5%8C%97%E5%B0%86%E8%BF%8E%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA%E5%B1%80%E5%9C%B0%E5%A4%A7%E6%9A%B4%E9%9B%AA",
+          "hot": 9024030,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2803366",
+            "event_time": 1797159927,
+            "label": 1,
+            "video_count": 4
+          }
+        },
+        {
+          "rank": 11,
+          "title": "WTT香港总决赛收官之夜",
+          "url": "https://www.douyin.com/search/WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E6%94%B6%E5%AE%98%E4%B9%8B%E5%A4%9C",
+          "hot": 8975746,
+          "extra": {
+            "video_count": 8,
+            "discuss_video_count": 1,
+            "sentence_id": "2803339",
+            "event_time": 1797159005
+          }
+        },
+        {
+          "rank": 12,
+          "title": "骑士106:116不敌勇士",
+          "url": "https://www.douyin.com/search/%E9%AA%91%E5%A3%AB106:116%E4%B8%8D%E6%95%8C%E5%8B%87%E5%A3%AB",
+          "hot": 8959433,
+          "extra": {
+            "sentence_id": "2802494",
+            "event_time": 1797134166,
+            "label": 3,
+            "video_count": 5,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 13,
+          "title": "杨瀚森伤愈复出",
+          "url": "https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E4%BC%A4%E6%84%88%E5%A4%8D%E5%87%BA",
+          "hot": 8879603,
+          "extra": {
+            "sentence_id": "2802493",
+            "event_time": 1797134073,
+            "label": 3,
+            "video_count": 1,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 14,
+          "title": "我的脑袋住着一座游乐园",
+          "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E8%84%91%E8%A2%8B%E4%BD%8F%E7%9D%80%E4%B8%80%E5%BA%A7%E6%B8%B8%E4%B9%90%E5%9B%AD",
+          "hot": 8860677,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2803116",
+            "event_time": 1797150866,
+            "label": 9,
+            "video_count": 10
+          }
+        },
+        {
+          "rank": 15,
+          "title": "王楚钦3:4不敌雨果无缘决赛",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A63:4%E4%B8%8D%E6%95%8C%E9%9B%A8%E6%9E%9C%E6%97%A0%E7%BC%98%E5%86%B3%E8%B5%9B",
+          "hot": 8848626,
+          "extra": {
+            "label": 3,
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2802873",
+            "event_time": 1797143813
+          }
+        },
+        {
+          "rank": 16,
+          "title": "宇宙中最亮的那颗星我找到了",
+          "url": "https://www.douyin.com/search/%E5%AE%87%E5%AE%99%E4%B8%AD%E6%9C%80%E4%BA%AE%E7%9A%84%E9%82%A3%E9%A2%97%E6%98%9F%E6%88%91%E6%89%BE%E5%88%B0%E4%BA%86",
+          "hot": 8808261,
+          "extra": {
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2803377",
+            "event_time": 1797160277,
+            "label": 9
+          }
+        },
+        {
+          "rank": 17,
+          "title": "王祉怡女单夺冠",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E7%A5%89%E6%80%A1%E5%A5%B3%E5%8D%95%E5%A4%BA%E5%86%A0",
+          "hot": 8801405,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2802268",
+            "event_time": 1797129211,
+            "label": 3,
+            "video_count": 9
+          }
+        },
+        {
+          "rank": 18,
+          "title": "我的存在怎么变成了麻烦",
+          "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%AD%98%E5%9C%A8%E6%80%8E%E4%B9%88%E5%8F%98%E6%88%90%E4%BA%86%E9%BA%BB%E7%83%A6",
+          "hot": 8661576,
+          "extra": {
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2802897",
+            "event_time": 1797144750,
+            "label": 9
+          }
+        },
+        {
+          "rank": 19,
+          "title": "遇到了小时候的自己",
+          "url": "https://www.douyin.com/search/%E9%81%87%E5%88%B0%E4%BA%86%E5%B0%8F%E6%97%B6%E5%80%99%E7%9A%84%E8%87%AA%E5%B7%B1",
+          "hot": 8486162,
+          "extra": {
+            "label": 9,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2802900",
+            "event_time": 1797144855
+          }
+        },
+        {
+          "rank": 20,
+          "title": "秋冬女生的年度风格穿搭",
+          "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%A5%B3%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD",
+          "hot": 8473977,
+          "extra": {
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2799947",
+            "event_time": 1797047187
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-13T22:24:33.899024573+08:00",
+      "elapsed_ms": 531,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
