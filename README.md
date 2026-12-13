@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-14 03:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-14 04:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -31,10 +31,10 @@
 1. [习近平赴美国出席G20峰会](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A) — 1205.4万
 2. [习近平抵达美国迈阿密](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86) — 1204.2万
 3. [四个关键问题带你了解G20](https://www.douyin.com/search/%E5%9B%9B%E4%B8%AA%E5%85%B3%E9%94%AE%E9%97%AE%E9%A2%98%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3G20) — 1135.1万
-4. [共享中国高质量发展新机遇](https://www.douyin.com/search/%E5%85%B1%E4%BA%AB%E4%B8%AD%E5%9B%BD%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E6%96%B0%E6%9C%BA%E9%81%87) — 913.9万
-5. [山东济宁邹城发生3.3级地震](https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E6%B5%8E%E5%AE%81%E9%82%B9%E5%9F%8E%E5%8F%91%E7%94%9F3.3%E7%BA%A7%E5%9C%B0%E9%9C%87) — 911.2万
-6. [万能美萌围巾系法](https://www.douyin.com/search/%E4%B8%87%E8%83%BD%E7%BE%8E%E8%90%8C%E5%9B%B4%E5%B7%BE%E7%B3%BB%E6%B3%95) — 907.8万
-7. [穿了和穿搭是两回事](https://www.douyin.com/search/%E7%A9%BF%E4%BA%86%E5%92%8C%E7%A9%BF%E6%90%AD%E6%98%AF%E4%B8%A4%E5%9B%9E%E4%BA%8B) — 906.2万
+4. [穿了和穿搭是两回事](https://www.douyin.com/search/%E7%A9%BF%E4%BA%86%E5%92%8C%E7%A9%BF%E6%90%AD%E6%98%AF%E4%B8%A4%E5%9B%9E%E4%BA%8B) — 922.3万
+5. [共享中国高质量发展新机遇](https://www.douyin.com/search/%E5%85%B1%E4%BA%AB%E4%B8%AD%E5%9B%BD%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E6%96%B0%E6%9C%BA%E9%81%87) — 913.9万
+6. [山东济宁邹城发生3.3级地震](https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E6%B5%8E%E5%AE%81%E9%82%B9%E5%9F%8E%E5%8F%91%E7%94%9F3.3%E7%BA%A7%E5%9C%B0%E9%9C%87) — 911.2万
+7. [万能美萌围巾系法](https://www.douyin.com/search/%E4%B8%87%E8%83%BD%E7%BE%8E%E8%90%8C%E5%9B%B4%E5%B7%BE%E7%B3%BB%E6%B3%95) — 907.8万
 8. [浙BA苍南战胜临海](https://www.douyin.com/search/%E6%B5%99BA%E8%8B%8D%E5%8D%97%E6%88%98%E8%83%9C%E4%B8%B4%E6%B5%B7) — 904万
 9. [实测用GPT-6.3Astra做文旅宣传片](https://www.douyin.com/search/%E5%AE%9E%E6%B5%8B%E7%94%A8GPT-6.3Astra%E5%81%9A%E6%96%87%E6%97%85%E5%AE%A3%E4%BC%A0%E7%89%87) — 903万
 10. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 889万
