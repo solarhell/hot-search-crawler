@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-14 05:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-14 06:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -28,9 +28,9 @@
 
 ### 抖音
 
-1. [习近平抵达美国迈阿密](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86) — 1210万
+1. [习近平抵达美国迈阿密](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86) — 1210.2万
 2. [习近平赴美国出席G20峰会](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A) — 1205.4万
-3. [四个关键问题带你了解G20](https://www.douyin.com/search/%E5%9B%9B%E4%B8%AA%E5%85%B3%E9%94%AE%E9%97%AE%E9%A2%98%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3G20) — 1135.1万
+3. [四个关键问题带你了解G20](https://www.douyin.com/search/%E5%9B%9B%E4%B8%AA%E5%85%B3%E9%94%AE%E9%97%AE%E9%A2%98%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3G20) — 1194.1万
 4. [穿了和穿搭是两回事](https://www.douyin.com/search/%E7%A9%BF%E4%BA%86%E5%92%8C%E7%A9%BF%E6%90%AD%E6%98%AF%E4%B8%A4%E5%9B%9E%E4%BA%8B) — 922.3万
 5. [共享中国高质量发展新机遇](https://www.douyin.com/search/%E5%85%B1%E4%BA%AB%E4%B8%AD%E5%9B%BD%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E6%96%B0%E6%9C%BA%E9%81%87) — 913.9万
 6. [山东济宁邹城发生3.3级地震](https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E6%B5%8E%E5%AE%81%E9%82%B9%E5%9F%8E%E5%8F%91%E7%94%9F3.3%E7%BA%A7%E5%9C%B0%E9%9C%87) — 911.2万
