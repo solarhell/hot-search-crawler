@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-14 11:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-14 12:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [为什么睡眠不足反而建议锻炼](https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E7%9D%A1%E7%9C%A0%E4%B8%8D%E8%B6%B3%E5%8F%8D%E8%80%8C%E5%BB%BA%E8%AE%AE%E9%94%BB%E7%82%BC%23) — 110.1万
 2. [特朗普发文欢迎后补充专机抵达画面](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2%23) — 107.4万 · 新
 3. [王楚钦重返男单世界第二](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E9%87%8D%E8%BF%94%E7%94%B7%E5%8D%95%E4%B8%96%E7%95%8C%E7%AC%AC%E4%BA%8C%23) — 107.2万 · 新
-4. [法拉第未来正式退出整车制造业务](https://s.weibo.com/weibo?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA%E6%95%B4%E8%BD%A6%E5%88%B6%E9%80%A0%E4%B8%9A%E5%8A%A1%23) — 106.8万 · 新
-5. [AG和平精英发文](https://s.weibo.com/weibo?q=%23AG%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%8F%91%E6%96%87%23) — 96.7万 · 新
-6. [青稚PEL第一且唯一二连FMVP](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9APEL%E7%AC%AC%E4%B8%80%E4%B8%94%E5%94%AF%E4%B8%80%E4%BA%8C%E8%BF%9EFMVP%23) — 85.9万 · 新
-7. [央视曝光后苏州连夜核查处置](https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E%E8%8B%8F%E5%B7%9E%E8%BF%9E%E5%A4%9C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE%23) — 82.1万 · 新
-8. [奥迪A6L降至26万](https://s.weibo.com/weibo?q=%23%E5%A5%A5%E8%BF%AAA6L%E9%99%8D%E8%87%B326%E4%B8%87%23) — 77.4万
-9. [特斯拉FSD遭俄罗斯车主破解](https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%81%AD%E4%BF%84%E7%BD%97%E6%96%AF%E8%BD%A6%E4%B8%BB%E7%A0%B4%E8%A7%A3) — 77.3万 · 新
-10. [浙江跨年首波阵容官宣](https://s.weibo.com/weibo?q=%23%E6%B5%99%E6%B1%9F%E8%B7%A8%E5%B9%B4%E9%A6%96%E6%B3%A2%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3%23) — 76.6万 · 新
+4. [习近平对甘肃会宁地震作出重要指示](https://s.weibo.com/weibo?q=%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA%23) — 106.9万 · 新
+5. [法拉第未来正式退出整车制造业务](https://s.weibo.com/weibo?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA%E6%95%B4%E8%BD%A6%E5%88%B6%E9%80%A0%E4%B8%9A%E5%8A%A1%23) — 106.8万 · 新
+6. [AG和平精英发文](https://s.weibo.com/weibo?q=%23AG%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%8F%91%E6%96%87%23) — 96.7万 · 新
+7. [青稚PEL第一且唯一二连FMVP](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9APEL%E7%AC%AC%E4%B8%80%E4%B8%94%E5%94%AF%E4%B8%80%E4%BA%8C%E8%BF%9EFMVP%23) — 85.9万 · 新
+8. [央视曝光后苏州连夜核查处置](https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E%E8%8B%8F%E5%B7%9E%E8%BF%9E%E5%A4%9C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE%23) — 82.1万 · 新
+9. [高市早苗访美无红毯无高官接机](https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%AE%BF%E7%BE%8E%E6%97%A0%E7%BA%A2%E6%AF%AF%E6%97%A0%E9%AB%98%E5%AE%98%E6%8E%A5%E6%9C%BA%23) — 79.1万 · 新
+10. [奥迪A6L降至26万](https://s.weibo.com/weibo?q=%23%E5%A5%A5%E8%BF%AAA6L%E9%99%8D%E8%87%B326%E4%B8%87%23) — 77.4万
 
 ### 抖音
 
@@ -36,8 +36,8 @@
 6. [习近平赴美国出席G20峰会](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A) — 1205.4万
 7. [甘肃白银会宁5.8级地震](https://www.douyin.com/search/%E7%94%98%E8%82%83%E7%99%BD%E9%93%B6%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87) — 1201.1万
 8. [甘肃会宁地震已致14人遇难](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B414%E4%BA%BA%E9%81%87%E9%9A%BE) — 1162.3万
-9. [提出倡议推动合作传递信心](https://www.douyin.com/search/%E6%8F%90%E5%87%BA%E5%80%A1%E8%AE%AE%E6%8E%A8%E5%8A%A8%E5%90%88%E4%BD%9C%E4%BC%A0%E9%80%92%E4%BF%A1%E5%BF%83) — 1086.6万
-10. [水晶宫2:1击败曼联](https://www.douyin.com/search/%E6%B0%B4%E6%99%B6%E5%AE%AB2:1%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94) — 1057.9万
+9. [提出倡议推动合作传递信心](https://www.douyin.com/search/%E6%8F%90%E5%87%BA%E5%80%A1%E8%AE%AE%E6%8E%A8%E5%8A%A8%E5%90%88%E4%BD%9C%E4%BC%A0%E9%80%92%E4%BF%A1%E5%BF%83) — 1094.9万
+10. [水晶宫2:1击败曼联](https://www.douyin.com/search/%E6%B0%B4%E6%99%B6%E5%AE%AB2:1%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94) — 1071.4万
 
 ### 小红书
 
