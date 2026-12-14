@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-14 20:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-14 21:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -35,9 +35,9 @@
 5. [四个关键问题带你了解G20](https://www.douyin.com/search/%E5%9B%9B%E4%B8%AA%E5%85%B3%E9%94%AE%E9%97%AE%E9%A2%98%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3G20) — 1210.1万
 6. [习近平赴美国出席G20峰会](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A) — 1205.4万
 7. [甘肃白银会宁5.8级地震](https://www.douyin.com/search/%E7%94%98%E8%82%83%E7%99%BD%E9%93%B6%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87) — 1201.1万
-8. [甘肃会宁地震已致14人遇难](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B414%E4%BA%BA%E9%81%87%E9%9A%BE) — 1162.3万
-9. [提出倡议推动合作传递信心](https://www.douyin.com/search/%E6%8F%90%E5%87%BA%E5%80%A1%E8%AE%AE%E6%8E%A8%E5%8A%A8%E5%90%88%E4%BD%9C%E4%BC%A0%E9%80%92%E4%BF%A1%E5%BF%83) — 1094.9万
-10. [甘肃会宁救援持续进行中](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E6%95%91%E6%8F%B4%E6%8C%81%E7%BB%AD%E8%BF%9B%E8%A1%8C%E4%B8%AD) — 1080.1万
+8. [甘肃会宁救援持续进行中](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E6%95%91%E6%8F%B4%E6%8C%81%E7%BB%AD%E8%BF%9B%E8%A1%8C%E4%B8%AD) — 1176.2万
+9. [甘肃会宁地震已致14人遇难](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B414%E4%BA%BA%E9%81%87%E9%9A%BE) — 1162.3万
+10. [提出倡议推动合作传递信心](https://www.douyin.com/search/%E6%8F%90%E5%87%BA%E5%80%A1%E8%AE%AE%E6%8E%A8%E5%8A%A8%E5%90%88%E4%BD%9C%E4%BC%A0%E9%80%92%E4%BF%A1%E5%BF%83) — 1094.9万
 
 ### 小红书
 
