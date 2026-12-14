@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-14 09:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-14 10:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [为什么睡眠不足反而建议锻炼](https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E7%9D%A1%E7%9C%A0%E4%B8%8D%E8%B6%B3%E5%8F%8D%E8%80%8C%E5%BB%BA%E8%AE%AE%E9%94%BB%E7%82%BC%23) — 110.1万
-2. [王楚钦重返男单世界第二](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E9%87%8D%E8%BF%94%E7%94%B7%E5%8D%95%E4%B8%96%E7%95%8C%E7%AC%AC%E4%BA%8C%23) — 107.2万 · 新
-3. [AG和平精英发文](https://s.weibo.com/weibo?q=%23AG%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%8F%91%E6%96%87%23) — 96.7万 · 新
-4. [青稚PEL第一且唯一二连FMVP](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9APEL%E7%AC%AC%E4%B8%80%E4%B8%94%E5%94%AF%E4%B8%80%E4%BA%8C%E8%BF%9EFMVP%23) — 85.9万 · 新
-5. [央视曝光后苏州连夜核查处置](https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E%E8%8B%8F%E5%B7%9E%E8%BF%9E%E5%A4%9C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE%23) — 82.1万 · 新
-6. [奥迪A6L降至26万](https://s.weibo.com/weibo?q=%23%E5%A5%A5%E8%BF%AAA6L%E9%99%8D%E8%87%B326%E4%B8%87%23) — 77.4万
-7. [一起秒懂G20](https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20%23) — 64.6万
-8. [甘肃会宁5.8级地震](https://s.weibo.com/weibo?q=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87) — 62.3万 · 新
-9. [甘肃会宁地震已致甘肃14人遇难](https://s.weibo.com/weibo?q=%23%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%8314%E4%BA%BA%E9%81%87%E9%9A%BE%23) — 58.6万 · 新
-10. [女子机洗窗帘后天塌了](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E6%9C%BA%E6%B4%97%E7%AA%97%E5%B8%98%E5%90%8E%E5%A4%A9%E5%A1%8C%E4%BA%86%23) — 57.1万 · 热
+2. [特朗普发文欢迎后补充专机抵达画面](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2%23) — 107.4万 · 新
+3. [王楚钦重返男单世界第二](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E9%87%8D%E8%BF%94%E7%94%B7%E5%8D%95%E4%B8%96%E7%95%8C%E7%AC%AC%E4%BA%8C%23) — 107.2万 · 新
+4. [AG和平精英发文](https://s.weibo.com/weibo?q=%23AG%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%8F%91%E6%96%87%23) — 96.7万 · 新
+5. [青稚PEL第一且唯一二连FMVP](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9APEL%E7%AC%AC%E4%B8%80%E4%B8%94%E5%94%AF%E4%B8%80%E4%BA%8C%E8%BF%9EFMVP%23) — 85.9万 · 新
+6. [央视曝光后苏州连夜核查处置](https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E%E8%8B%8F%E5%B7%9E%E8%BF%9E%E5%A4%9C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE%23) — 82.1万 · 新
+7. [奥迪A6L降至26万](https://s.weibo.com/weibo?q=%23%E5%A5%A5%E8%BF%AAA6L%E9%99%8D%E8%87%B326%E4%B8%87%23) — 77.4万
+8. [特斯拉FSD遭俄罗斯车主破解](https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%81%AD%E4%BF%84%E7%BD%97%E6%96%AF%E8%BD%A6%E4%B8%BB%E7%A0%B4%E8%A7%A3) — 77.3万 · 新
+9. [一起秒懂G20](https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20%23) — 64.6万
+10. [甘肃会宁5.8级地震](https://s.weibo.com/weibo?q=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87) — 62.3万 · 新
 
 ### 抖音
 
 1. [俄外长拉夫罗夫抵达美国迈阿密](https://www.douyin.com/search/%E4%BF%84%E5%A4%96%E9%95%BF%E6%8B%89%E5%A4%AB%E7%BD%97%E5%A4%AB%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86) — 1215.6万
-2. [一起秒懂G20](https://www.douyin.com/search/%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20) — 1210.4万
-3. [习近平抵达美国迈阿密](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86) — 1210.4万
-4. [四个关键问题带你了解G20](https://www.douyin.com/search/%E5%9B%9B%E4%B8%AA%E5%85%B3%E9%94%AE%E9%97%AE%E9%A2%98%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3G20) — 1210.1万
-5. [习近平赴美国出席G20峰会](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A) — 1205.4万
-6. [甘肃白银会宁5.8级地震](https://www.douyin.com/search/%E7%94%98%E8%82%83%E7%99%BD%E9%93%B6%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87) — 1201.1万
-7. [甘肃会宁地震已致14人遇难](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B414%E4%BA%BA%E9%81%87%E9%9A%BE) — 1162.3万
-8. [穿了和穿搭是两回事](https://www.douyin.com/search/%E7%A9%BF%E4%BA%86%E5%92%8C%E7%A9%BF%E6%90%AD%E6%98%AF%E4%B8%A4%E5%9B%9E%E4%BA%8B) — 922.3万
-9. [共享中国高质量发展新机遇](https://www.douyin.com/search/%E5%85%B1%E4%BA%AB%E4%B8%AD%E5%9B%BD%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E6%96%B0%E6%9C%BA%E9%81%87) — 913.9万
-10. [山东济宁邹城发生3.3级地震](https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E6%B5%8E%E5%AE%81%E9%82%B9%E5%9F%8E%E5%8F%91%E7%94%9F3.3%E7%BA%A7%E5%9C%B0%E9%9C%87) — 911.2万
+2. [习近平对甘肃会宁地震作出重要指示](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA) — 1214万
+3. [一起秒懂G20](https://www.douyin.com/search/%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20) — 1211.1万
+4. [习近平抵达美国迈阿密](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86) — 1210.4万
+5. [四个关键问题带你了解G20](https://www.douyin.com/search/%E5%9B%9B%E4%B8%AA%E5%85%B3%E9%94%AE%E9%97%AE%E9%A2%98%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3G20) — 1210.1万
+6. [习近平赴美国出席G20峰会](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A) — 1205.4万
+7. [甘肃白银会宁5.8级地震](https://www.douyin.com/search/%E7%94%98%E8%82%83%E7%99%BD%E9%93%B6%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87) — 1201.1万
+8. [甘肃会宁地震已致14人遇难](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B414%E4%BA%BA%E9%81%87%E9%9A%BE) — 1162.3万
+9. [穿了和穿搭是两回事](https://www.douyin.com/search/%E7%A9%BF%E4%BA%86%E5%92%8C%E7%A9%BF%E6%90%AD%E6%98%AF%E4%B8%A4%E5%9B%9E%E4%BA%8B) — 922.3万
+10. [共享中国高质量发展新机遇](https://www.douyin.com/search/%E5%85%B1%E4%BA%AB%E4%B8%AD%E5%9B%BD%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E6%96%B0%E6%9C%BA%E9%81%87) — 913.9万
 
 ### 小红书
 
