@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-15 02:25**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-15 03:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -35,9 +35,9 @@
 5. [会宁震后第一夜](https://www.douyin.com/search/%E4%BC%9A%E5%AE%81%E9%9C%87%E5%90%8E%E7%AC%AC%E4%B8%80%E5%A4%9C) — 1037.8万
 6. [民航局拟升级充电宝乘机要求](https://www.douyin.com/search/%E6%B0%91%E8%88%AA%E5%B1%80%E6%8B%9F%E5%8D%87%E7%BA%A7%E5%85%85%E7%94%B5%E5%AE%9D%E4%B9%98%E6%9C%BA%E8%A6%81%E6%B1%82) — 1025.7万
 7. [一条视频带你回顾2026](https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026) — 914.4万
-8. [DeepSeek更新Flash模型版本](https://www.douyin.com/search/DeepSeek%E6%9B%B4%E6%96%B0Flash%E6%A8%A1%E5%9E%8B%E7%89%88%E6%9C%AC) — 910.9万
-9. [财政金融协同促内需](https://www.douyin.com/search/%E8%B4%A2%E6%94%BF%E9%87%91%E8%9E%8D%E5%8D%8F%E5%90%8C%E4%BF%83%E5%86%85%E9%9C%80) — 909.8万
-10. [老外挑战深圳坐卡车到喀什](https://www.douyin.com/search/%E8%80%81%E5%A4%96%E6%8C%91%E6%88%98%E6%B7%B1%E5%9C%B3%E5%9D%90%E5%8D%A1%E8%BD%A6%E5%88%B0%E5%96%80%E4%BB%80) — 908.9万
+8. [满脑子都是依然请你抱着我](https://www.douyin.com/search/%E6%BB%A1%E8%84%91%E5%AD%90%E9%83%BD%E6%98%AF%E4%BE%9D%E7%84%B6%E8%AF%B7%E4%BD%A0%E6%8A%B1%E7%9D%80%E6%88%91) — 912.1万
+9. [DeepSeek更新Flash模型版本](https://www.douyin.com/search/DeepSeek%E6%9B%B4%E6%96%B0Flash%E6%A8%A1%E5%9E%8B%E7%89%88%E6%9C%AC) — 910.9万
+10. [财政金融协同促内需](https://www.douyin.com/search/%E8%B4%A2%E6%94%BF%E9%87%91%E8%9E%8D%E5%8D%8F%E5%90%8C%E4%BF%83%E5%86%85%E9%9C%80) — 910.3万
 
 ### 小红书
 
