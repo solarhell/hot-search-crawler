@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-15 14:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-15 15:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -19,25 +19,25 @@
 2. [特朗普送的东道主礼物曝光](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%81%E7%9A%84%E4%B8%9C%E9%81%93%E4%B8%BB%E7%A4%BC%E7%89%A9%E6%9B%9D%E5%85%89%23) — 114.1万 · 新
 3. [G20迈阿密峰会合影](https://s.weibo.com/weibo?q=%23G20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E5%90%88%E5%BD%B1%23) — 111.8万 · 新
 4. [特朗普亲自安排G20领导人晚宴座次](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92G20%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%99%9A%E5%AE%B4%E5%BA%A7%E6%AC%A1%23) — 108.8万 · 新
-5. [中美元首海湖庄园再相聚](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E5%86%8D%E7%9B%B8%E8%81%9A%23) — 104.7万 · 新
-6. [买车买首饰消费税新规来了](https://s.weibo.com/weibo?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23) — 90.5万
-7. [脂肪含量超级高的6种肉](https://s.weibo.com/weibo?q=%23%E8%84%82%E8%82%AA%E5%90%AB%E9%87%8F%E8%B6%85%E7%BA%A7%E9%AB%98%E7%9A%846%E7%A7%8D%E8%82%89%23) — 87.6万
-8. [外媒聚焦G20中国方案](https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23) — 84.3万
-9. [武汉雪的深度](https://s.weibo.com/weibo?q=%23%E6%AD%A6%E6%B1%89%E9%9B%AA%E7%9A%84%E6%B7%B1%E5%BA%A6%23) — 82.3万 · 新
-10. [中央经济工作会议权威解读](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E6%9D%83%E5%A8%81%E8%A7%A3%E8%AF%BB%23) — 81.6万 · 新
+5. [穿羽绒服两层比穿多层更暖](https://s.weibo.com/weibo?q=%23%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E7%A9%BF%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96%23) — 108.3万 · 新
+6. [中美元首海湖庄园再相聚](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E5%86%8D%E7%9B%B8%E8%81%9A%23) — 104.7万 · 新
+7. [买车买首饰消费税新规来了](https://s.weibo.com/weibo?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23) — 90.5万
+8. [脂肪含量超级高的6种肉](https://s.weibo.com/weibo?q=%23%E8%84%82%E8%82%AA%E5%90%AB%E9%87%8F%E8%B6%85%E7%BA%A7%E9%AB%98%E7%9A%846%E7%A7%8D%E8%82%89%23) — 87.6万
+9. [外媒聚焦G20中国方案](https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23) — 84.3万
+10. [武汉雪的深度](https://s.weibo.com/weibo?q=%23%E6%AD%A6%E6%B1%89%E9%9B%AA%E7%9A%84%E6%B7%B1%E5%BA%A6%23) — 82.3万 · 新
 
 ### 抖音
 
 1. [甘肃会宁救援持续进行中](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E6%95%91%E6%8F%B4%E6%8C%81%E7%BB%AD%E8%BF%9B%E8%A1%8C%E4%B8%AD) — 1210.4万
-2. [哈尔滨网红大雪人限定回归](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%BD%91%E7%BA%A2%E5%A4%A7%E9%9B%AA%E4%BA%BA%E9%99%90%E5%AE%9A%E5%9B%9E%E5%BD%92) — 1208.9万
-3. [三个维度读懂明年经济工作](https://www.douyin.com/search/%E4%B8%89%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C) — 1198.3万
-4. [请选择你的跨年穿搭](https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 1179.5万
-5. [带你了解二十国集团](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2) — 1177万
-6. [会宁震后第一夜](https://www.douyin.com/search/%E4%BC%9A%E5%AE%81%E9%9C%87%E5%90%8E%E7%AC%AC%E4%B8%80%E5%A4%9C) — 1154.2万
-7. [一条视频带你回顾2026](https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026) — 1140.6万
-8. [上海本周将迎来初雪](https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E6%9C%AC%E5%91%A8%E5%B0%86%E8%BF%8E%E6%9D%A5%E5%88%9D%E9%9B%AA) — 1125.4万
-9. [我的英伦角色加载中](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E8%8B%B1%E4%BC%A6%E8%A7%92%E8%89%B2%E5%8A%A0%E8%BD%BD%E4%B8%AD) — 1105.8万
-10. [在国外炼金子是什么体验](https://www.douyin.com/search/%E5%9C%A8%E5%9B%BD%E5%A4%96%E7%82%BC%E9%87%91%E5%AD%90%E6%98%AF%E4%BB%80%E4%B9%88%E4%BD%93%E9%AA%8C) — 1054.9万
+2. [甘肃会宁5.8级地震为何伤亡较重](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E4%BD%95%E4%BC%A4%E4%BA%A1%E8%BE%83%E9%87%8D) — 1209.8万
+3. [哈尔滨网红大雪人限定回归](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%BD%91%E7%BA%A2%E5%A4%A7%E9%9B%AA%E4%BA%BA%E9%99%90%E5%AE%9A%E5%9B%9E%E5%BD%92) — 1208.9万
+4. [三个维度读懂明年经济工作](https://www.douyin.com/search/%E4%B8%89%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C) — 1198.3万
+5. [请选择你的跨年穿搭](https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 1179.5万
+6. [带你了解二十国集团](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2) — 1177万
+7. [会宁震后第一夜](https://www.douyin.com/search/%E4%BC%9A%E5%AE%81%E9%9C%87%E5%90%8E%E7%AC%AC%E4%B8%80%E5%A4%9C) — 1154.2万
+8. [一条视频带你回顾2026](https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026) — 1140.6万
+9. [上海本周将迎来初雪](https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E6%9C%AC%E5%91%A8%E5%B0%86%E8%BF%8E%E6%9D%A5%E5%88%9D%E9%9B%AA) — 1125.4万
+10. [我的英伦角色加载中](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E8%8B%B1%E4%BC%A6%E8%A7%92%E8%89%B2%E5%8A%A0%E8%BD%BD%E4%B8%AD) — 1105.8万
 
 ### 小红书
 
