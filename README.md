@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-15 13:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-15 14:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -28,8 +28,8 @@
 
 ### 抖音
 
-1. [甘肃会宁救援持续进行中](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E6%95%91%E6%8F%B4%E6%8C%81%E7%BB%AD%E8%BF%9B%E8%A1%8C%E4%B8%AD) — 1208.9万
-2. [哈尔滨网红大雪人限定回归](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%BD%91%E7%BA%A2%E5%A4%A7%E9%9B%AA%E4%BA%BA%E9%99%90%E5%AE%9A%E5%9B%9E%E5%BD%92) — 1202.2万
+1. [甘肃会宁救援持续进行中](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E6%95%91%E6%8F%B4%E6%8C%81%E7%BB%AD%E8%BF%9B%E8%A1%8C%E4%B8%AD) — 1210.4万
+2. [哈尔滨网红大雪人限定回归](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%BD%91%E7%BA%A2%E5%A4%A7%E9%9B%AA%E4%BA%BA%E9%99%90%E5%AE%9A%E5%9B%9E%E5%BD%92) — 1208.9万
 3. [三个维度读懂明年经济工作](https://www.douyin.com/search/%E4%B8%89%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C) — 1198.3万
 4. [请选择你的跨年穿搭](https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 1179.5万
 5. [带你了解二十国集团](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2) — 1177万
