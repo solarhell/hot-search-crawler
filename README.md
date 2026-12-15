@@ -11,15 +11,15 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-15 15:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-15 16:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [巴菲特遗嘱曝光](https://s.weibo.com/weibo?q=%23%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%81%97%E5%98%B1%E6%9B%9D%E5%85%89%23) — 115.8万 · 新
 2. [特朗普送的东道主礼物曝光](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%81%E7%9A%84%E4%B8%9C%E9%81%93%E4%B8%BB%E7%A4%BC%E7%89%A9%E6%9B%9D%E5%85%89%23) — 114.1万 · 新
 3. [G20迈阿密峰会合影](https://s.weibo.com/weibo?q=%23G20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E5%90%88%E5%BD%B1%23) — 111.8万 · 新
-4. [特朗普亲自安排G20领导人晚宴座次](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92G20%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%99%9A%E5%AE%B4%E5%BA%A7%E6%AC%A1%23) — 108.8万 · 新
-5. [穿羽绒服两层比穿多层更暖](https://s.weibo.com/weibo?q=%23%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E7%A9%BF%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96%23) — 108.3万 · 新
+4. [穿羽绒服两层比穿多层更暖](https://s.weibo.com/weibo?q=%23%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E7%A9%BF%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96%23) — 110.6万 · 新
+5. [特朗普亲自安排G20领导人晚宴座次](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92G20%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%99%9A%E5%AE%B4%E5%BA%A7%E6%AC%A1%23) — 108.8万 · 新
 6. [中美元首海湖庄园再相聚](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E5%86%8D%E7%9B%B8%E8%81%9A%23) — 104.7万 · 新
 7. [买车买首饰消费税新规来了](https://s.weibo.com/weibo?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23) — 90.5万
 8. [脂肪含量超级高的6种肉](https://s.weibo.com/weibo?q=%23%E8%84%82%E8%82%AA%E5%90%AB%E9%87%8F%E8%B6%85%E7%BA%A7%E9%AB%98%E7%9A%846%E7%A7%8D%E8%82%89%23) — 87.6万
