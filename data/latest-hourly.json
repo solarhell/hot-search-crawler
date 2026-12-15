@@ -1,142 +1,141 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T03:24:34.249300579+08:00",
+  "generated_at": "2026-12-16T04:24:42.985249915+08:00",
   "timezone": "Asia/Shanghai",
   "boards": [
     {
       "platform": "weibo",
       "name": "微博",
       "ok": true,
-      "fetched_at": "2026-12-16T03:24:35.187885145+08:00",
-      "elapsed_ms": 938,
+      "fetched_at": "2026-12-16T04:24:43.813116664+08:00",
+      "elapsed_ms": 827,
       "items": [
         {
           "rank": 1,
           "title": "新国标充电宝卖到400元",
           "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83%23",
-          "hot": 72484
+          "hot": 46492
         },
         {
           "rank": 2,
-          "title": "咚咚 4AM",
-          "url": "https://s.weibo.com/weibo?q=%E5%92%9A%E5%92%9A+4AM",
-          "hot": 69865
+          "title": "穿羽绒服两层比穿多层更暖",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E7%A9%BF%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96%23",
+          "hot": 46346
         },
         {
           "rank": 3,
           "title": "中国农产品进口的G20朋友圈",
           "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%BA%A7%E5%93%81%E8%BF%9B%E5%8F%A3%E7%9A%84G20%E6%9C%8B%E5%8F%8B%E5%9C%88%23",
-          "hot": 69849
+          "hot": 46304
         },
         {
           "rank": 4,
           "title": "金晨现在就出发的口碑",
           "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%E7%9A%84%E5%8F%A3%E7%A2%91%23",
-          "hot": 69806,
+          "hot": 46090,
           "tag": "热"
         },
         {
           "rank": 5,
-          "title": "AI或让癌症3年内迎来突破",
-          "url": "https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4",
-          "hot": 69772
+          "title": "咚咚 4AM",
+          "url": "https://s.weibo.com/weibo?q=%E5%92%9A%E5%92%9A+4AM",
+          "hot": 46044
         },
         {
           "rank": 6,
           "title": "娜然不和宾客握手霍启山头都大了",
           "url": "https://s.weibo.com/weibo?q=%23%E5%A8%9C%E7%84%B6%E4%B8%8D%E5%92%8C%E5%AE%BE%E5%AE%A2%E6%8F%A1%E6%89%8B%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A4%B4%E9%83%BD%E5%A4%A7%E4%BA%86%23",
-          "hot": 69686,
+          "hot": 45841,
           "tag": "热"
         },
         {
           "rank": 7,
           "title": "王楚然刮彩票中20万第一想法",
           "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%88%AE%E5%BD%A9%E7%A5%A8%E4%B8%AD20%E4%B8%87%E7%AC%AC%E4%B8%80%E6%83%B3%E6%B3%95%23",
-          "hot": 69656,
+          "hot": 45744,
           "tag": "热"
         },
         {
           "rank": 8,
-          "title": "复联5口碑堪比黑暗骑士",
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E5%A0%AA%E6%AF%94%E9%BB%91%E6%9A%97%E9%AA%91%E5%A3%AB",
-          "hot": 69625
+          "title": "AI或让癌症3年内迎来突破",
+          "url": "https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4",
+          "hot": 45468
         },
         {
           "rank": 9,
-          "title": "宇树科技拟用35亿闲置资金理财",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2%23",
-          "hot": 69580
+          "title": "水谷隼说炒股亏钱跟孙颖莎拉球一样快",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B0%B4%E8%B0%B7%E9%9A%BC%E8%AF%B4%E7%82%92%E8%82%A1%E4%BA%8F%E9%92%B1%E8%B7%9F%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8B%89%E7%90%83%E4%B8%80%E6%A0%B7%E5%BF%AB%23",
+          "hot": 45427
         },
         {
           "rank": 10,
           "title": "G20",
           "url": "https://s.weibo.com/weibo?q=%23G20%23",
-          "hot": 69531
+          "hot": 45214
         },
         {
           "rank": 11,
-          "title": "井柏然没有否认有老婆",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%95%E6%9F%8F%E7%84%B6%E6%B2%A1%E6%9C%89%E5%90%A6%E8%AE%A4%E6%9C%89%E8%80%81%E5%A9%86%23",
-          "hot": 69484,
+          "title": "景甜非常具象的人间富贵花",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%99%AF%E7%94%9C%E9%9D%9E%E5%B8%B8%E5%85%B7%E8%B1%A1%E7%9A%84%E4%BA%BA%E9%97%B4%E5%AF%8C%E8%B4%B5%E8%8A%B1%23",
+          "hot": 45137,
           "tag": "热"
         },
         {
           "rank": 12,
-          "title": "景甜非常具象的人间富贵花",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%99%AF%E7%94%9C%E9%9D%9E%E5%B8%B8%E5%85%B7%E8%B1%A1%E7%9A%84%E4%BA%BA%E9%97%B4%E5%AF%8C%E8%B4%B5%E8%8A%B1%23",
-          "hot": 69417,
-          "tag": "热"
+          "title": "问界新M7老车主悔买早了",
+          "url": "https://s.weibo.com/weibo?q=%E9%97%AE%E7%95%8C%E6%96%B0M7%E8%80%81%E8%BD%A6%E4%B8%BB%E6%82%94%E4%B9%B0%E6%97%A9%E4%BA%86",
+          "hot": 44925,
+          "tag": "新"
         },
         {
           "rank": 13,
-          "title": "白小纯沉默连麦青稚",
-          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%B2%89%E9%BB%98%E8%BF%9E%E9%BA%A6%E9%9D%92%E7%A8%9A",
-          "hot": 69390
+          "title": "井柏然没有否认有老婆",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%95%E6%9F%8F%E7%84%B6%E6%B2%A1%E6%9C%89%E5%90%A6%E8%AE%A4%E6%9C%89%E8%80%81%E5%A9%86%23",
+          "hot": 44831,
+          "tag": "热"
         },
         {
           "rank": 14,
           "title": "孟美岐这五年的代价是什么",
           "url": "https://s.weibo.com/weibo?q=%23%E5%AD%9F%E7%BE%8E%E5%B2%90%E8%BF%99%E4%BA%94%E5%B9%B4%E7%9A%84%E4%BB%A3%E4%BB%B7%E6%98%AF%E4%BB%80%E4%B9%88%23",
-          "hot": 69369,
+          "hot": 44634,
           "tag": "热"
         },
         {
           "rank": 15,
-          "title": "贾冰对金晨的称呼",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E5%86%B0%E5%AF%B9%E9%87%91%E6%99%A8%E7%9A%84%E7%A7%B0%E5%91%BC%23",
-          "hot": 69291,
-          "tag": "热"
+          "title": "1米48妈妈带1米72女儿打针被当小孩",
+          "url": "https://s.weibo.com/weibo?q=%231%E7%B1%B348%E5%A6%88%E5%A6%88%E5%B8%A61%E7%B1%B372%E5%A5%B3%E5%84%BF%E6%89%93%E9%92%88%E8%A2%AB%E5%BD%93%E5%B0%8F%E5%AD%A9%23",
+          "hot": 44443
         },
         {
           "rank": 16,
-          "title": "高市早苗G20尴尬之行",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E5%B0%B4%E5%B0%AC%E4%B9%8B%E8%A1%8C%23",
-          "hot": 69280
+          "title": "遇害母亲被曝近百万存款",
+          "url": "https://s.weibo.com/weibo?q=%E9%81%87%E5%AE%B3%E6%AF%8D%E4%BA%B2%E8%A2%AB%E6%9B%9D%E8%BF%91%E7%99%BE%E4%B8%87%E5%AD%98%E6%AC%BE",
+          "hot": 44391
         },
         {
           "rank": 17,
-          "title": "1米48妈妈带1米72女儿打针被当小孩",
-          "url": "https://s.weibo.com/weibo?q=%231%E7%B1%B348%E5%A6%88%E5%A6%88%E5%B8%A61%E7%B1%B372%E5%A5%B3%E5%84%BF%E6%89%93%E9%92%88%E8%A2%AB%E5%BD%93%E5%B0%8F%E5%AD%A9%23",
-          "hot": 69237
+          "title": "白小纯沉默连麦青稚",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%B2%89%E9%BB%98%E8%BF%9E%E9%BA%A6%E9%9D%92%E7%A8%9A",
+          "hot": 44247
         },
         {
           "rank": 18,
-          "title": "遇害母亲被曝近百万存款",
-          "url": "https://s.weibo.com/weibo?q=%E9%81%87%E5%AE%B3%E6%AF%8D%E4%BA%B2%E8%A2%AB%E6%9B%9D%E8%BF%91%E7%99%BE%E4%B8%87%E5%AD%98%E6%AC%BE",
-          "hot": 65567,
-          "tag": "新"
+          "title": "为什么精子能在女性体内活那么久",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E7%B2%BE%E5%AD%90%E8%83%BD%E5%9C%A8%E5%A5%B3%E6%80%A7%E4%BD%93%E5%86%85%E6%B4%BB%E9%82%A3%E4%B9%88%E4%B9%85%23",
+          "hot": 44133
         },
         {
           "rank": 19,
-          "title": "张亮终于原谅张亮麻辣烫了",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BA%AE%E7%BB%88%E4%BA%8E%E5%8E%9F%E8%B0%85%E5%BC%A0%E4%BA%AE%E9%BA%BB%E8%BE%A3%E7%83%AB%E4%BA%86%23",
-          "hot": 64459
+          "title": "贾冰对金晨的称呼",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E5%86%B0%E5%AF%B9%E9%87%91%E6%99%A8%E7%9A%84%E7%A7%B0%E5%91%BC%23",
+          "hot": 43986
         },
         {
           "rank": 20,
-          "title": "水谷隼说炒股亏钱跟孙颖莎拉球一样快",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B0%B4%E8%B0%B7%E9%9A%BC%E8%AF%B4%E7%82%92%E8%82%A1%E4%BA%8F%E9%92%B1%E8%B7%9F%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8B%89%E7%90%83%E4%B8%80%E6%A0%B7%E5%BF%AB%23",
-          "hot": 64023
+          "title": "刘晓艳吐槽四六级神翻译",
+          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E6%99%93%E8%89%B3%E5%90%90%E6%A7%BD%E5%9B%9B%E5%85%AD%E7%BA%A7%E7%A5%9E%E7%BF%BB%E8%AF%91",
+          "hot": 43452
         }
       ]
     },
@@ -144,27 +143,27 @@
       "platform": "douyin",
       "name": "抖音",
       "ok": true,
-      "fetched_at": "2026-12-16T03:24:34.916814596+08:00",
-      "elapsed_ms": 667,
+      "fetched_at": "2026-12-16T04:24:44.64686698+08:00",
+      "elapsed_ms": 1661,
       "items": [
         {
           "rank": 1,
           "title": "一条视频带你回顾2026",
           "url": "https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026",
-          "hot": 12081319,
+          "hot": 12097613,
           "extra": {
-            "label": 8,
-            "video_count": 5,
             "discuss_video_count": 1,
             "sentence_id": "2805976",
-            "event_time": 1797248813
+            "event_time": 1797248813,
+            "label": 8,
+            "video_count": 5
           }
         },
         {
           "rank": 2,
           "title": "国防部批日本推进新型军国主义",
           "url": "https://www.douyin.com/search/%E5%9B%BD%E9%98%B2%E9%83%A8%E6%89%B9%E6%97%A5%E6%9C%AC%E6%8E%A8%E8%BF%9B%E6%96%B0%E5%9E%8B%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89",
-          "hot": 12049327,
+          "hot": 12050340,
           "extra": {
             "label": 3,
             "video_count": 3,
@@ -177,7 +176,7 @@
           "rank": 3,
           "title": "G20经贸合作应因时而生与时俱进",
           "url": "https://www.douyin.com/search/G20%E7%BB%8F%E8%B4%B8%E5%90%88%E4%BD%9C%E5%BA%94%E5%9B%A0%E6%97%B6%E8%80%8C%E7%94%9F%E4%B8%8E%E6%97%B6%E4%BF%B1%E8%BF%9B",
-          "hot": 11537327,
+          "hot": 11525355,
           "extra": {
             "video_count": 1,
             "discuss_video_count": 1,
@@ -189,82 +188,82 @@
           "rank": 4,
           "title": "我的年度总结是吃好玩好",
           "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E6%98%AF%E5%90%83%E5%A5%BD%E7%8E%A9%E5%A5%BD",
-          "hot": 11405741,
+          "hot": 11400270,
           "extra": {
+            "label": 5,
             "video_count": 3,
             "discuss_video_count": 1,
             "sentence_id": "2808252",
-            "event_time": 1797324428,
-            "label": 5
+            "event_time": 1797324428
           }
         },
         {
           "rank": 5,
-          "title": "人类对于奶酪的开发不足1%",
-          "url": "https://www.douyin.com/search/%E4%BA%BA%E7%B1%BB%E5%AF%B9%E4%BA%8E%E5%A5%B6%E9%85%AA%E7%9A%84%E5%BC%80%E5%8F%91%E4%B8%8D%E8%B6%B31%25",
-          "hot": 10825708,
+          "title": "湖北宜昌多条高速因大雪管制",
+          "url": "https://www.douyin.com/search/%E6%B9%96%E5%8C%97%E5%AE%9C%E6%98%8C%E5%A4%9A%E6%9D%A1%E9%AB%98%E9%80%9F%E5%9B%A0%E5%A4%A7%E9%9B%AA%E7%AE%A1%E5%88%B6",
+          "hot": 10770540,
           "extra": {
-            "event_time": 1797334411,
-            "label": 3,
-            "video_count": 3,
+            "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2808733"
+            "sentence_id": "2807663",
+            "event_time": 1797314462,
+            "label": 3
           }
         },
         {
           "rank": 6,
-          "title": "被一口肥嘟嘟鱼火锅香晕了",
-          "url": "https://www.douyin.com/search/%E8%A2%AB%E4%B8%80%E5%8F%A3%E8%82%A5%E5%98%9F%E5%98%9F%E9%B1%BC%E7%81%AB%E9%94%85%E9%A6%99%E6%99%95%E4%BA%86",
-          "hot": 10725139,
+          "title": "人类对于奶酪的开发不足1%",
+          "url": "https://www.douyin.com/search/%E4%BA%BA%E7%B1%BB%E5%AF%B9%E4%BA%8E%E5%A5%B6%E9%85%AA%E7%9A%84%E5%BC%80%E5%8F%91%E4%B8%8D%E8%B6%B31%25",
+          "hot": 10662812,
           "extra": {
-            "event_time": 1797325016,
+            "label": 3,
             "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2808275"
+            "sentence_id": "2808733",
+            "event_time": 1797334411
           }
         },
         {
           "rank": 7,
-          "title": "甘肃会宁5.8级地震为何伤亡较重",
-          "url": "https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E4%BD%95%E4%BC%A4%E4%BA%A1%E8%BE%83%E9%87%8D",
-          "hot": 9437427,
+          "title": "被一口肥嘟嘟鱼火锅香晕了",
+          "url": "https://www.douyin.com/search/%E8%A2%AB%E4%B8%80%E5%8F%A3%E8%82%A5%E5%98%9F%E5%98%9F%E9%B1%BC%E7%81%AB%E9%94%85%E9%A6%99%E6%99%95%E4%BA%86",
+          "hot": 9435827,
           "extra": {
+            "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2806786",
-            "event_time": 1797298420,
-            "video_count": 5
+            "sentence_id": "2808275",
+            "event_time": 1797325016
           }
         },
         {
           "rank": 8,
-          "title": "湖北宜昌多条高速因大雪管制",
-          "url": "https://www.douyin.com/search/%E6%B9%96%E5%8C%97%E5%AE%9C%E6%98%8C%E5%A4%9A%E6%9D%A1%E9%AB%98%E9%80%9F%E5%9B%A0%E5%A4%A7%E9%9B%AA%E7%AE%A1%E5%88%B6",
-          "hot": 9433638,
+          "title": "甘肃会宁5.8级地震为何伤亡较重",
+          "url": "https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E4%BD%95%E4%BC%A4%E4%BA%A1%E8%BE%83%E9%87%8D",
+          "hot": 9434988,
           "extra": {
-            "label": 3,
-            "video_count": 1,
+            "video_count": 5,
             "discuss_video_count": 1,
-            "sentence_id": "2807663",
-            "event_time": 1797314462
+            "sentence_id": "2806786",
+            "event_time": 1797298420
           }
         },
         {
           "rank": 9,
           "title": "我国多领域重大工程传来好消息",
           "url": "https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E5%A4%9A%E9%A2%86%E5%9F%9F%E9%87%8D%E5%A4%A7%E5%B7%A5%E7%A8%8B%E4%BC%A0%E6%9D%A5%E5%A5%BD%E6%B6%88%E6%81%AF",
-          "hot": 9376256,
+          "hot": 9428081,
           "extra": {
-            "video_count": 1,
             "discuss_video_count": 1,
             "sentence_id": "2808796",
-            "event_time": 1797335876
+            "event_time": 1797335876,
+            "video_count": 1
           }
         },
         {
           "rank": 10,
           "title": "上抖音挑战苏翊鸣",
           "url": "https://www.douyin.com/search/%E4%B8%8A%E6%8A%96%E9%9F%B3%E6%8C%91%E6%88%98%E8%8B%8F%E7%BF%8A%E9%B8%A3",
-          "hot": 9366709,
+          "hot": 9423891,
           "extra": {
             "label": 3,
             "video_count": 1,
@@ -275,72 +274,85 @@
         },
         {
           "rank": 11,
-          "title": "11月辟谣榜",
-          "url": "https://www.douyin.com/search/11%E6%9C%88%E8%BE%9F%E8%B0%A3%E6%A6%9C",
-          "hot": 9298042,
+          "title": "新年将至手势舞",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%B0%86%E8%87%B3%E6%89%8B%E5%8A%BF%E8%88%9E",
+          "hot": 9348775,
           "extra": {
-            "sentence_id": "2808998",
-            "event_time": 1797340836,
-            "label": 16,
-            "video_count": 1,
-            "discuss_video_count": 1
+            "event_time": 1797297789,
+            "label": 9,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2806754"
           }
         },
         {
           "rank": 12,
-          "title": "国防部：美国民众不会为台湾而战",
-          "url": "https://www.douyin.com/search/%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E4%B8%8D%E4%BC%9A%E4%B8%BA%E5%8F%B0%E6%B9%BE%E8%80%8C%E6%88%98",
-          "hot": 9261023,
+          "title": "11月辟谣榜",
+          "url": "https://www.douyin.com/search/11%E6%9C%88%E8%BE%9F%E8%B0%A3%E6%A6%9C",
+          "hot": 9317262,
           "extra": {
-            "video_count": 4,
+            "label": 16,
+            "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2809043",
-            "event_time": 1797342477
+            "sentence_id": "2808998",
+            "event_time": 1797340836
           }
         },
         {
           "rank": 13,
-          "title": "赵心童晋级苏格兰公开赛32强",
-          "url": "https://www.douyin.com/search/%E8%B5%B5%E5%BF%83%E7%AB%A5%E6%99%8B%E7%BA%A7%E8%8B%8F%E6%A0%BC%E5%85%B0%E5%85%AC%E5%BC%80%E8%B5%9B32%E5%BC%BA",
-          "hot": 9246300,
+          "title": "国防部：美国民众不会为台湾而战",
+          "url": "https://www.douyin.com/search/%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E4%B8%8D%E4%BC%9A%E4%B8%BA%E5%8F%B0%E6%B9%BE%E8%80%8C%E6%88%98",
+          "hot": 9278616,
           "extra": {
-            "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2809169",
-            "event_time": 1797344712
+            "sentence_id": "2809043",
+            "event_time": 1797342477,
+            "video_count": 4
           }
         },
         {
           "rank": 14,
-          "title": "复仇者联盟5预售票房近3亿",
-          "url": "https://www.douyin.com/search/%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E9%A2%84%E5%94%AE%E7%A5%A8%E6%88%BF%E8%BF%913%E4%BA%BF",
-          "hot": 9207917,
+          "title": "赵心童晋级苏格兰公开赛32强",
+          "url": "https://www.douyin.com/search/%E8%B5%B5%E5%BF%83%E7%AB%A5%E6%99%8B%E7%BA%A7%E8%8B%8F%E6%A0%BC%E5%85%B0%E5%85%AC%E5%BC%80%E8%B5%9B32%E5%BC%BA",
+          "hot": 9183236,
           "extra": {
-            "discuss_video_count": 1,
-            "sentence_id": "2808600",
-            "event_time": 1797331691,
-            "label": 3,
-            "video_count": 4
+            "sentence_id": "2809169",
+            "event_time": 1797344712,
+            "video_count": 1,
+            "discuss_video_count": 1
           }
         },
         {
           "rank": 15,
           "title": "旅韩大熊猫睿宝辉宝平安抵达成都",
           "url": "https://www.douyin.com/search/%E6%97%85%E9%9F%A9%E5%A4%A7%E7%86%8A%E7%8C%AB%E7%9D%BF%E5%AE%9D%E8%BE%89%E5%AE%9D%E5%B9%B3%E5%AE%89%E6%8A%B5%E8%BE%BE%E6%88%90%E9%83%BD",
-          "hot": 9141426,
+          "hot": 9174905,
           "extra": {
-            "sentence_id": "2809002",
             "event_time": 1797340943,
             "label": 3,
             "video_count": 1,
-            "discuss_video_count": 1
+            "discuss_video_count": 1,
+            "sentence_id": "2809002"
           }
         },
         {
           "rank": 16,
+          "title": "复仇者联盟5预售票房近3亿",
+          "url": "https://www.douyin.com/search/%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E9%A2%84%E5%94%AE%E7%A5%A8%E6%88%BF%E8%BF%913%E4%BA%BF",
+          "hot": 9139316,
+          "extra": {
+            "sentence_id": "2808600",
+            "event_time": 1797331691,
+            "label": 3,
+            "video_count": 4,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 17,
           "title": "泰国将向外国游客收取旅游入境费",
           "url": "https://www.douyin.com/search/%E6%B3%B0%E5%9B%BD%E5%B0%86%E5%90%91%E5%A4%96%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%94%B6%E5%8F%96%E6%97%85%E6%B8%B8%E5%85%A5%E5%A2%83%E8%B4%B9",
-          "hot": 9139527,
+          "hot": 9126806,
           "extra": {
             "video_count": 4,
             "discuss_video_count": 1,
@@ -349,10 +361,10 @@
           }
         },
         {
-          "rank": 17,
+          "rank": 18,
           "title": "此刻的生活大结局",
           "url": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A4%A7%E7%BB%93%E5%B1%80",
-          "hot": 9137324,
+          "hot": 9119815,
           "extra": {
             "label": 5,
             "video_count": 3,
@@ -362,42 +374,28 @@
           }
         },
         {
-          "rank": 18,
+          "rank": 19,
+          "title": "交换武汉雪景神图",
+          "url": "https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E6%AD%A6%E6%B1%89%E9%9B%AA%E6%99%AF%E7%A5%9E%E5%9B%BE",
+          "hot": 9119516,
+          "extra": {
+            "video_count": 4,
+            "discuss_video_count": 1,
+            "sentence_id": "2808495",
+            "event_time": 1797328907
+          }
+        },
+        {
+          "rank": 20,
           "title": "刺激杯青稚零封晋级",
           "url": "https://www.douyin.com/search/%E5%88%BA%E6%BF%80%E6%9D%AF%E9%9D%92%E7%A8%9A%E9%9B%B6%E5%B0%81%E6%99%8B%E7%BA%A7",
-          "hot": 9076064,
+          "hot": 9110333,
           "extra": {
             "video_count": 3,
             "discuss_video_count": 1,
             "sentence_id": "2808821",
             "event_time": 1797336284,
             "label": 3
-          }
-        },
-        {
-          "rank": 19,
-          "title": "特朗普海湖庄园设G20晚宴",
-          "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E8%AE%BEG20%E6%99%9A%E5%AE%B4",
-          "hot": 9059645,
-          "extra": {
-            "discuss_video_count": 1,
-            "sentence_id": "2806759",
-            "event_time": 1797297847,
-            "label": 3,
-            "video_count": 5
-          }
-        },
-        {
-          "rank": 20,
-          "title": "新年将至手势舞",
-          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%B0%86%E8%87%B3%E6%89%8B%E5%8A%BF%E8%88%9E",
-          "hot": 9035153,
-          "extra": {
-            "video_count": 10,
-            "discuss_video_count": 1,
-            "sentence_id": "2806754",
-            "event_time": 1797297789,
-            "label": 9
           }
         }
       ]
@@ -406,8 +404,8 @@
       "platform": "xiaohongshu",
       "name": "小红书",
       "ok": true,
-      "fetched_at": "2026-12-16T03:24:34.628897411+08:00",
-      "elapsed_ms": 379,
+      "fetched_at": "2026-12-16T04:24:43.338204632+08:00",
+      "elapsed_ms": 352,
       "items": [
         {
           "rank": 1,
