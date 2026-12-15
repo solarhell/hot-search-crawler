@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-15 22:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-15 23:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -36,7 +36,7 @@
 6. [哈尔滨网红大雪人限定回归](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%BD%91%E7%BA%A2%E5%A4%A7%E9%9B%AA%E4%BA%BA%E9%99%90%E5%AE%9A%E5%9B%9E%E5%BD%92) — 1208.9万
 7. [三个维度读懂明年经济工作](https://www.douyin.com/search/%E4%B8%89%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C) — 1198.3万
 8. [迈阿密的“中国村”](https://www.douyin.com/search/%E8%BF%88%E9%98%BF%E5%AF%86%E7%9A%84%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9D%91%E2%80%9D) — 1186万
-9. [G20经贸合作应因时而生与时俱进](https://www.douyin.com/search/G20%E7%BB%8F%E8%B4%B8%E5%90%88%E4%BD%9C%E5%BA%94%E5%9B%A0%E6%97%B6%E8%80%8C%E7%94%9F%E4%B8%8E%E6%97%B6%E4%BF%B1%E8%BF%9B) — 1180.2万
+9. [G20经贸合作应因时而生与时俱进](https://www.douyin.com/search/G20%E7%BB%8F%E8%B4%B8%E5%90%88%E4%BD%9C%E5%BA%94%E5%9B%A0%E6%97%B6%E8%80%8C%E7%94%9F%E4%B8%8E%E6%97%B6%E4%BF%B1%E8%BF%9B) — 1183.4万
 10. [请选择你的跨年穿搭](https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 1179.5万
 
 ### 小红书
