@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-15 17:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-15 18:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -29,15 +29,15 @@
 ### 抖音
 
 1. [甘肃会宁救援持续进行中](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E6%95%91%E6%8F%B4%E6%8C%81%E7%BB%AD%E8%BF%9B%E8%A1%8C%E4%B8%AD) — 1210.4万
-2. [甘肃会宁5.8级地震为何伤亡较重](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E4%BD%95%E4%BC%A4%E4%BA%A1%E8%BE%83%E9%87%8D) — 1209.8万
-3. [哈尔滨网红大雪人限定回归](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%BD%91%E7%BA%A2%E5%A4%A7%E9%9B%AA%E4%BA%BA%E9%99%90%E5%AE%9A%E5%9B%9E%E5%BD%92) — 1208.9万
-4. [三个维度读懂明年经济工作](https://www.douyin.com/search/%E4%B8%89%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C) — 1198.3万
-5. [迈阿密的“中国村”](https://www.douyin.com/search/%E8%BF%88%E9%98%BF%E5%AF%86%E7%9A%84%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9D%91%E2%80%9D) — 1186万
-6. [请选择你的跨年穿搭](https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 1179.5万
-7. [带你了解二十国集团](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2) — 1177万
-8. [会宁震后第一夜](https://www.douyin.com/search/%E4%BC%9A%E5%AE%81%E9%9C%87%E5%90%8E%E7%AC%AC%E4%B8%80%E5%A4%9C) — 1154.2万
-9. [一条视频带你回顾2026](https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026) — 1140.6万
-10. [上海本周将迎来初雪](https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E6%9C%AC%E5%91%A8%E5%B0%86%E8%BF%8E%E6%9D%A5%E5%88%9D%E9%9B%AA) — 1125.4万
+2. [被一口肥嘟嘟鱼火锅香晕了](https://www.douyin.com/search/%E8%A2%AB%E4%B8%80%E5%8F%A3%E8%82%A5%E5%98%9F%E5%98%9F%E9%B1%BC%E7%81%AB%E9%94%85%E9%A6%99%E6%99%95%E4%BA%86) — 1210.2万
+3. [甘肃会宁5.8级地震为何伤亡较重](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E4%BD%95%E4%BC%A4%E4%BA%A1%E8%BE%83%E9%87%8D) — 1209.8万
+4. [哈尔滨网红大雪人限定回归](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%BD%91%E7%BA%A2%E5%A4%A7%E9%9B%AA%E4%BA%BA%E9%99%90%E5%AE%9A%E5%9B%9E%E5%BD%92) — 1208.9万
+5. [三个维度读懂明年经济工作](https://www.douyin.com/search/%E4%B8%89%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C) — 1198.3万
+6. [迈阿密的“中国村”](https://www.douyin.com/search/%E8%BF%88%E9%98%BF%E5%AF%86%E7%9A%84%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9D%91%E2%80%9D) — 1186万
+7. [请选择你的跨年穿搭](https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 1179.5万
+8. [带你了解二十国集团](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2) — 1177万
+9. [会宁震后第一夜](https://www.douyin.com/search/%E4%BC%9A%E5%AE%81%E9%9C%87%E5%90%8E%E7%AC%AC%E4%B8%80%E5%A4%9C) — 1154.2万
+10. [一条视频带你回顾2026](https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026) — 1140.6万
 
 ### 小红书
 
