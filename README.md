@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-15 08:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-15 09:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [G20迈阿密峰会合影](https://s.weibo.com/weibo?q=%23G20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E5%90%88%E5%BD%B1%23) — 111.8万 · 新
-2. [买车买首饰消费税新规来了](https://s.weibo.com/weibo?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23) — 90.5万
-3. [脂肪含量超级高的6种肉](https://s.weibo.com/weibo?q=%23%E8%84%82%E8%82%AA%E5%90%AB%E9%87%8F%E8%B6%85%E7%BA%A7%E9%AB%98%E7%9A%846%E7%A7%8D%E8%82%89%23) — 87.6万
-4. [外媒聚焦G20中国方案](https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23) — 84.3万
-5. [儿子400元帽子被亲妈给牛犊戴上了](https://s.weibo.com/weibo?q=%23%E5%84%BF%E5%AD%90400%E5%85%83%E5%B8%BD%E5%AD%90%E8%A2%AB%E4%BA%B2%E5%A6%88%E7%BB%99%E7%89%9B%E7%8A%8A%E6%88%B4%E4%B8%8A%E4%BA%86%23) — 81.1万 · 新
-6. [DeepSeek正式发布新模型](https://s.weibo.com/weibo?q=%23DeepSeek%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E6%96%B0%E6%A8%A1%E5%9E%8B%23) — 80.6万
-7. [MingSkr单挑王1v1获胜](https://s.weibo.com/weibo?q=%23MingSkr%E5%8D%95%E6%8C%91%E7%8E%8B1v1%E8%8E%B7%E8%83%9C%23) — 76万 · 新
-8. [贾冰编辑记录](https://s.weibo.com/weibo?q=%23%E8%B4%BE%E5%86%B0%E7%BC%96%E8%BE%91%E8%AE%B0%E5%BD%95%23) — 74万 · 热
-9. [2026国剧盛典阵容发布](https://s.weibo.com/weibo?q=%232026%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E9%98%B5%E5%AE%B9%E5%8F%91%E5%B8%83%23) — 73.2万 · 新
-10. [男子假死了19年](https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E5%81%87%E6%AD%BB%E4%BA%8619%E5%B9%B4%23) — 72.2万
+1. [巴菲特遗嘱曝光](https://s.weibo.com/weibo?q=%23%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%81%97%E5%98%B1%E6%9B%9D%E5%85%89%23) — 115.8万 · 新
+2. [G20迈阿密峰会合影](https://s.weibo.com/weibo?q=%23G20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E5%90%88%E5%BD%B1%23) — 111.8万 · 新
+3. [买车买首饰消费税新规来了](https://s.weibo.com/weibo?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23) — 90.5万
+4. [脂肪含量超级高的6种肉](https://s.weibo.com/weibo?q=%23%E8%84%82%E8%82%AA%E5%90%AB%E9%87%8F%E8%B6%85%E7%BA%A7%E9%AB%98%E7%9A%846%E7%A7%8D%E8%82%89%23) — 87.6万
+5. [外媒聚焦G20中国方案](https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23) — 84.3万
+6. [儿子400元帽子被亲妈给牛犊戴上了](https://s.weibo.com/weibo?q=%23%E5%84%BF%E5%AD%90400%E5%85%83%E5%B8%BD%E5%AD%90%E8%A2%AB%E4%BA%B2%E5%A6%88%E7%BB%99%E7%89%9B%E7%8A%8A%E6%88%B4%E4%B8%8A%E4%BA%86%23) — 81.1万 · 新
+7. [DeepSeek正式发布新模型](https://s.weibo.com/weibo?q=%23DeepSeek%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E6%96%B0%E6%A8%A1%E5%9E%8B%23) — 80.6万
+8. [MingSkr单挑王1v1获胜](https://s.weibo.com/weibo?q=%23MingSkr%E5%8D%95%E6%8C%91%E7%8E%8B1v1%E8%8E%B7%E8%83%9C%23) — 76万 · 新
+9. [贾冰编辑记录](https://s.weibo.com/weibo?q=%23%E8%B4%BE%E5%86%B0%E7%BC%96%E8%BE%91%E8%AE%B0%E5%BD%95%23) — 74万 · 热
+10. [2026国剧盛典阵容发布](https://s.weibo.com/weibo?q=%232026%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E9%98%B5%E5%AE%B9%E5%8F%91%E5%B8%83%23) — 73.2万 · 新
 
 ### 抖音
 
@@ -34,7 +34,7 @@
 4. [带你了解二十国集团](https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2) — 1177万
 5. [会宁震后第一夜](https://www.douyin.com/search/%E4%BC%9A%E5%AE%81%E9%9C%87%E5%90%8E%E7%AC%AC%E4%B8%80%E5%A4%9C) — 1154.2万
 6. [一条视频带你回顾2026](https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026) — 1054.9万
-7. [民航局拟升级充电宝乘机要求](https://www.douyin.com/search/%E6%B0%91%E8%88%AA%E5%B1%80%E6%8B%9F%E5%8D%87%E7%BA%A7%E5%85%85%E7%94%B5%E5%AE%9D%E4%B9%98%E6%9C%BA%E8%A6%81%E6%B1%82) — 1025.7万
+7. [民航局拟升级充电宝乘机要求](https://www.douyin.com/search/%E6%B0%91%E8%88%AA%E5%B1%80%E6%8B%9F%E5%8D%87%E7%BA%A7%E5%85%85%E7%94%B5%E5%AE%9D%E4%B9%98%E6%9C%BA%E8%A6%81%E6%B1%82) — 1046.9万
 8. [在国外炼金子是什么体验](https://www.douyin.com/search/%E5%9C%A8%E5%9B%BD%E5%A4%96%E7%82%BC%E9%87%91%E5%AD%90%E6%98%AF%E4%BB%80%E4%B9%88%E4%BD%93%E9%AA%8C) — 934.9万
 9. [满脑子都是依然请你抱着我](https://www.douyin.com/search/%E6%BB%A1%E8%84%91%E5%AD%90%E9%83%BD%E6%98%AF%E4%BE%9D%E7%84%B6%E8%AF%B7%E4%BD%A0%E6%8A%B1%E7%9D%80%E6%88%91) — 921.2万
 10. [老外挑战深圳坐卡车到喀什](https://www.douyin.com/search/%E8%80%81%E5%A4%96%E6%8C%91%E6%88%98%E6%B7%B1%E5%9C%B3%E5%9D%90%E5%8D%A1%E8%BD%A6%E5%88%B0%E5%96%80%E4%BB%80) — 918.4万
