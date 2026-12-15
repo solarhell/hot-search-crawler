@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-16 04:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-16 05:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -34,10 +34,10 @@
 4. [G20经贸合作应因时而生与时俱进](https://www.douyin.com/search/G20%E7%BB%8F%E8%B4%B8%E5%90%88%E4%BD%9C%E5%BA%94%E5%9B%A0%E6%97%B6%E8%80%8C%E7%94%9F%E4%B8%8E%E6%97%B6%E4%BF%B1%E8%BF%9B) — 1202.6万
 5. [被一口肥嘟嘟鱼火锅香晕了](https://www.douyin.com/search/%E8%A2%AB%E4%B8%80%E5%8F%A3%E8%82%A5%E5%98%9F%E5%98%9F%E9%B1%BC%E7%81%AB%E9%94%85%E9%A6%99%E6%99%95%E4%BA%86) — 1089.9万
 6. [人类对于奶酪的开发不足1%](https://www.douyin.com/search/%E4%BA%BA%E7%B1%BB%E5%AF%B9%E4%BA%8E%E5%A5%B6%E9%85%AA%E7%9A%84%E5%BC%80%E5%8F%91%E4%B8%8D%E8%B6%B31%25) — 1082.7万
-7. [湖北宜昌多条高速因大雪管制](https://www.douyin.com/search/%E6%B9%96%E5%8C%97%E5%AE%9C%E6%98%8C%E5%A4%9A%E6%9D%A1%E9%AB%98%E9%80%9F%E5%9B%A0%E5%A4%A7%E9%9B%AA%E7%AE%A1%E5%88%B6) — 1077.1万
-8. [赵心童晋级苏格兰公开赛32强](https://www.douyin.com/search/%E8%B5%B5%E5%BF%83%E7%AB%A5%E6%99%8B%E7%BA%A7%E8%8B%8F%E6%A0%BC%E5%85%B0%E5%85%AC%E5%BC%80%E8%B5%9B32%E5%BC%BA) — 963.5万
-9. [甘肃会宁5.8级地震为何伤亡较重](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E4%BD%95%E4%BC%A4%E4%BA%A1%E8%BE%83%E9%87%8D) — 943.7万
-10. [我国多领域重大工程传来好消息](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E5%A4%9A%E9%A2%86%E5%9F%9F%E9%87%8D%E5%A4%A7%E5%B7%A5%E7%A8%8B%E4%BC%A0%E6%9D%A5%E5%A5%BD%E6%B6%88%E6%81%AF) — 943.6万
+7. [湖北宜昌多条高速因大雪管制](https://www.douyin.com/search/%E6%B9%96%E5%8C%97%E5%AE%9C%E6%98%8C%E5%A4%9A%E6%9D%A1%E9%AB%98%E9%80%9F%E5%9B%A0%E5%A4%A7%E9%9B%AA%E7%AE%A1%E5%88%B6) — 1082.6万
+8. [国防部：美国民众不会为台湾而战](https://www.douyin.com/search/%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E4%B8%8D%E4%BC%9A%E4%B8%BA%E5%8F%B0%E6%B9%BE%E8%80%8C%E6%88%98) — 1064.2万
+9. [赵心童晋级苏格兰公开赛32强](https://www.douyin.com/search/%E8%B5%B5%E5%BF%83%E7%AB%A5%E6%99%8B%E7%BA%A7%E8%8B%8F%E6%A0%BC%E5%85%B0%E5%85%AC%E5%BC%80%E8%B5%9B32%E5%BC%BA) — 963.5万
+10. [甘肃会宁5.8级地震为何伤亡较重](https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E4%BD%95%E4%BC%A4%E4%BA%A1%E8%BE%83%E9%87%8D) — 943.7万
 
 ### 小红书
 
