@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-17 01:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-17 02:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -28,16 +28,16 @@
 
 ### 抖音
 
-1. [约基奇莫兰特双双遭驱逐](https://www.douyin.com/search/%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%8E%AB%E5%85%B0%E7%89%B9%E5%8F%8C%E5%8F%8C%E9%81%AD%E9%A9%B1%E9%80%90) — 1218.1万
+1. [约基奇莫兰特双双遭驱逐](https://www.douyin.com/search/%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%8E%AB%E5%85%B0%E7%89%B9%E5%8F%8C%E5%8F%8C%E9%81%AD%E9%A9%B1%E9%80%90) — 1221.5万
 2. [巴黎圣日耳曼vs马梅洛迪日落](https://www.douyin.com/search/%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%97%A5%E8%80%B3%E6%9B%BCvs%E9%A9%AC%E6%A2%85%E6%B4%9B%E8%BF%AA%E6%97%A5%E8%90%BD) — 1191.3万
 3. [从这些展会读懂中国机遇](https://www.douyin.com/search/%E4%BB%8E%E8%BF%99%E4%BA%9B%E5%B1%95%E4%BC%9A%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E6%9C%BA%E9%81%87) — 1158.7万
 4. [浙BA宁波87:83战胜杭州](https://www.douyin.com/search/%E6%B5%99BA%E5%AE%81%E6%B3%A287:83%E6%88%98%E8%83%9C%E6%9D%AD%E5%B7%9E) — 1118.2万
 5. [我的年度总结是吃好玩好](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E6%98%AF%E5%90%83%E5%A5%BD%E7%8E%A9%E5%A5%BD) — 1112.2万
-6. [一觉醒来抖音火花开花了](https://www.douyin.com/search/%E4%B8%80%E8%A7%89%E9%86%92%E6%9D%A5%E6%8A%96%E9%9F%B3%E7%81%AB%E8%8A%B1%E5%BC%80%E8%8A%B1%E4%BA%86) — 1059.1万
-7. [奶龙IP方发布维权律师声明](https://www.douyin.com/search/%E5%A5%B6%E9%BE%99IP%E6%96%B9%E5%8F%91%E5%B8%83%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A3%B0%E6%98%8E) — 1025.9万
-8. [许宏宇用Seedance创作AI短片](https://www.douyin.com/search/%E8%AE%B8%E5%AE%8F%E5%AE%87%E7%94%A8Seedance%E5%88%9B%E4%BD%9CAI%E7%9F%AD%E7%89%87) — 1019.8万
-9. [哈尔滨冰雪大世界正式开园](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E6%AD%A3%E5%BC%8F%E5%BC%80%E5%9B%AD) — 865万
-10. [全国产超节点刷新性能纪录](https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E4%BA%A7%E8%B6%85%E8%8A%82%E7%82%B9%E5%88%B7%E6%96%B0%E6%80%A7%E8%83%BD%E7%BA%AA%E5%BD%95) — 861.9万
+6. [白小纯和平精英刺激杯被淘汰](https://www.douyin.com/search/%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%88%BA%E6%BF%80%E6%9D%AF%E8%A2%AB%E6%B7%98%E6%B1%B0) — 1101.8万
+7. [一觉醒来抖音火花开花了](https://www.douyin.com/search/%E4%B8%80%E8%A7%89%E9%86%92%E6%9D%A5%E6%8A%96%E9%9F%B3%E7%81%AB%E8%8A%B1%E5%BC%80%E8%8A%B1%E4%BA%86) — 1059.1万
+8. [奶龙IP方发布维权律师声明](https://www.douyin.com/search/%E5%A5%B6%E9%BE%99IP%E6%96%B9%E5%8F%91%E5%B8%83%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A3%B0%E6%98%8E) — 1025.9万
+9. [许宏宇用Seedance创作AI短片](https://www.douyin.com/search/%E8%AE%B8%E5%AE%8F%E5%AE%87%E7%94%A8Seedance%E5%88%9B%E4%BD%9CAI%E7%9F%AD%E7%89%87) — 1019.8万
+10. [哈尔滨冰雪大世界正式开园](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E6%AD%A3%E5%BC%8F%E5%BC%80%E5%9B%AD) — 865万
 
 ### 小红书
 
