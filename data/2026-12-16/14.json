@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-16T14:24:28.558927474+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-16T14:24:29.753374127+08:00",
+      "elapsed_ms": 1194,
+      "items": [
+        {
+          "rank": 1,
+          "title": "中美元首达成重要共识",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BE%BE%E6%88%90%E9%87%8D%E8%A6%81%E5%85%B1%E8%AF%86%23",
+          "hot": 1064568
+        },
+        {
+          "rank": 2,
+          "title": "复联5遭差评",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%8D%E8%81%945%E9%81%AD%E5%B7%AE%E8%AF%84%23",
+          "hot": 778830,
+          "tag": "新"
+        },
+        {
+          "rank": 3,
+          "title": "2026大国重器名场面",
+          "url": "https://s.weibo.com/weibo?q=%232026%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%90%8D%E5%9C%BA%E9%9D%A2%23",
+          "hot": 629625
+        },
+        {
+          "rank": 4,
+          "title": "美方不支持台湾地区领导人的想法举动",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E6%96%B9%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E6%83%B3%E6%B3%95%E4%B8%BE%E5%8A%A8%23",
+          "hot": 618439,
+          "tag": "新"
+        },
+        {
+          "rank": 5,
+          "title": "美国家犬代孕生下灭绝1万多年恐狼",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AE%B6%E7%8A%AC%E4%BB%A3%E5%AD%95%E7%94%9F%E4%B8%8B%E7%81%AD%E7%BB%9D1%E4%B8%87%E5%A4%9A%E5%B9%B4%E6%81%90%E7%8B%BC%23",
+          "hot": 606662
+        },
+        {
+          "rank": 6,
+          "title": "AG官宣春季赛大名单",
+          "url": "https://s.weibo.com/weibo?q=%23AG%E5%AE%98%E5%AE%A3%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%A4%A7%E5%90%8D%E5%8D%95%23",
+          "hot": 395659,
+          "tag": "新"
+        },
+        {
+          "rank": 7,
+          "title": "白小纯怎么感觉我变菜了",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%80%8E%E4%B9%88%E6%84%9F%E8%A7%89%E6%88%91%E5%8F%98%E8%8F%9C%E4%BA%86%23",
+          "hot": 342413
+        },
+        {
+          "rank": 8,
+          "title": "TEC训练赛五局零杀",
+          "url": "https://s.weibo.com/weibo?q=%23TEC%E8%AE%AD%E7%BB%83%E8%B5%9B%E4%BA%94%E5%B1%80%E9%9B%B6%E6%9D%80%23",
+          "hot": 340885
+        },
+        {
+          "rank": 9,
+          "title": "DYG大名单",
+          "url": "https://s.weibo.com/weibo?q=%23DYG%E5%A4%A7%E5%90%8D%E5%8D%95%23",
+          "hot": 326940,
+          "tag": "新"
+        },
+        {
+          "rank": 10,
+          "title": "龙餐馆进入奥斯卡国际影片短名单",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BE%99%E9%A4%90%E9%A6%86%E8%BF%9B%E5%85%A5%E5%A5%A5%E6%96%AF%E5%8D%A1%E5%9B%BD%E9%99%85%E5%BD%B1%E7%89%87%E7%9F%AD%E5%90%8D%E5%8D%95%23",
+          "hot": 321248,
+          "tag": "电影"
+        },
+        {
+          "rank": 11,
+          "title": "咸鱼飞升",
+          "url": "https://s.weibo.com/weibo?q=%E5%92%B8%E9%B1%BC%E9%A3%9E%E5%8D%87",
+          "hot": 308567,
+          "tag": "热"
+        },
+        {
+          "rank": 12,
+          "title": "金晨和王楚然同上节目黄景瑜的态度",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E5%92%8C%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%90%8C%E4%B8%8A%E8%8A%82%E7%9B%AE%E9%BB%84%E6%99%AF%E7%91%9C%E7%9A%84%E6%80%81%E5%BA%A6%23",
+          "hot": 302746,
+          "tag": "综艺"
+        },
+        {
+          "rank": 13,
+          "title": "老人帮继子还债80万后立遗嘱给亲生女",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%80%81%E4%BA%BA%E5%B8%AE%E7%BB%A7%E5%AD%90%E8%BF%98%E5%80%BA80%E4%B8%87%E5%90%8E%E7%AB%8B%E9%81%97%E5%98%B1%E7%BB%99%E4%BA%B2%E7%94%9F%E5%A5%B3%23",
+          "hot": 286767
+        },
+        {
+          "rank": 14,
+          "title": "美国一公司宣布复活了灭绝万年的恐狼",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80%E5%85%AC%E5%8F%B8%E5%AE%A3%E5%B8%83%E5%A4%8D%E6%B4%BB%E4%BA%86%E7%81%AD%E7%BB%9D%E4%B8%87%E5%B9%B4%E7%9A%84%E6%81%90%E7%8B%BC%23",
+          "hot": 286434
+        },
+        {
+          "rank": 15,
+          "title": "全红婵滑雪天赋有多炸裂",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E7%BA%A2%E5%A9%B5%E6%BB%91%E9%9B%AA%E5%A4%A9%E8%B5%8B%E6%9C%89%E5%A4%9A%E7%82%B8%E8%A3%82%23",
+          "hot": 274480
+        },
+        {
+          "rank": 16,
+          "title": "花2万矫正儿子跳河两月父母才知情",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%8A%B12%E4%B8%87%E7%9F%AB%E6%AD%A3%E5%84%BF%E5%AD%90%E8%B7%B3%E6%B2%B3%E4%B8%A4%E6%9C%88%E7%88%B6%E6%AF%8D%E6%89%8D%E7%9F%A5%E6%83%85%23",
+          "hot": 272614
+        },
+        {
+          "rank": 17,
+          "title": "迪丽热巴商业价值断层",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%E5%95%86%E4%B8%9A%E4%BB%B7%E5%80%BC%E6%96%AD%E5%B1%82%23",
+          "hot": 267564
+        },
+        {
+          "rank": 18,
+          "title": "A股",
+          "url": "https://s.weibo.com/weibo?q=A%E8%82%A1",
+          "hot": 237126
+        },
+        {
+          "rank": 19,
+          "title": "GPT6.3Astra猜手机密码",
+          "url": "https://s.weibo.com/weibo?q=GPT6.3Astra%E7%8C%9C%E6%89%8B%E6%9C%BA%E5%AF%86%E7%A0%81",
+          "hot": 233295
+        },
+        {
+          "rank": 20,
+          "title": "2026优酷一年三爆剧",
+          "url": "https://s.weibo.com/weibo?q=%232026%E4%BC%98%E9%85%B7%E4%B8%80%E5%B9%B4%E4%B8%89%E7%88%86%E5%89%A7%23",
+          "hot": 231479,
+          "tag": "新"
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-16T14:24:29.988979027+08:00",
+      "elapsed_ms": 1429,
+      "items": [
+        {
+          "rank": 1,
+          "title": "我的年度总结是吃好玩好",
+          "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E6%98%AF%E5%90%83%E5%A5%BD%E7%8E%A9%E5%A5%BD",
+          "hot": 12117426,
+          "extra": {
+            "label": 5,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2808252",
+            "event_time": 1797324428
+          }
+        },
+        {
+          "rank": 2,
+          "title": "奶茶界正式迎来超长时代",
+          "url": "https://www.douyin.com/search/%E5%A5%B6%E8%8C%B6%E7%95%8C%E6%AD%A3%E5%BC%8F%E8%BF%8E%E6%9D%A5%E8%B6%85%E9%95%BF%E6%97%B6%E4%BB%A3",
+          "hot": 11209561,
+          "extra": {
+            "label": 1,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2810273",
+            "event_time": 1797394366
+          }
+        },
+        {
+          "rank": 3,
+          "title": "数看11月国民经济成绩单",
+          "url": "https://www.douyin.com/search/%E6%95%B0%E7%9C%8B11%E6%9C%88%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E6%88%90%E7%BB%A9%E5%8D%95",
+          "hot": 10759119,
+          "extra": {
+            "label": 3,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2809982",
+            "event_time": 1797389352
+          }
+        },
+        {
+          "rank": 4,
+          "title": "人类对于奶酪的开发不足1%",
+          "url": "https://www.douyin.com/search/%E4%BA%BA%E7%B1%BB%E5%AF%B9%E4%BA%8E%E5%A5%B6%E9%85%AA%E7%9A%84%E5%BC%80%E5%8F%91%E4%B8%8D%E8%B6%B31%25",
+          "hot": 10674490,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2808733",
+            "event_time": 1797334411,
+            "label": 3,
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 5,
+          "title": "被一口肥嘟嘟鱼火锅香晕了",
+          "url": "https://www.douyin.com/search/%E8%A2%AB%E4%B8%80%E5%8F%A3%E8%82%A5%E5%98%9F%E5%98%9F%E9%B1%BC%E7%81%AB%E9%94%85%E9%A6%99%E6%99%95%E4%BA%86",
+          "hot": 10076772,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2808275",
+            "event_time": 1797325016
+          }
+        },
+        {
+          "rank": 6,
+          "title": "国防部批日本推进新型军国主义",
+          "url": "https://www.douyin.com/search/%E5%9B%BD%E9%98%B2%E9%83%A8%E6%89%B9%E6%97%A5%E6%9C%AC%E6%8E%A8%E8%BF%9B%E6%96%B0%E5%9E%8B%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89",
+          "hot": 9932150,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2808064",
+            "event_time": 1797321293,
+            "video_count": 4
+          }
+        },
+        {
+          "rank": 7,
+          "title": "拉夫罗夫G20回应默茨纳粹言论",
+          "url": "https://www.douyin.com/search/%E6%8B%89%E5%A4%AB%E7%BD%97%E5%A4%ABG20%E5%9B%9E%E5%BA%94%E9%BB%98%E8%8C%A8%E7%BA%B3%E7%B2%B9%E8%A8%80%E8%AE%BA",
+          "hot": 8881712,
+          "extra": {
+            "sentence_id": "2809973",
+            "event_time": 1797389228,
+            "label": 1,
+            "video_count": 2,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 8,
+          "title": "消费税后移对消费者有何影响",
+          "url": "https://www.douyin.com/search/%E6%B6%88%E8%B4%B9%E7%A8%8E%E5%90%8E%E7%A7%BB%E5%AF%B9%E6%B6%88%E8%B4%B9%E8%80%85%E6%9C%89%E4%BD%95%E5%BD%B1%E5%93%8D",
+          "hot": 8648193,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2807304",
+            "event_time": 1797306203,
+            "label": 3,
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 9,
+          "title": "哈尔滨冰雪大世界正式开园",
+          "url": "https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E6%AD%A3%E5%BC%8F%E5%BC%80%E5%9B%AD",
+          "hot": 8010976,
+          "extra": {
+            "label": 3,
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2809452",
+            "event_time": 1797380004
+          }
+        },
+        {
+          "rank": 10,
+          "title": "11月辟谣榜",
+          "url": "https://www.douyin.com/search/11%E6%9C%88%E8%BE%9F%E8%B0%A3%E6%A6%9C",
+          "hot": 7849287,
+          "extra": {
+            "event_time": 1797340836,
+            "label": 16,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2808998"
+          }
+        },
+        {
+          "rank": 11,
+          "title": "马刺客场117:113险胜骑士",
+          "url": "https://www.douyin.com/search/%E9%A9%AC%E5%88%BA%E5%AE%A2%E5%9C%BA117:113%E9%99%A9%E8%83%9C%E9%AA%91%E5%A3%AB",
+          "hot": 7827965,
+          "extra": {
+            "label": 1,
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2810253",
+            "event_time": 1797393839
+          }
+        },
+        {
+          "rank": 12,
+          "title": "原神7.3版本更新",
+          "url": "https://www.douyin.com/search/%E5%8E%9F%E7%A5%9E7.3%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0",
+          "hot": 7826854,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2809648",
+            "event_time": 1797384447,
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 13,
+          "title": "所有人进入大雨时代文王篇",
+          "url": "https://www.douyin.com/search/%E6%89%80%E6%9C%89%E4%BA%BA%E8%BF%9B%E5%85%A5%E5%A4%A7%E9%9B%A8%E6%97%B6%E4%BB%A3%E6%96%87%E7%8E%8B%E7%AF%87",
+          "hot": 7821540,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2807869",
+            "event_time": 1797317771
+          }
+        },
+        {
+          "rank": 14,
+          "title": "雪场涂鸦小赛",
+          "url": "https://www.douyin.com/search/%E9%9B%AA%E5%9C%BA%E6%B6%82%E9%B8%A6%E5%B0%8F%E8%B5%9B",
+          "hot": 7812343,
+          "extra": {
+            "event_time": 1797332399,
+            "label": 9,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2808631"
+          }
+        },
+        {
+          "rank": 15,
+          "title": "复仇者联盟5正式上映",
+          "url": "https://www.douyin.com/search/%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E6%AD%A3%E5%BC%8F%E4%B8%8A%E6%98%A0",
+          "hot": 7804309,
+          "extra": {
+            "label": 8,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2809930",
+            "event_time": 1797388624
+          }
+        },
+        {
+          "rank": 16,
+          "title": "此刻的生活大结局",
+          "url": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A4%A7%E7%BB%93%E5%B1%80",
+          "hot": 7802006,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2808873",
+            "event_time": 1797337629,
+            "label": 5
+          }
+        },
+        {
+          "rank": 17,
+          "title": "风景这边独好热播",
+          "url": "https://www.douyin.com/search/%E9%A3%8E%E6%99%AF%E8%BF%99%E8%BE%B9%E7%8B%AC%E5%A5%BD%E7%83%AD%E6%92%AD",
+          "hot": 7799008,
+          "extra": {
+            "event_time": 1797392512,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2810181"
+          }
+        },
+        {
+          "rank": 18,
+          "title": "龙餐馆入围奥斯卡国际影片短名单",
+          "url": "https://www.douyin.com/search/%E9%BE%99%E9%A4%90%E9%A6%86%E5%85%A5%E5%9B%B4%E5%A5%A5%E6%96%AF%E5%8D%A1%E5%9B%BD%E9%99%85%E5%BD%B1%E7%89%87%E7%9F%AD%E5%90%8D%E5%8D%95",
+          "hot": 7793602,
+          "extra": {
+            "video_count": 8,
+            "discuss_video_count": 1,
+            "sentence_id": "2809707",
+            "event_time": 1797386343
+          }
+        },
+        {
+          "rank": 19,
+          "title": "南京梧桐大道的雪景封神了",
+          "url": "https://www.douyin.com/search/%E5%8D%97%E4%BA%AC%E6%A2%A7%E6%A1%90%E5%A4%A7%E9%81%93%E7%9A%84%E9%9B%AA%E6%99%AF%E5%B0%81%E7%A5%9E%E4%BA%86",
+          "hot": 7790986,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2809606",
+            "event_time": 1797383982
+          }
+        },
+        {
+          "rank": 20,
+          "title": "为何湖北等地雪这么大",
+          "url": "https://www.douyin.com/search/%E4%B8%BA%E4%BD%95%E6%B9%96%E5%8C%97%E7%AD%89%E5%9C%B0%E9%9B%AA%E8%BF%99%E4%B9%88%E5%A4%A7",
+          "hot": 7780185,
+          "extra": {
+            "event_time": 1797393846,
+            "label": 1,
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2810254"
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-16T14:24:29.129553244+08:00",
+      "elapsed_ms": 570,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
