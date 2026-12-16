@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-17 02:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-17 03:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -37,7 +37,7 @@
 7. [一觉醒来抖音火花开花了](https://www.douyin.com/search/%E4%B8%80%E8%A7%89%E9%86%92%E6%9D%A5%E6%8A%96%E9%9F%B3%E7%81%AB%E8%8A%B1%E5%BC%80%E8%8A%B1%E4%BA%86) — 1059.1万
 8. [奶龙IP方发布维权律师声明](https://www.douyin.com/search/%E5%A5%B6%E9%BE%99IP%E6%96%B9%E5%8F%91%E5%B8%83%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A3%B0%E6%98%8E) — 1025.9万
 9. [许宏宇用Seedance创作AI短片](https://www.douyin.com/search/%E8%AE%B8%E5%AE%8F%E5%AE%87%E7%94%A8Seedance%E5%88%9B%E4%BD%9CAI%E7%9F%AD%E7%89%87) — 1019.8万
-10. [哈尔滨冰雪大世界正式开园](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E6%AD%A3%E5%BC%8F%E5%BC%80%E5%9B%AD) — 865万
+10. [豆包工作日活突破1200万](https://www.douyin.com/search/%E8%B1%86%E5%8C%85%E5%B7%A5%E4%BD%9C%E6%97%A5%E6%B4%BB%E7%AA%81%E7%A0%B41200%E4%B8%87) — 869.8万
 
 ### 小红书
 
