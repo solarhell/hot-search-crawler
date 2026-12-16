@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-16 07:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-16 08:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [高市早苗G20尴尬之行](https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E5%B0%B4%E5%B0%AC%E4%B9%8B%E8%A1%8C%23) — 85.8万
-2. [新国标充电宝卖到400元](https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83%23) — 85万
+1. [新国标充电宝卖到400元](https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83%23) — 111万
+2. [高市早苗G20尴尬之行](https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E5%B0%B4%E5%B0%AC%E4%B9%8B%E8%A1%8C%23) — 85.8万
 3. [中国农产品进口的G20朋友圈](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%BA%A7%E5%93%81%E8%BF%9B%E5%8F%A3%E7%9A%84G20%E6%9C%8B%E5%8F%8B%E5%9C%88%23) — 82.3万
 4. [野猫回应打假赛](https://s.weibo.com/weibo?q=%23%E9%87%8E%E7%8C%AB%E5%9B%9E%E5%BA%94%E6%89%93%E5%81%87%E8%B5%9B%23) — 82.1万 · 新
 5. [AI或让癌症3年内迎来突破](https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4) — 79.1万
-6. [suk直播ob白小纯抽靶](https://s.weibo.com/weibo?q=%23suk%E7%9B%B4%E6%92%ADob%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%8A%BD%E9%9D%B6%23) — 77.7万
-7. [复联5口碑堪比黑暗骑士](https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E5%A0%AA%E6%AF%94%E9%BB%91%E6%9A%97%E9%AA%91%E5%A3%AB) — 76.4万
-8. [穿羽绒服两层比穿多层更暖](https://s.weibo.com/weibo?q=%23%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E7%A9%BF%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96%23) — 74.1万
-9. [此刻的生活大结局](https://s.weibo.com/weibo?q=%23%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A4%A7%E7%BB%93%E5%B1%80%23) — 71.2万 · 剧集
-10. [G20](https://s.weibo.com/weibo?q=%23G20%23) — 70.8万
+6. [红果免广告费变回原价谁还能用得起](https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%9E%9C%E5%85%8D%E5%B9%BF%E5%91%8A%E8%B4%B9%E5%8F%98%E5%9B%9E%E5%8E%9F%E4%BB%B7%E8%B0%81%E8%BF%98%E8%83%BD%E7%94%A8%E5%BE%97%E8%B5%B7%23) — 78.5万 · 新
+7. [suk直播ob白小纯抽靶](https://s.weibo.com/weibo?q=%23suk%E7%9B%B4%E6%92%ADob%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%8A%BD%E9%9D%B6%23) — 77.7万
+8. [复联5口碑堪比黑暗骑士](https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E5%A0%AA%E6%AF%94%E9%BB%91%E6%9A%97%E9%AA%91%E5%A3%AB) — 76.4万
+9. [穿羽绒服两层比穿多层更暖](https://s.weibo.com/weibo?q=%23%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E7%A9%BF%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96%23) — 74.1万
+10. [此刻的生活大结局](https://s.weibo.com/weibo?q=%23%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A4%A7%E7%BB%93%E5%B1%80%23) — 71.2万 · 剧集
 
 ### 抖音
 
 1. [习近平将同特朗普举行会晤](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%90%8C%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4) — 1210.3万
-2. [一条视频带你回顾2026](https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026) — 1210.1万
-3. [国防部批日本推进新型军国主义](https://www.douyin.com/search/%E5%9B%BD%E9%98%B2%E9%83%A8%E6%89%B9%E6%97%A5%E6%9C%AC%E6%8E%A8%E8%BF%9B%E6%96%B0%E5%9E%8B%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89) — 1210万
-4. [我的年度总结是吃好玩好](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E6%98%AF%E5%90%83%E5%A5%BD%E7%8E%A9%E5%A5%BD) — 1210万
-5. [G20经贸合作应因时而生与时俱进](https://www.douyin.com/search/G20%E7%BB%8F%E8%B4%B8%E5%90%88%E4%BD%9C%E5%BA%94%E5%9B%A0%E6%97%B6%E8%80%8C%E7%94%9F%E4%B8%8E%E6%97%B6%E4%BF%B1%E8%BF%9B) — 1208.6万
-6. [湖北宜昌多条高速因大雪管制](https://www.douyin.com/search/%E6%B9%96%E5%8C%97%E5%AE%9C%E6%98%8C%E5%A4%9A%E6%9D%A1%E9%AB%98%E9%80%9F%E5%9B%A0%E5%A4%A7%E9%9B%AA%E7%AE%A1%E5%88%B6) — 1182万
-7. [被一口肥嘟嘟鱼火锅香晕了](https://www.douyin.com/search/%E8%A2%AB%E4%B8%80%E5%8F%A3%E8%82%A5%E5%98%9F%E5%98%9F%E9%B1%BC%E7%81%AB%E9%94%85%E9%A6%99%E6%99%95%E4%BA%86) — 1089.9万
-8. [国防部：美国民众不会为台湾而战](https://www.douyin.com/search/%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E4%B8%8D%E4%BC%9A%E4%B8%BA%E5%8F%B0%E6%B9%BE%E8%80%8C%E6%88%98) — 1085.2万
-9. [人类对于奶酪的开发不足1%](https://www.douyin.com/search/%E4%BA%BA%E7%B1%BB%E5%AF%B9%E4%BA%8E%E5%A5%B6%E9%85%AA%E7%9A%84%E5%BC%80%E5%8F%91%E4%B8%8D%E8%B6%B31%25) — 1082.7万
-10. [赵心童晋级苏格兰公开赛32强](https://www.douyin.com/search/%E8%B5%B5%E5%BF%83%E7%AB%A5%E6%99%8B%E7%BA%A7%E8%8B%8F%E6%A0%BC%E5%85%B0%E5%85%AC%E5%BC%80%E8%B5%9B32%E5%BC%BA) — 963.5万
+2. [习近平同特朗普举行会晤](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4) — 1210.3万
+3. [国防部批日本推进新型军国主义](https://www.douyin.com/search/%E5%9B%BD%E9%98%B2%E9%83%A8%E6%89%B9%E6%97%A5%E6%9C%AC%E6%8E%A8%E8%BF%9B%E6%96%B0%E5%9E%8B%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89) — 1210.1万
+4. [一条视频带你回顾2026](https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026) — 1210.1万
+5. [我的年度总结是吃好玩好](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E6%98%AF%E5%90%83%E5%A5%BD%E7%8E%A9%E5%A5%BD) — 1210万
+6. [G20经贸合作应因时而生与时俱进](https://www.douyin.com/search/G20%E7%BB%8F%E8%B4%B8%E5%90%88%E4%BD%9C%E5%BA%94%E5%9B%A0%E6%97%B6%E8%80%8C%E7%94%9F%E4%B8%8E%E6%97%B6%E4%BF%B1%E8%BF%9B) — 1210万
+7. [湖北宜昌多条高速因大雪管制](https://www.douyin.com/search/%E6%B9%96%E5%8C%97%E5%AE%9C%E6%98%8C%E5%A4%9A%E6%9D%A1%E9%AB%98%E9%80%9F%E5%9B%A0%E5%A4%A7%E9%9B%AA%E7%AE%A1%E5%88%B6) — 1182万
+8. [被一口肥嘟嘟鱼火锅香晕了](https://www.douyin.com/search/%E8%A2%AB%E4%B8%80%E5%8F%A3%E8%82%A5%E5%98%9F%E5%98%9F%E9%B1%BC%E7%81%AB%E9%94%85%E9%A6%99%E6%99%95%E4%BA%86) — 1111.8万
+9. [国防部：美国民众不会为台湾而战](https://www.douyin.com/search/%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E4%B8%8D%E4%BC%9A%E4%B8%BA%E5%8F%B0%E6%B9%BE%E8%80%8C%E6%88%98) — 1085.2万
+10. [人类对于奶酪的开发不足1%](https://www.douyin.com/search/%E4%BA%BA%E7%B1%BB%E5%AF%B9%E4%BA%8E%E5%A5%B6%E9%85%AA%E7%9A%84%E5%BC%80%E5%8F%91%E4%B8%8D%E8%B6%B31%25) — 1082.7万
 
 ### 小红书
 
