@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-17 16:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-17 17:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -29,7 +29,7 @@
 ### 抖音
 
 1. [约基奇莫兰特双双遭驱逐](https://www.douyin.com/search/%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%8E%AB%E5%85%B0%E7%89%B9%E5%8F%8C%E5%8F%8C%E9%81%AD%E9%A9%B1%E9%80%90) — 1221.5万
-2. [羊年春晚主题主标识发布](https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E4%B8%BB%E6%A0%87%E8%AF%86%E5%8F%91%E5%B8%83) — 1197万
+2. [羊年春晚主题主标识发布](https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E4%B8%BB%E6%A0%87%E8%AF%86%E5%8F%91%E5%B8%83) — 1203.3万
 3. [巴黎圣日耳曼vs马梅洛迪日落](https://www.douyin.com/search/%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%97%A5%E8%80%B3%E6%9B%BCvs%E9%A9%AC%E6%A2%85%E6%B4%9B%E8%BF%AA%E6%97%A5%E8%90%BD) — 1191.3万
 4. [特朗普：愿向中国出口更多芯片](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87) — 1179.4万
 5. [菲副总统莎拉弹劾案今日裁决](https://www.douyin.com/search/%E8%8F%B2%E5%89%AF%E6%80%BB%E7%BB%9F%E8%8E%8E%E6%8B%89%E5%BC%B9%E5%8A%BE%E6%A1%88%E4%BB%8A%E6%97%A5%E8%A3%81%E5%86%B3) — 1170.6万
