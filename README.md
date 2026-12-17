@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-17 19:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-17 20:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -20,11 +20,11 @@
 3. [羊年春晚官宣](https://s.weibo.com/weibo?q=%23%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%AE%98%E5%AE%A3%23) — 316.2万 · 新
 4. [白小纯赢了凌杀](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%B5%A2%E4%BA%86%E5%87%8C%E6%9D%80) — 158.3万 · 新
 5. [圆明园出现罕见冰蝴蝶景观](https://s.weibo.com/weibo?q=%23%E5%9C%86%E6%98%8E%E5%9B%AD%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E5%86%B0%E8%9D%B4%E8%9D%B6%E6%99%AF%E8%A7%82%23) — 116.4万 · 新
-6. [高市早苗被35分钟日美会谈泼冷水](https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%A2%AB35%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E6%B3%BC%E5%86%B7%E6%B0%B4%23) — 111.7万
-7. [以军误击致联合国维和人员死亡](https://s.weibo.com/weibo?q=%23%E4%BB%A5%E5%86%9B%E8%AF%AF%E5%87%BB%E8%87%B4%E8%81%94%E5%90%88%E5%9B%BD%E7%BB%B4%E5%92%8C%E4%BA%BA%E5%91%98%E6%AD%BB%E4%BA%A1%23) — 110.6万 · 新
-8. [高市早苗直呼意大利总理名字引群嘲](https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E7%9B%B4%E5%91%BC%E6%84%8F%E5%A4%A7%E5%88%A9%E6%80%BB%E7%90%86%E5%90%8D%E5%AD%97%E5%BC%95%E7%BE%A4%E5%98%B2%23) — 107.7万 · 新
-9. [孩子越养才越有感情](https://s.weibo.com/weibo?q=%E5%AD%A9%E5%AD%90%E8%B6%8A%E5%85%BB%E6%89%8D%E8%B6%8A%E6%9C%89%E6%84%9F%E6%83%85) — 107.1万 · 新
-10. [Suk回应TEC无缘刺激杯决赛](https://s.weibo.com/weibo?q=%23Suk%E5%9B%9E%E5%BA%94TEC%E6%97%A0%E7%BC%98%E5%88%BA%E6%BF%80%E6%9D%AF%E5%86%B3%E8%B5%9B%23) — 94.7万 · 新
+6. [星星人春晚吉祥物](https://s.weibo.com/weibo?q=%23%E6%98%9F%E6%98%9F%E4%BA%BA%E6%98%A5%E6%99%9A%E5%90%89%E7%A5%A5%E7%89%A9%23) — 113.5万 · 新
+7. [高市早苗被35分钟日美会谈泼冷水](https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%A2%AB35%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E6%B3%BC%E5%86%B7%E6%B0%B4%23) — 111.7万
+8. [以军误击致联合国维和人员死亡](https://s.weibo.com/weibo?q=%23%E4%BB%A5%E5%86%9B%E8%AF%AF%E5%87%BB%E8%87%B4%E8%81%94%E5%90%88%E5%9B%BD%E7%BB%B4%E5%92%8C%E4%BA%BA%E5%91%98%E6%AD%BB%E4%BA%A1%23) — 110.6万 · 新
+9. [高市早苗直呼意大利总理名字引群嘲](https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E7%9B%B4%E5%91%BC%E6%84%8F%E5%A4%A7%E5%88%A9%E6%80%BB%E7%90%86%E5%90%8D%E5%AD%97%E5%BC%95%E7%BE%A4%E5%98%B2%23) — 107.7万 · 新
+10. [孩子越养才越有感情](https://s.weibo.com/weibo?q=%E5%AD%A9%E5%AD%90%E8%B6%8A%E5%85%BB%E6%89%8D%E8%B6%8A%E6%9C%89%E6%84%9F%E6%83%85) — 107.1万 · 新
 
 ### 抖音
 
