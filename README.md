@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-18 09:00**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-18 10:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [上海女子买54元彩票中1717万大奖](https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%AD%90%E4%B9%B054%E5%85%83%E5%BD%A9%E7%A5%A8%E4%B8%AD1717%E4%B8%87%E5%A4%A7%E5%A5%96%23) — 115万 · 新
-2. [白小纯凌杀被通知延期](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%87%8C%E6%9D%80%E8%A2%AB%E9%80%9A%E7%9F%A5%E5%BB%B6%E6%9C%9F) — 112.7万 · 新
-3. [官方通报哈尔滨猪肉事件](https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%23) — 96.6万 · 新
-4. [一天三顿热饭把德国女友逼疯了](https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF%E4%BA%86) — 91.6万
-5. [女子被领导叫乖宝5年确诊抑郁](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%A2%86%E5%AF%BC%E5%8F%AB%E4%B9%96%E5%AE%9D5%E5%B9%B4%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81%23) — 86万 · 新
-6. [统筹好近中远期发展](https://s.weibo.com/weibo?q=%23%E7%BB%9F%E7%AD%B9%E5%A5%BD%E8%BF%91%E4%B8%AD%E8%BF%9C%E6%9C%9F%E5%8F%91%E5%B1%95%23) — 73.3万
-7. [LGD老板回应凌杀比赛争议](https://s.weibo.com/weibo?q=%23LGD%E8%80%81%E6%9D%BF%E5%9B%9E%E5%BA%94%E5%87%8C%E6%9D%80%E6%AF%94%E8%B5%9B%E4%BA%89%E8%AE%AE%23) — 71.4万 · 新
-8. [杨紫内娱唯一拥有四大平台顶级爆剧](https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E5%86%85%E5%A8%B1%E5%94%AF%E4%B8%80%E6%8B%A5%E6%9C%89%E5%9B%9B%E5%A4%A7%E5%B9%B3%E5%8F%B0%E9%A1%B6%E7%BA%A7%E7%88%86%E5%89%A7%23) — 71.1万 · 新
-9. [智驾免费将成历史](https://s.weibo.com/weibo?q=%E6%99%BA%E9%A9%BE%E5%85%8D%E8%B4%B9%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2) — 70.4万
-10. [发明这个攒钱法的人是天才](https://s.weibo.com/weibo?q=%E5%8F%91%E6%98%8E%E8%BF%99%E4%B8%AA%E6%94%92%E9%92%B1%E6%B3%95%E7%9A%84%E4%BA%BA%E6%98%AF%E5%A4%A9%E6%89%8D) — 68.5万
+1. [LGD老板白小纯](https://s.weibo.com/weibo?q=%23LGD%E8%80%81%E6%9D%BF%E7%99%BD%E5%B0%8F%E7%BA%AF%23) — 173.6万 · 新
+2. [上海女子买54元彩票中1717万大奖](https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%AD%90%E4%B9%B054%E5%85%83%E5%BD%A9%E7%A5%A8%E4%B8%AD1717%E4%B8%87%E5%A4%A7%E5%A5%96%23) — 115万 · 新
+3. [白小纯凌杀被通知延期](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%87%8C%E6%9D%80%E8%A2%AB%E9%80%9A%E7%9F%A5%E5%BB%B6%E6%9C%9F) — 112.7万 · 新
+4. [官方通报哈尔滨猪肉事件](https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%23) — 96.6万 · 新
+5. [一天三顿热饭把德国女友逼疯了](https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF%E4%BA%86) — 91.6万
+6. [女子被领导叫乖宝5年确诊抑郁](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%A2%86%E5%AF%BC%E5%8F%AB%E4%B9%96%E5%AE%9D5%E5%B9%B4%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81%23) — 86万 · 新
+7. [塑造合作共赢新格局](https://s.weibo.com/weibo?q=%23%E5%A1%91%E9%80%A0%E5%90%88%E4%BD%9C%E5%85%B1%E8%B5%A2%E6%96%B0%E6%A0%BC%E5%B1%80%23) — 74.1万 · 新
+8. [统筹好近中远期发展](https://s.weibo.com/weibo?q=%23%E7%BB%9F%E7%AD%B9%E5%A5%BD%E8%BF%91%E4%B8%AD%E8%BF%9C%E6%9C%9F%E5%8F%91%E5%B1%95%23) — 73.3万
+9. [LGD老板回应凌杀比赛争议](https://s.weibo.com/weibo?q=%23LGD%E8%80%81%E6%9D%BF%E5%9B%9E%E5%BA%94%E5%87%8C%E6%9D%80%E6%AF%94%E8%B5%9B%E4%BA%89%E8%AE%AE%23) — 71.4万 · 新
+10. [杨紫内娱唯一拥有四大平台顶级爆剧](https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E5%86%85%E5%A8%B1%E5%94%AF%E4%B8%80%E6%8B%A5%E6%9C%89%E5%9B%9B%E5%A4%A7%E5%B9%B3%E5%8F%B0%E9%A1%B6%E7%BA%A7%E7%88%86%E5%89%A7%23) — 71.1万 · 新
 
 ### 抖音
 
-1. [卢拉回应拒绝签署G20宣言](https://www.douyin.com/search/%E5%8D%A2%E6%8B%89%E5%9B%9E%E5%BA%94%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2G20%E5%AE%A3%E8%A8%80) — 1116万
+1. [卢拉回应拒绝签署G20宣言](https://www.douyin.com/search/%E5%8D%A2%E6%8B%89%E5%9B%9E%E5%BA%94%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2G20%E5%AE%A3%E8%A8%80) — 1144.9万
 2. [东北冰浮堪称抗冻挑战](https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E5%86%B0%E6%B5%AE%E5%A0%AA%E7%A7%B0%E6%8A%97%E5%86%BB%E6%8C%91%E6%88%98) — 1110.9万
-3. [伦纳德接受左膝关节镜手术](https://www.douyin.com/search/%E4%BC%A6%E7%BA%B3%E5%BE%B7%E6%8E%A5%E5%8F%97%E5%B7%A6%E8%86%9D%E5%85%B3%E8%8A%82%E9%95%9C%E6%89%8B%E6%9C%AF) — 1103.1万
-4. [数看2026三农成绩单](https://www.douyin.com/search/%E6%95%B0%E7%9C%8B2026%E4%B8%89%E5%86%9C%E6%88%90%E7%BB%A9%E5%8D%95) — 1093.4万
-5. [抖音热点记忆2026](https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026) — 1079.8万
-6. [吴宜泽4:0张安达](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD4:0%E5%BC%A0%E5%AE%89%E8%BE%BE) — 1074万
-7. [东北猫冬美食大赏](https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E7%8C%AB%E5%86%AC%E7%BE%8E%E9%A3%9F%E5%A4%A7%E8%B5%8F) — 1035.5万
-8. [就好像你曾在我隔壁的班级](https://www.douyin.com/search/%E5%B0%B1%E5%A5%BD%E5%83%8F%E4%BD%A0%E6%9B%BE%E5%9C%A8%E6%88%91%E9%9A%94%E5%A3%81%E7%9A%84%E7%8F%AD%E7%BA%A7) — 1020.3万
-9. [美股三大指数大幅收涨](https://www.douyin.com/search/%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E5%A4%A7%E5%B9%85%E6%94%B6%E6%B6%A8) — 1018.6万
-10. [2026旅行收官特别鸣谢](https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%94%B6%E5%AE%98%E7%89%B9%E5%88%AB%E9%B8%A3%E8%B0%A2) — 992.9万
+3. [吴宜泽4:0张安达](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD4:0%E5%BC%A0%E5%AE%89%E8%BE%BE) — 1110.4万
+4. [伦纳德接受左膝关节镜手术](https://www.douyin.com/search/%E4%BC%A6%E7%BA%B3%E5%BE%B7%E6%8E%A5%E5%8F%97%E5%B7%A6%E8%86%9D%E5%85%B3%E8%8A%82%E9%95%9C%E6%89%8B%E6%9C%AF) — 1103.1万
+5. [数看2026三农成绩单](https://www.douyin.com/search/%E6%95%B0%E7%9C%8B2026%E4%B8%89%E5%86%9C%E6%88%90%E7%BB%A9%E5%8D%95) — 1093.4万
+6. [抖音热点记忆2026](https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026) — 1079.8万
+7. [海南自贸港发布“成绩单”](https://www.douyin.com/search/%E6%B5%B7%E5%8D%97%E8%87%AA%E8%B4%B8%E6%B8%AF%E5%8F%91%E5%B8%83%E2%80%9C%E6%88%90%E7%BB%A9%E5%8D%95%E2%80%9D) — 1073.9万
+8. [东北猫冬美食大赏](https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E7%8C%AB%E5%86%AC%E7%BE%8E%E9%A3%9F%E5%A4%A7%E8%B5%8F) — 1035.5万
+9. [就好像你曾在我隔壁的班级](https://www.douyin.com/search/%E5%B0%B1%E5%A5%BD%E5%83%8F%E4%BD%A0%E6%9B%BE%E5%9C%A8%E6%88%91%E9%9A%94%E5%A3%81%E7%9A%84%E7%8F%AD%E7%BA%A7) — 1020.3万
+10. [美股三大指数大幅收涨](https://www.douyin.com/search/%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E5%A4%A7%E5%B9%85%E6%94%B6%E6%B6%A8) — 1018.6万
 
 ### 小红书
 
