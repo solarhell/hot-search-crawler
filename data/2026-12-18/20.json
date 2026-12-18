@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-18T20:24:23.708757438+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-18T20:24:24.779106236+08:00",
+      "elapsed_ms": 1070,
+      "items": [
+        {
+          "rank": 1,
+          "title": "白小纯看到花花选青稚的表情",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9C%8B%E5%88%B0%E8%8A%B1%E8%8A%B1%E9%80%89%E9%9D%92%E7%A8%9A%E7%9A%84%E8%A1%A8%E6%83%85%23",
+          "hot": 1150420,
+          "tag": "新"
+        },
+        {
+          "rank": 2,
+          "title": "高位截瘫13年后消防员朱铭骏去世",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E4%BD%8D%E6%88%AA%E7%98%AB13%E5%B9%B4%E5%90%8E%E6%B6%88%E9%98%B2%E5%91%98%E6%9C%B1%E9%93%AD%E9%AA%8F%E5%8E%BB%E4%B8%96%23",
+          "hot": 829139
+        },
+        {
+          "rank": 3,
+          "title": "强基层补短板夯实全民健康根基",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%BA%E5%9F%BA%E5%B1%82%E8%A1%A5%E7%9F%AD%E6%9D%BF%E5%A4%AF%E5%AE%9E%E5%85%A8%E6%B0%91%E5%81%A5%E5%BA%B7%E6%A0%B9%E5%9F%BA%23",
+          "hot": 740630,
+          "tag": "新"
+        },
+        {
+          "rank": 4,
+          "title": "日军挖走南京大屠杀泥土建造观音",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E5%86%9B%E6%8C%96%E8%B5%B0%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%B3%A5%E5%9C%9F%E5%BB%BA%E9%80%A0%E8%A7%82%E9%9F%B3%23",
+          "hot": 676722,
+          "tag": "新"
+        },
+        {
+          "rank": 5,
+          "title": "沙丘3点映取消",
+          "url": "https://s.weibo.com/weibo?q=%E6%B2%99%E4%B8%983%E7%82%B9%E6%98%A0%E5%8F%96%E6%B6%88",
+          "hot": 637502,
+          "tag": "新"
+        },
+        {
+          "rank": 6,
+          "title": "虞书欣演唱会",
+          "url": "https://s.weibo.com/weibo?q=%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hot": 566775,
+          "tag": "新"
+        },
+        {
+          "rank": 7,
+          "title": "外国人疯传中国学生地铁写作业",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%96%E5%9B%BD%E4%BA%BA%E7%96%AF%E4%BC%A0%E4%B8%AD%E5%9B%BD%E5%AD%A6%E7%94%9F%E5%9C%B0%E9%93%81%E5%86%99%E4%BD%9C%E4%B8%9A",
+          "hot": 395553
+        },
+        {
+          "rank": 8,
+          "title": "星光大赏",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F",
+          "hot": 374862,
+          "tag": "盛典"
+        },
+        {
+          "rank": 9,
+          "title": "大多数985高校已本研倒挂",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E5%A4%9A%E6%95%B0985%E9%AB%98%E6%A0%A1%E5%B7%B2%E6%9C%AC%E7%A0%94%E5%80%92%E6%8C%82%23",
+          "hot": 374334,
+          "tag": "新"
+        },
+        {
+          "rank": 10,
+          "title": "芒果跨年官宣了一半cp",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%8A%92%E6%9E%9C%E8%B7%A8%E5%B9%B4%E5%AE%98%E5%AE%A3%E4%BA%86%E4%B8%80%E5%8D%8Acp%23",
+          "hot": 368054
+        },
+        {
+          "rank": 11,
+          "title": "TFBOYS 私下聚会",
+          "url": "https://s.weibo.com/weibo?q=TFBOYS+%E7%A7%81%E4%B8%8B%E8%81%9A%E4%BC%9A",
+          "hot": 361603,
+          "tag": "热"
+        },
+        {
+          "rank": 12,
+          "title": "黄子韬徐艺洋儿子长这么高了",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%AD%90%E9%9F%AC%E5%BE%90%E8%89%BA%E6%B4%8B%E5%84%BF%E5%AD%90%E9%95%BF%E8%BF%99%E4%B9%88%E9%AB%98%E4%BA%86%23",
+          "hot": 357017,
+          "tag": "热"
+        },
+        {
+          "rank": 13,
+          "title": "青稚想选伞兵单挑",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E6%83%B3%E9%80%89%E4%BC%9E%E5%85%B5%E5%8D%95%E6%8C%91%23",
+          "hot": 351096
+        },
+        {
+          "rank": 14,
+          "title": "曝短剧演员赵早儿死因",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E7%9F%AD%E5%89%A7%E6%BC%94%E5%91%98%E8%B5%B5%E6%97%A9%E5%84%BF%E6%AD%BB%E5%9B%A0%23",
+          "hot": 347860,
+          "tag": "热"
+        },
+        {
+          "rank": 15,
+          "title": "韦正发爱情公寓全新花絮",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A6%E6%AD%A3%E5%8F%91%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93%E5%85%A8%E6%96%B0%E8%8A%B1%E7%B5%AE%23",
+          "hot": 345571,
+          "tag": "新"
+        },
+        {
+          "rank": 16,
+          "title": "当班主任后理解皇帝为啥用奸臣了",
+          "url": "https://s.weibo.com/weibo?q=%E5%BD%93%E7%8F%AD%E4%B8%BB%E4%BB%BB%E5%90%8E%E7%90%86%E8%A7%A3%E7%9A%87%E5%B8%9D%E4%B8%BA%E5%95%A5%E7%94%A8%E5%A5%B8%E8%87%A3%E4%BA%86",
+          "hot": 336465
+        },
+        {
+          "rank": 17,
+          "title": "孟美岐已经转型做了穿搭博主",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%9F%E7%BE%8E%E5%B2%90%E5%B7%B2%E7%BB%8F%E8%BD%AC%E5%9E%8B%E5%81%9A%E4%BA%86%E7%A9%BF%E6%90%AD%E5%8D%9A%E4%B8%BB%23",
+          "hot": 333555,
+          "tag": "热"
+        },
+        {
+          "rank": 18,
+          "title": "吒宝选择单挑白小纯",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%92%E5%AE%9D%E9%80%89%E6%8B%A9%E5%8D%95%E6%8C%91%E7%99%BD%E5%B0%8F%E7%BA%AF",
+          "hot": 329487
+        },
+        {
+          "rank": 19,
+          "title": "量化资金2万亿每天搓大几千亿",
+          "url": "https://s.weibo.com/weibo?q=%E9%87%8F%E5%8C%96%E8%B5%84%E9%87%912%E4%B8%87%E4%BA%BF%E6%AF%8F%E5%A4%A9%E6%90%93%E5%A4%A7%E5%87%A0%E5%8D%83%E4%BA%BF",
+          "hot": 326206,
+          "tag": "新"
+        },
+        {
+          "rank": 20,
+          "title": "微信回应安卓版可被攻破",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E4%BF%A1%E5%9B%9E%E5%BA%94%E5%AE%89%E5%8D%93%E7%89%88%E5%8F%AF%E8%A2%AB%E6%94%BB%E7%A0%B4%23",
+          "hot": 322473,
+          "tag": "新"
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-18T20:24:25.730637375+08:00",
+      "elapsed_ms": 2021,
+      "items": [
+        {
+          "rank": 1,
+          "title": "吴宜泽4:0张安达",
+          "url": "https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD4:0%E5%BC%A0%E5%AE%89%E8%BE%BE",
+          "hot": 11265674,
+          "extra": {
+            "label": 3,
+            "video_count": 4,
+            "discuss_video_count": 1,
+            "sentence_id": "2814783",
+            "event_time": 1797549230
+          }
+        },
+        {
+          "rank": 2,
+          "title": "三星卷轴屏手机预计明年发布",
+          "url": "https://www.douyin.com/search/%E4%B8%89%E6%98%9F%E5%8D%B7%E8%BD%B4%E5%B1%8F%E6%89%8B%E6%9C%BA%E9%A2%84%E8%AE%A1%E6%98%8E%E5%B9%B4%E5%8F%91%E5%B8%83",
+          "hot": 11156930,
+          "extra": {
+            "event_time": 1797560437,
+            "label": 3,
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2815322"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "数说2026全国粮食增产",
+          "url": "https://www.douyin.com/search/%E6%95%B0%E8%AF%B42026%E5%85%A8%E5%9B%BD%E7%B2%AE%E9%A3%9F%E5%A2%9E%E4%BA%A7",
+          "hot": 11101693,
+          "extra": {
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2817229",
+            "event_time": 1797594010,
+            "label": 1
+          }
+        },
+        {
+          "rank": 4,
+          "title": "恩德里克公开表态希望离开皇马",
+          "url": "https://www.douyin.com/search/%E6%81%A9%E5%BE%B7%E9%87%8C%E5%85%8B%E5%85%AC%E5%BC%80%E8%A1%A8%E6%80%81%E5%B8%8C%E6%9C%9B%E7%A6%BB%E5%BC%80%E7%9A%87%E9%A9%AC",
+          "hot": 11047993,
+          "extra": {
+            "label": 3,
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2815090",
+            "event_time": 1797556450
+          }
+        },
+        {
+          "rank": 5,
+          "title": "詹姆斯再现双手滑翔暴扣",
+          "url": "https://www.douyin.com/search/%E8%A9%B9%E5%A7%86%E6%96%AF%E5%86%8D%E7%8E%B0%E5%8F%8C%E6%89%8B%E6%BB%91%E7%BF%94%E6%9A%B4%E6%89%A3",
+          "hot": 10427830,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2815360",
+            "event_time": 1797560861,
+            "label": 3,
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 6,
+          "title": "明天考研",
+          "url": "https://www.douyin.com/search/%E6%98%8E%E5%A4%A9%E8%80%83%E7%A0%94",
+          "hot": 10288433,
+          "extra": {
+            "label": 3,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2815264",
+            "event_time": 1797559890
+          }
+        },
+        {
+          "rank": 7,
+          "title": "NBA中国赛2027落地澳门",
+          "url": "https://www.douyin.com/search/NBA%E4%B8%AD%E5%9B%BD%E8%B5%9B2027%E8%90%BD%E5%9C%B0%E6%BE%B3%E9%97%A8",
+          "hot": 9190251,
+          "extra": {
+            "label": 3,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2815049",
+            "event_time": 1797556002
+          }
+        },
+        {
+          "rank": 8,
+          "title": "C罗回应父子同场竞技可能性",
+          "url": "https://www.douyin.com/search/C%E7%BD%97%E5%9B%9E%E5%BA%94%E7%88%B6%E5%AD%90%E5%90%8C%E5%9C%BA%E7%AB%9E%E6%8A%80%E5%8F%AF%E8%83%BD%E6%80%A7",
+          "hot": 9163183,
+          "extra": {
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2815209",
+            "event_time": 1797558587
+          }
+        },
+        {
+          "rank": 9,
+          "title": "这尊唐三彩怎么自带音效",
+          "url": "https://www.douyin.com/search/%E8%BF%99%E5%B0%8A%E5%94%90%E4%B8%89%E5%BD%A9%E6%80%8E%E4%B9%88%E8%87%AA%E5%B8%A6%E9%9F%B3%E6%95%88",
+          "hot": 9147308,
+          "extra": {
+            "label": 1,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2817043",
+            "event_time": 1797589202
+          }
+        },
+        {
+          "rank": 10,
+          "title": "克里米亚大桥再次遭袭",
+          "url": "https://www.douyin.com/search/%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%E5%86%8D%E6%AC%A1%E9%81%AD%E8%A2%AD",
+          "hot": 9105292,
+          "extra": {
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2816354",
+            "event_time": 1797578323
+          }
+        },
+        {
+          "rank": 11,
+          "title": "大主宰3神二代小队集结",
+          "url": "https://www.douyin.com/search/%E5%A4%A7%E4%B8%BB%E5%AE%B03%E7%A5%9E%E4%BA%8C%E4%BB%A3%E5%B0%8F%E9%98%9F%E9%9B%86%E7%BB%93",
+          "hot": 9063617,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2815721",
+            "event_time": 1797566992,
+            "label": 3,
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 12,
+          "title": "第五人格春节前瞻",
+          "url": "https://www.douyin.com/search/%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BC%E6%98%A5%E8%8A%82%E5%89%8D%E7%9E%BB",
+          "hot": 8973498,
+          "extra": {
+            "label": 1,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2816583",
+            "event_time": 1797582126
+          }
+        },
+        {
+          "rank": 13,
+          "title": "云初令热度破万",
+          "url": "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E7%83%AD%E5%BA%A6%E7%A0%B4%E4%B8%87",
+          "hot": 8591485,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2815167",
+            "event_time": 1797557806,
+            "label": 3
+          }
+        },
+        {
+          "rank": 14,
+          "title": "恭喜老己拿到大奖状了",
+          "url": "https://www.douyin.com/search/%E6%81%AD%E5%96%9C%E8%80%81%E5%B7%B1%E6%8B%BF%E5%88%B0%E5%A4%A7%E5%A5%96%E7%8A%B6%E4%BA%86",
+          "hot": 8566165,
+          "extra": {
+            "label": 9,
+            "video_count": 6,
+            "discuss_video_count": 1,
+            "sentence_id": "2816076",
+            "event_time": 1797573756
+          }
+        },
+        {
+          "rank": 15,
+          "title": "小朋友自己的事情要自己做",
+          "url": "https://www.douyin.com/search/%E5%B0%8F%E6%9C%8B%E5%8F%8B%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%8B%E6%83%85%E8%A6%81%E8%87%AA%E5%B7%B1%E5%81%9A",
+          "hot": 8515957,
+          "extra": {
+            "sentence_id": "2815154",
+            "event_time": 1797557535,
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 16,
+          "title": "哈尔滨雪王越雕越有样",
+          "url": "https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E9%9B%AA%E7%8E%8B%E8%B6%8A%E9%9B%95%E8%B6%8A%E6%9C%89%E6%A0%B7",
+          "hot": 8391727,
+          "extra": {
+            "event_time": 1797558524,
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2815206"
+          }
+        },
+        {
+          "rank": 17,
+          "title": "跨年我最想见的人",
+          "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E6%88%91%E6%9C%80%E6%83%B3%E8%A7%81%E7%9A%84%E4%BA%BA",
+          "hot": 8329501,
+          "extra": {
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2815653",
+            "event_time": 1797565892,
+            "label": 9
+          }
+        },
+        {
+          "rank": 18,
+          "title": "挑战把自己p入复联5不被发现",
+          "url": "https://www.douyin.com/search/%E6%8C%91%E6%88%98%E6%8A%8A%E8%87%AA%E5%B7%B1p%E5%85%A5%E5%A4%8D%E8%81%945%E4%B8%8D%E8%A2%AB%E5%8F%91%E7%8E%B0",
+          "hot": 8228855,
+          "extra": {
+            "event_time": 1797516687,
+            "label": 9,
+            "video_count": 9,
+            "discuss_video_count": 1,
+            "sentence_id": "2814651"
+          }
+        },
+        {
+          "rank": 19,
+          "title": "云初令破万全员发福利",
+          "url": "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E7%A0%B4%E4%B8%87%E5%85%A8%E5%91%98%E5%8F%91%E7%A6%8F%E5%88%A9",
+          "hot": 8177328,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2814390",
+            "event_time": 1797509242,
+            "label": 8,
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 20,
+          "title": "mejalo手势舞挑战",
+          "url": "https://www.douyin.com/search/mejalo%E6%89%8B%E5%8A%BF%E8%88%9E%E6%8C%91%E6%88%98",
+          "hot": 8172003,
+          "extra": {
+            "label": 9,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2814340",
+            "event_time": 1797507040
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-18T20:24:24.627625368+08:00",
+      "elapsed_ms": 918,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
