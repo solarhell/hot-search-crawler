@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-18 22:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-18 23:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -29,15 +29,15 @@
 ### 抖音
 
 1. [冬天的鲜香麻辣都在锅里](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E7%9A%84%E9%B2%9C%E9%A6%99%E9%BA%BB%E8%BE%A3%E9%83%BD%E5%9C%A8%E9%94%85%E9%87%8C) — 1210万
-2. [吴宜泽4:0张安达](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD4:0%E5%BC%A0%E5%AE%89%E8%BE%BE) — 1206.3万
-3. [东北冰浮堪称抗冻挑战](https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E5%86%B0%E6%B5%AE%E5%A0%AA%E7%A7%B0%E6%8A%97%E5%86%BB%E6%8C%91%E6%88%98) — 1205.7万
-4. [冬日淡色猫眼美甲太温柔](https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E6%B7%A1%E8%89%B2%E7%8C%AB%E7%9C%BC%E7%BE%8E%E7%94%B2%E5%A4%AA%E6%B8%A9%E6%9F%94) — 1168.6万
-5. [数说2026全国粮食增产](https://www.douyin.com/search/%E6%95%B0%E8%AF%B42026%E5%85%A8%E5%9B%BD%E7%B2%AE%E9%A3%9F%E5%A2%9E%E4%BA%A7) — 1163.4万
-6. [76人111:108险胜独行侠](https://www.douyin.com/search/76%E4%BA%BA111:108%E9%99%A9%E8%83%9C%E7%8B%AC%E8%A1%8C%E4%BE%A0) — 1158万
-7. [卢拉回应拒绝签署G20宣言](https://www.douyin.com/search/%E5%8D%A2%E6%8B%89%E5%9B%9E%E5%BA%94%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2G20%E5%AE%A3%E8%A8%80) — 1144.9万
-8. [苹果收紧Apple账户限制](https://www.douyin.com/search/%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6) — 1134.2万
-9. [今年粮食总产量1.4447万亿斤](https://www.douyin.com/search/%E4%BB%8A%E5%B9%B4%E7%B2%AE%E9%A3%9F%E6%80%BB%E4%BA%A7%E9%87%8F1.4447%E4%B8%87%E4%BA%BF%E6%96%A4) — 1124.7万
-10. [海南自贸港发布“成绩单”](https://www.douyin.com/search/%E6%B5%B7%E5%8D%97%E8%87%AA%E8%B4%B8%E6%B8%AF%E5%8F%91%E5%B8%83%E2%80%9C%E6%88%90%E7%BB%A9%E5%8D%95%E2%80%9D) — 1119.6万
+2. [智神星一号完成垂直起降技术验证](https://www.douyin.com/search/%E6%99%BA%E7%A5%9E%E6%98%9F%E4%B8%80%E5%8F%B7%E5%AE%8C%E6%88%90%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%99%8D%E6%8A%80%E6%9C%AF%E9%AA%8C%E8%AF%81) — 1209.6万
+3. [吴宜泽4:0张安达](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD4:0%E5%BC%A0%E5%AE%89%E8%BE%BE) — 1206.3万
+4. [东北冰浮堪称抗冻挑战](https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E5%86%B0%E6%B5%AE%E5%A0%AA%E7%A7%B0%E6%8A%97%E5%86%BB%E6%8C%91%E6%88%98) — 1205.7万
+5. [数说2026全国粮食增产](https://www.douyin.com/search/%E6%95%B0%E8%AF%B42026%E5%85%A8%E5%9B%BD%E7%B2%AE%E9%A3%9F%E5%A2%9E%E4%BA%A7) — 1174.5万
+6. [冬日淡色猫眼美甲太温柔](https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E6%B7%A1%E8%89%B2%E7%8C%AB%E7%9C%BC%E7%BE%8E%E7%94%B2%E5%A4%AA%E6%B8%A9%E6%9F%94) — 1168.6万
+7. [76人111:108险胜独行侠](https://www.douyin.com/search/76%E4%BA%BA111:108%E9%99%A9%E8%83%9C%E7%8B%AC%E8%A1%8C%E4%BE%A0) — 1158万
+8. [卢拉回应拒绝签署G20宣言](https://www.douyin.com/search/%E5%8D%A2%E6%8B%89%E5%9B%9E%E5%BA%94%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2G20%E5%AE%A3%E8%A8%80) — 1144.9万
+9. [苹果收紧Apple账户限制](https://www.douyin.com/search/%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6) — 1134.2万
+10. [今年粮食总产量1.4447万亿斤](https://www.douyin.com/search/%E4%BB%8A%E5%B9%B4%E7%B2%AE%E9%A3%9F%E6%80%BB%E4%BA%A7%E9%87%8F1.4447%E4%B8%87%E4%BA%BF%E6%96%A4) — 1124.7万
 
 ### 小红书
 
