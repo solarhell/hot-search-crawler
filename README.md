@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-18 13:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-18 14:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -22,9 +22,9 @@
 5. [白小纯凌杀被通知延期](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%87%8C%E6%9D%80%E8%A2%AB%E9%80%9A%E7%9F%A5%E5%BB%B6%E6%9C%9F) — 112.7万 · 新
 6. [库迪门店回应女生向服务员泼咖啡](https://s.weibo.com/weibo?q=%23%E5%BA%93%E8%BF%AA%E9%97%A8%E5%BA%97%E5%9B%9E%E5%BA%94%E5%A5%B3%E7%94%9F%E5%90%91%E6%9C%8D%E5%8A%A1%E5%91%98%E6%B3%BC%E5%92%96%E5%95%A1%23) — 98.2万 · 新
 7. [官方通报哈尔滨猪肉事件](https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%23) — 96.6万 · 新
-8. [塑造合作共赢新格局](https://s.weibo.com/weibo?q=%23%E5%A1%91%E9%80%A0%E5%90%88%E4%BD%9C%E5%85%B1%E8%B5%A2%E6%96%B0%E6%A0%BC%E5%B1%80%23) — 93.1万 · 新
-9. [一天三顿热饭把德国女友逼疯了](https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF%E4%BA%86) — 91.6万
-10. [美国会压倒性推翻特朗普否决](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%BC%9A%E5%8E%8B%E5%80%92%E6%80%A7%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E5%86%B3%23) — 86.6万 · 新
+8. [白小纯凌杀争议赛事方有责澄清释明](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%87%8C%E6%9D%80%E4%BA%89%E8%AE%AE%E8%B5%9B%E4%BA%8B%E6%96%B9%E6%9C%89%E8%B4%A3%E6%BE%84%E6%B8%85%E9%87%8A%E6%98%8E%23) — 94.2万 · 新
+9. [塑造合作共赢新格局](https://s.weibo.com/weibo?q=%23%E5%A1%91%E9%80%A0%E5%90%88%E4%BD%9C%E5%85%B1%E8%B5%A2%E6%96%B0%E6%A0%BC%E5%B1%80%23) — 93.1万 · 新
+10. [一天三顿热饭把德国女友逼疯了](https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF%E4%BA%86) — 91.6万
 
 ### 抖音
 
@@ -32,10 +32,10 @@
 2. [冬日淡色猫眼美甲太温柔](https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E6%B7%A1%E8%89%B2%E7%8C%AB%E7%9C%BC%E7%BE%8E%E7%94%B2%E5%A4%AA%E6%B8%A9%E6%9F%94) — 1168.6万
 3. [76人111:108险胜独行侠](https://www.douyin.com/search/76%E4%BA%BA111:108%E9%99%A9%E8%83%9C%E7%8B%AC%E8%A1%8C%E4%BE%A0) — 1158万
 4. [卢拉回应拒绝签署G20宣言](https://www.douyin.com/search/%E5%8D%A2%E6%8B%89%E5%9B%9E%E5%BA%94%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2G20%E5%AE%A3%E8%A8%80) — 1144.9万
-5. [海南自贸港发布“成绩单”](https://www.douyin.com/search/%E6%B5%B7%E5%8D%97%E8%87%AA%E8%B4%B8%E6%B8%AF%E5%8F%91%E5%B8%83%E2%80%9C%E6%88%90%E7%BB%A9%E5%8D%95%E2%80%9D) — 1110.4万
-6. [吴宜泽4:0张安达](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD4:0%E5%BC%A0%E5%AE%89%E8%BE%BE) — 1110.4万
-7. [伦纳德接受左膝关节镜手术](https://www.douyin.com/search/%E4%BC%A6%E7%BA%B3%E5%BE%B7%E6%8E%A5%E5%8F%97%E5%B7%A6%E8%86%9D%E5%85%B3%E8%8A%82%E9%95%9C%E6%89%8B%E6%9C%AF) — 1103.1万
-8. [明天考研](https://www.douyin.com/search/%E6%98%8E%E5%A4%A9%E8%80%83%E7%A0%94) — 1100.4万
+5. [吴宜泽4:0张安达](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD4:0%E5%BC%A0%E5%AE%89%E8%BE%BE) — 1142.3万
+6. [海南自贸港发布“成绩单”](https://www.douyin.com/search/%E6%B5%B7%E5%8D%97%E8%87%AA%E8%B4%B8%E6%B8%AF%E5%8F%91%E5%B8%83%E2%80%9C%E6%88%90%E7%BB%A9%E5%8D%95%E2%80%9D) — 1119.6万
+7. [明天考研](https://www.douyin.com/search/%E6%98%8E%E5%A4%A9%E8%80%83%E7%A0%94) — 1110.2万
+8. [伦纳德接受左膝关节镜手术](https://www.douyin.com/search/%E4%BC%A6%E7%BA%B3%E5%BE%B7%E6%8E%A5%E5%8F%97%E5%B7%A6%E8%86%9D%E5%85%B3%E8%8A%82%E9%95%9C%E6%89%8B%E6%9C%AF) — 1103.1万
 9. [数看2026三农成绩单](https://www.douyin.com/search/%E6%95%B0%E7%9C%8B2026%E4%B8%89%E5%86%9C%E6%88%90%E7%BB%A9%E5%8D%95) — 1093.4万
 10. [抖音热点记忆2026](https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026) — 1079.8万
 
