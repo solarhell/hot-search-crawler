@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-19 17:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-19 18:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -37,7 +37,7 @@
 7. [智神星一号完成垂直起降技术验证](https://www.douyin.com/search/%E6%99%BA%E7%A5%9E%E6%98%9F%E4%B8%80%E5%8F%B7%E5%AE%8C%E6%88%90%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%99%8D%E6%8A%80%E6%9C%AF%E9%AA%8C%E8%AF%81) — 1209.5万
 8. [“尊界V800事件”调查结果发布](https://www.douyin.com/search/%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83) — 1205.8万
 9. [小个子的跨年穿搭](https://www.douyin.com/search/%E5%B0%8F%E4%B8%AA%E5%AD%90%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 1203.3万
-10. [千岛群岛发生7.0级地震](https://www.douyin.com/search/%E5%8D%83%E5%B2%9B%E7%BE%A4%E5%B2%9B%E5%8F%91%E7%94%9F7.0%E7%BA%A7%E5%9C%B0%E9%9C%87) — 1190万
+10. [特朗普警告韩国不给钱就撤军](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%A6%E5%91%8A%E9%9F%A9%E5%9B%BD%E4%B8%8D%E7%BB%99%E9%92%B1%E5%B0%B1%E6%92%A4%E5%86%9B) — 1195万
 
 ### 小红书
 
