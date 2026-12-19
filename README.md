@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-19 08:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-19 09:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [suk 青稚白小纯](https://s.weibo.com/weibo?q=suk+%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF) — 128.4万
-2. [考研](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94) — 110.5万 · 新
-3. [QQ音乐2026年度单曲播放量TOP50](https://s.weibo.com/weibo?q=%23QQ%E9%9F%B3%E4%B9%902026%E5%B9%B4%E5%BA%A6%E5%8D%95%E6%9B%B2%E6%92%AD%E6%94%BE%E9%87%8FTOP50%23) — 99.5万 · 新
-4. [章莹颖遇害近10年连头发都找不到](https://s.weibo.com/weibo?q=%23%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B3%E8%BF%9110%E5%B9%B4%E8%BF%9E%E5%A4%B4%E5%8F%91%E9%83%BD%E6%89%BE%E4%B8%8D%E5%88%B0%23) — 82.8万 · 新
-5. [男子订婚后因是试管婴儿被退婚](https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E8%AE%A2%E5%A9%9A%E5%90%8E%E5%9B%A0%E6%98%AF%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E8%A2%AB%E9%80%80%E5%A9%9A%23) — 75.8万 · 新
-6. [2027年三农工作怎么干](https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2%23) — 61.5万
-7. [大多数985高校已本研倒挂](https://s.weibo.com/weibo?q=%23%E5%A4%A7%E5%A4%9A%E6%95%B0985%E9%AB%98%E6%A0%A1%E5%B7%B2%E6%9C%AC%E7%A0%94%E5%80%92%E6%8C%82%23) — 50.8万
-8. [日本北海道7.2级地震](https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87%23) — 50.8万
-9. [在外裤里穿宽松的裤子才会暖和](https://s.weibo.com/weibo?q=%E5%9C%A8%E5%A4%96%E8%A3%A4%E9%87%8C%E7%A9%BF%E5%AE%BD%E6%9D%BE%E7%9A%84%E8%A3%A4%E5%AD%90%E6%89%8D%E4%BC%9A%E6%9A%96%E5%92%8C) — 47.3万
-10. [suk说训练像坐牢](https://s.weibo.com/weibo?q=suk%E8%AF%B4%E8%AE%AD%E7%BB%83%E5%83%8F%E5%9D%90%E7%89%A2) — 44.3万 · 新
+1. [尊界V800调查结果公布](https://s.weibo.com/weibo?q=%23%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%85%AC%E5%B8%83%23) — 529.1万 · 新
+2. [考研](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94) — 137.8万 · 新
+3. [suk 青稚白小纯](https://s.weibo.com/weibo?q=suk+%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF) — 128.4万
+4. [2027年三农工作怎么干](https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2%23) — 103.5万
+5. [QQ音乐2026年度单曲播放量TOP50](https://s.weibo.com/weibo?q=%23QQ%E9%9F%B3%E4%B9%902026%E5%B9%B4%E5%BA%A6%E5%8D%95%E6%9B%B2%E6%92%AD%E6%94%BE%E9%87%8FTOP50%23) — 99.5万 · 新
+6. [章莹颖遇害近10年连头发都找不到](https://s.weibo.com/weibo?q=%23%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B3%E8%BF%9110%E5%B9%B4%E8%BF%9E%E5%A4%B4%E5%8F%91%E9%83%BD%E6%89%BE%E4%B8%8D%E5%88%B0%23) — 82.8万 · 新
+7. [男子订婚后因是试管婴儿被退婚](https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E8%AE%A2%E5%A9%9A%E5%90%8E%E5%9B%A0%E6%98%AF%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E8%A2%AB%E9%80%80%E5%A9%9A%23) — 75.8万 · 新
+8. [世界第一例试管婴儿怎么样了](https://s.weibo.com/weibo?q=%23%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E4%BE%8B%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86%23) — 74.6万 · 新
+9. [尊界V800召回](https://s.weibo.com/weibo?q=%23%E5%B0%8A%E7%95%8CV800%E5%8F%AC%E5%9B%9E%23) — 71.2万 · 新
+10. [大多数985高校已本研倒挂](https://s.weibo.com/weibo?q=%23%E5%A4%A7%E5%A4%9A%E6%95%B0985%E9%AB%98%E6%A0%A1%E5%B7%B2%E6%9C%AC%E7%A0%94%E5%80%92%E6%8C%82%23) — 50.8万
 
 ### 抖音
 
-1. [日本政府正式确定新版安保三文件](https://www.douyin.com/search/%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E6%AD%A3%E5%BC%8F%E7%A1%AE%E5%AE%9A%E6%96%B0%E7%89%88%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6) — 1211.7万
-2. [吴宜泽锁定年终世界第一](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%94%81%E5%AE%9A%E5%B9%B4%E7%BB%88%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80) — 1210.8万
-3. [冬天的鲜香麻辣都在锅里](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E7%9A%84%E9%B2%9C%E9%A6%99%E9%BA%BB%E8%BE%A3%E9%83%BD%E5%9C%A8%E9%94%85%E9%87%8C) — 1210.4万
-4. [数说2026全国粮食增产](https://www.douyin.com/search/%E6%95%B0%E8%AF%B42026%E5%85%A8%E5%9B%BD%E7%B2%AE%E9%A3%9F%E5%A2%9E%E4%BA%A7) — 1210.1万
-5. [智神星一号完成垂直起降技术验证](https://www.douyin.com/search/%E6%99%BA%E7%A5%9E%E6%98%9F%E4%B8%80%E5%8F%B7%E5%AE%8C%E6%88%90%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%99%8D%E6%8A%80%E6%9C%AF%E9%AA%8C%E8%AF%81) — 1209.5万
-6. [一人留一句考研祝福](https://www.douyin.com/search/%E4%B8%80%E4%BA%BA%E7%95%99%E4%B8%80%E5%8F%A5%E8%80%83%E7%A0%94%E7%A5%9D%E7%A6%8F) — 1206.8万
+1. [一人留一句考研祝福](https://www.douyin.com/search/%E4%B8%80%E4%BA%BA%E7%95%99%E4%B8%80%E5%8F%A5%E8%80%83%E7%A0%94%E7%A5%9D%E7%A6%8F) — 1212.3万
+2. [日本政府正式确定新版安保三文件](https://www.douyin.com/search/%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E6%AD%A3%E5%BC%8F%E7%A1%AE%E5%AE%9A%E6%96%B0%E7%89%88%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6) — 1211.7万
+3. [吴宜泽锁定年终世界第一](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%94%81%E5%AE%9A%E5%B9%B4%E7%BB%88%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80) — 1210.8万
+4. [冬天的鲜香麻辣都在锅里](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E7%9A%84%E9%B2%9C%E9%A6%99%E9%BA%BB%E8%BE%A3%E9%83%BD%E5%9C%A8%E9%94%85%E9%87%8C) — 1210.4万
+5. [数说2026全国粮食增产](https://www.douyin.com/search/%E6%95%B0%E8%AF%B42026%E5%85%A8%E5%9B%BD%E7%B2%AE%E9%A3%9F%E5%A2%9E%E4%BA%A7) — 1210.1万
+6. [智神星一号完成垂直起降技术验证](https://www.douyin.com/search/%E6%99%BA%E7%A5%9E%E6%98%9F%E4%B8%80%E5%8F%B7%E5%AE%8C%E6%88%90%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%99%8D%E6%8A%80%E6%9C%AF%E9%AA%8C%E8%AF%81) — 1209.5万
 7. [千岛群岛发生7.0级地震](https://www.douyin.com/search/%E5%8D%83%E5%B2%9B%E7%BE%A4%E5%B2%9B%E5%8F%91%E7%94%9F7.0%E7%BA%A7%E5%9C%B0%E9%9C%87) — 1190万
 8. [羽球人的神图单发](https://www.douyin.com/search/%E7%BE%BD%E7%90%83%E4%BA%BA%E7%9A%84%E7%A5%9E%E5%9B%BE%E5%8D%95%E5%8F%91) — 1184.3万
 9. [和平精英单挑王对决来了](https://www.douyin.com/search/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%8D%95%E6%8C%91%E7%8E%8B%E5%AF%B9%E5%86%B3%E6%9D%A5%E4%BA%86) — 1138.3万
-10. [恩德里克公开表态希望离开皇马](https://www.douyin.com/search/%E6%81%A9%E5%BE%B7%E9%87%8C%E5%85%8B%E5%85%AC%E5%BC%80%E8%A1%A8%E6%80%81%E5%B8%8C%E6%9C%9B%E7%A6%BB%E5%BC%80%E7%9A%87%E9%A9%AC) — 1053万
+10. [斯诺克苏格兰赛4强中国占3席](https://www.douyin.com/search/%E6%96%AF%E8%AF%BA%E5%85%8B%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%B5%9B4%E5%BC%BA%E4%B8%AD%E5%9B%BD%E5%8D%A03%E5%B8%AD) — 1054.4万
 
 ### 小红书
 
