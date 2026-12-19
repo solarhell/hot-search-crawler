@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-19",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-19T18:24:23.054187484+08:00",
+  "updated_at": "2026-12-19T19:24:23.280112349+08:00",
   "boards": [
     {
       "platform": "weibo",
@@ -35,8 +35,8 @@
           "tag": "新",
           "best_rank": 1,
           "first_seen": "2026-12-19T11:24:33.988582016+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 8
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 9
         },
         {
           "title": "考研英语 英二简单英一难",
@@ -55,8 +55,8 @@
           "tag": "新",
           "best_rank": 1,
           "first_seen": "2026-12-19T17:24:30.3172432+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 3
         },
         {
           "title": "世界第一例试管婴儿怎么样了",
@@ -125,8 +125,8 @@
           "tag": "新",
           "best_rank": 4,
           "first_seen": "2026-12-19T17:24:30.3172432+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 3
         },
         {
           "title": "suk 青稚白小纯",
@@ -136,6 +136,75 @@
           "first_seen": "2026-12-19T00:24:48.713389933+08:00",
           "last_seen": "2026-12-19T06:24:17.17446581+08:00",
           "appearances": 7
+        },
+        {
+          "title": "孩子偷拿12700元买手机家长退费遭拒",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E5%81%B7%E6%8B%BF12700%E5%85%83%E4%B9%B0%E6%89%8B%E6%9C%BA%E5%AE%B6%E9%95%BF%E9%80%80%E8%B4%B9%E9%81%AD%E6%8B%92%23",
+          "hot": 1239563,
+          "tag": "新",
+          "best_rank": 1,
+          "first_seen": "2026-12-19T17:24:30.3172432+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 3
+        },
+        {
+          "title": "考研英语二",
+          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%BA%8C",
+          "hot": 1235423,
+          "tag": "新",
+          "best_rank": 2,
+          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "交出重农爱农强农优异答卷",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%A4%E5%87%BA%E9%87%8D%E5%86%9C%E7%88%B1%E5%86%9C%E5%BC%BA%E5%86%9C%E4%BC%98%E5%BC%82%E7%AD%94%E5%8D%B7%23",
+          "hot": 1228394,
+          "best_rank": 3,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "母亲刚出门奶奶就发现男婴窒息身亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%AF%8D%E4%BA%B2%E5%88%9A%E5%87%BA%E9%97%A8%E5%A5%B6%E5%A5%B6%E5%B0%B1%E5%8F%91%E7%8E%B0%E7%94%B7%E5%A9%B4%E7%AA%92%E6%81%AF%E8%BA%AB%E4%BA%A1%23",
+          "hot": 1227366,
+          "tag": "新",
+          "best_rank": 4,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "考研英语结束晓艳老师发文",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E7%BB%93%E6%9D%9F%E6%99%93%E8%89%B3%E8%80%81%E5%B8%88%E5%8F%91%E6%96%87%23",
+          "hot": 1210814,
+          "tag": "新",
+          "best_rank": 6,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "英语一 难过专八",
+          "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E8%AF%AD%E4%B8%80+%E9%9A%BE%E8%BF%87%E4%B8%93%E5%85%AB",
+          "hot": 1201798,
+          "tag": "新",
+          "best_rank": 2,
+          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "新聊斋",
+          "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E8%81%8A%E6%96%8B",
+          "hot": 1196487,
+          "tag": "新",
+          "best_rank": 9,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
         },
         {
           "title": "沙丘3宣布中国首映礼取消",
@@ -148,14 +217,34 @@
           "appearances": 1
         },
         {
-          "title": "英语一 难过专八",
-          "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E8%AF%AD%E4%B8%80+%E9%9A%BE%E8%BF%87%E4%B8%93%E5%85%AB",
-          "hot": 1127861,
+          "title": "Paraboy单挑mingskr",
+          "url": "https://s.weibo.com/weibo?q=%23Paraboy%E5%8D%95%E6%8C%91mingskr%23",
+          "hot": 1187455,
           "tag": "新",
-          "best_rank": 2,
+          "best_rank": 10,
           "first_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "西安赛格",
+          "url": "https://s.weibo.com/weibo?q=%E8%A5%BF%E5%AE%89%E8%B5%9B%E6%A0%BC",
+          "hot": 1181409,
+          "tag": "新",
+          "best_rank": 11,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
           "appearances": 1
+        },
+        {
+          "title": "王楚然丞磊否认恋情",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%9E%E7%A3%8A%E5%90%A6%E8%AE%A4%E6%81%8B%E6%83%85",
+          "hot": 1179789,
+          "tag": "新",
+          "best_rank": 11,
+          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 2
         },
         {
           "title": "买房前没人告诉我的避坑清单",
@@ -226,6 +315,16 @@
           "appearances": 12
         },
         {
+          "title": "刘宪华发微博全是拼音",
+          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%AE%AA%E5%8D%8E%E5%8F%91%E5%BE%AE%E5%8D%9A%E5%85%A8%E6%98%AF%E6%8B%BC%E9%9F%B3",
+          "hot": 805446,
+          "tag": "新",
+          "best_rank": 14,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
+        },
+        {
           "title": "尊界V800召回",
           "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8A%E7%95%8CV800%E5%8F%AC%E5%9B%9E%23",
           "hot": 804784,
@@ -286,16 +385,6 @@
           "appearances": 6
         },
         {
-          "title": "孩子偷拿12700元买手机家长退费遭拒",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E5%81%B7%E6%8B%BF12700%E5%85%83%E4%B9%B0%E6%89%8B%E6%9C%BA%E5%AE%B6%E9%95%BF%E9%80%80%E8%B4%B9%E9%81%AD%E6%8B%92%23",
-          "hot": 727591,
-          "tag": "新",
-          "best_rank": 6,
-          "first_seen": "2026-12-19T17:24:30.3172432+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 2
-        },
-        {
           "title": "顺丰回应王自如丢件",
           "url": "https://s.weibo.com/weibo?q=%23%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E7%8E%8B%E8%87%AA%E5%A6%82%E4%B8%A2%E4%BB%B6%23",
           "hot": 711661,
@@ -334,16 +423,6 @@
           "first_seen": "2026-12-19T13:24:23.881772819+08:00",
           "last_seen": "2026-12-19T17:24:30.3172432+08:00",
           "appearances": 5
-        },
-        {
-          "title": "考研英语二",
-          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%BA%8C",
-          "hot": 609390,
-          "tag": "新",
-          "best_rank": 7,
-          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 1
         },
         {
           "title": "考研管综",
@@ -394,6 +473,15 @@
           "first_seen": "2026-12-19T12:24:20.617986324+08:00",
           "last_seen": "2026-12-19T13:24:23.881772819+08:00",
           "appearances": 2
+        },
+        {
+          "title": "导师 别让你粉丝骂我",
+          "url": "https://s.weibo.com/weibo?q=%E5%AF%BC%E5%B8%88+%E5%88%AB%E8%AE%A9%E4%BD%A0%E7%B2%89%E4%B8%9D%E9%AA%82%E6%88%91",
+          "hot": 531806,
+          "best_rank": 15,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
         },
         {
           "title": "大多数985高校已本研倒挂",
@@ -503,6 +591,16 @@
           "appearances": 10
         },
         {
+          "title": "龙丹妮回应张萌",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BE%99%E4%B8%B9%E5%A6%AE%E5%9B%9E%E5%BA%94%E5%BC%A0%E8%90%8C%23",
+          "hot": 463237,
+          "tag": "新",
+          "best_rank": 16,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
+        },
+        {
           "title": "大睡理论",
           "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA",
           "hot": 460670,
@@ -550,6 +648,16 @@
           "best_rank": 12,
           "first_seen": "2026-12-19T12:24:20.617986324+08:00",
           "last_seen": "2026-12-19T12:24:20.617986324+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "沙丘3给好莱坞提了个醒",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%99%E4%B8%983%E7%BB%99%E5%A5%BD%E8%8E%B1%E5%9D%9E%E6%8F%90%E4%BA%86%E4%B8%AA%E9%86%92%23",
+          "hot": 401194,
+          "tag": "新",
+          "best_rank": 17,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
           "appearances": 1
         },
         {
@@ -691,6 +799,16 @@
           "appearances": 2
         },
         {
+          "title": "考研英语一阅读",
+          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E9%98%85%E8%AF%BB",
+          "hot": 352797,
+          "tag": "新",
+          "best_rank": 18,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
+        },
+        {
           "title": "王楚然 丞磊",
           "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6+%E4%B8%9E%E7%A3%8A",
           "hot": 352522,
@@ -699,16 +817,6 @@
           "first_seen": "2026-12-19T17:24:30.3172432+08:00",
           "last_seen": "2026-12-19T18:24:20.508286038+08:00",
           "appearances": 2
-        },
-        {
-          "title": "Paraboy单挑mingskr",
-          "url": "https://s.weibo.com/weibo?q=%23Paraboy%E5%8D%95%E6%8C%91mingskr%23",
-          "hot": 352163,
-          "tag": "新",
-          "best_rank": 10,
-          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 1
         },
         {
           "title": "男孩店内烧坏iPhoneDuo后逃跑",
@@ -721,16 +829,6 @@
           "appearances": 1
         },
         {
-          "title": "王楚然丞磊否认恋情",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%9E%E7%A3%8A%E5%90%A6%E8%AE%A4%E6%81%8B%E6%83%85",
-          "hot": 348734,
-          "tag": "新",
-          "best_rank": 11,
-          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 1
-        },
-        {
           "title": "张萌说青稚白小纯很简单不用过于解读",
           "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%AF%B4%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%BE%88%E7%AE%80%E5%8D%95%E4%B8%8D%E7%94%A8%E8%BF%87%E4%BA%8E%E8%A7%A3%E8%AF%BB%23",
           "hot": 347870,
@@ -739,6 +837,25 @@
           "first_seen": "2026-12-19T15:24:14.185359932+08:00",
           "last_seen": "2026-12-19T15:24:14.185359932+08:00",
           "appearances": 1
+        },
+        {
+          "title": "蔚来家宴露露过期一年多",
+          "url": "https://s.weibo.com/weibo?q=%E8%94%9A%E6%9D%A5%E5%AE%B6%E5%AE%B4%E9%9C%B2%E9%9C%B2%E8%BF%87%E6%9C%9F%E4%B8%80%E5%B9%B4%E5%A4%9A",
+          "hot": 346445,
+          "tag": "新",
+          "best_rank": 19,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "中国俄罗斯投弃权票",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BF%84%E7%BD%97%E6%96%AF%E6%8A%95%E5%BC%83%E6%9D%83%E7%A5%A8%23",
+          "hot": 345421,
+          "best_rank": 19,
+          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 2
         },
         {
           "title": "相亲谎称欠80万被男方上了一课",
@@ -1086,15 +1203,6 @@
           "appearances": 7
         },
         {
-          "title": "中国俄罗斯投弃权票",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BF%84%E7%BD%97%E6%96%AF%E6%8A%95%E5%BC%83%E6%9D%83%E7%A5%A8%23",
-          "hot": 236577,
-          "best_rank": 19,
-          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 1
-        },
-        {
           "title": "现在的AI已经发展成这样了吗",
           "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E7%9A%84AI%E5%B7%B2%E7%BB%8F%E5%8F%91%E5%B1%95%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%E5%90%97",
           "hot": 236081,
@@ -1287,8 +1395,8 @@
           "hot": 12309293,
           "best_rank": 1,
           "first_seen": "2026-12-19T10:24:14.836354974+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 9
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 10
         },
         {
           "title": "一人留一句考研祝福",
@@ -1357,10 +1465,10 @@
           "title": "小个子的跨年穿搭",
           "url": "https://www.douyin.com/search/%E5%B0%8F%E4%B8%AA%E5%AD%90%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
           "hot": 12032631,
-          "best_rank": 2,
+          "best_rank": 1,
           "first_seen": "2026-12-19T10:24:14.836354974+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 9
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 10
         },
         {
           "title": "特朗普警告韩国不给钱就撤军",
@@ -1368,8 +1476,8 @@
           "hot": 11950119,
           "best_rank": 1,
           "first_seen": "2026-12-19T15:24:14.185359932+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 4
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 5
         },
         {
           "title": "千岛群岛发生7.0级地震",
@@ -1404,8 +1512,8 @@
           "hot": 11424242,
           "best_rank": 3,
           "first_seen": "2026-12-19T15:24:14.185359932+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 4
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 5
         },
         {
           "title": "考研英语",
@@ -1413,8 +1521,8 @@
           "hot": 11404085,
           "best_rank": 4,
           "first_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 2
         },
         {
           "title": "和平精英单挑王对决来了",
@@ -1431,8 +1539,8 @@
           "hot": 11090506,
           "best_rank": 4,
           "first_seen": "2026-12-19T16:24:21.540388256+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 4
         },
         {
           "title": "江汽集团致歉",
@@ -1449,8 +1557,8 @@
           "hot": 10555751,
           "best_rank": 5,
           "first_seen": "2026-12-19T13:24:23.881772819+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 6
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 7
         },
         {
           "title": "斯诺克苏格兰赛4强中国占3席",
@@ -1465,10 +1573,10 @@
           "title": "新年将至手势舞",
           "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%B0%86%E8%87%B3%E6%89%8B%E5%8A%BF%E8%88%9E",
           "hot": 10530280,
-          "best_rank": 6,
+          "best_rank": 5,
           "first_seen": "2026-12-19T15:24:14.185359932+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 4
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 5
         },
         {
           "title": "恩德里克公开表态希望离开皇马",
@@ -1543,6 +1651,15 @@
           "appearances": 7
         },
         {
+          "title": "富春山居图一半在浙江一半在台北",
+          "url": "https://www.douyin.com/search/%E5%AF%8C%E6%98%A5%E5%B1%B1%E5%B1%85%E5%9B%BE%E4%B8%80%E5%8D%8A%E5%9C%A8%E6%B5%99%E6%B1%9F%E4%B8%80%E5%8D%8A%E5%9C%A8%E5%8F%B0%E5%8C%97",
+          "hot": 9330943,
+          "best_rank": 7,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
+        },
+        {
           "title": "C罗回应父子同场竞技可能性",
           "url": "https://www.douyin.com/search/C%E7%BD%97%E5%9B%9E%E5%BA%94%E7%88%B6%E5%AD%90%E5%90%8C%E5%9C%BA%E7%AB%9E%E6%8A%80%E5%8F%AF%E8%83%BD%E6%80%A7",
           "hot": 9311671,
@@ -1566,8 +1683,8 @@
           "hot": 9299273,
           "best_rank": 8,
           "first_seen": "2026-12-19T15:24:14.185359932+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 4
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 5
         },
         {
           "title": "罗素兄弟透露复联6三周后开拍",
@@ -1588,6 +1705,42 @@
           "appearances": 2
         },
         {
+          "title": "永劫无间凡人修仙传联动",
+          "url": "https://www.douyin.com/search/%E6%B0%B8%E5%8A%AB%E6%97%A0%E9%97%B4%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0%E8%81%94%E5%8A%A8",
+          "hot": 9265653,
+          "best_rank": 10,
+          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "今年考研管综难不难",
+          "url": "https://www.douyin.com/search/%E4%BB%8A%E5%B9%B4%E8%80%83%E7%A0%94%E7%AE%A1%E7%BB%BC%E9%9A%BE%E4%B8%8D%E9%9A%BE",
+          "hot": 9243488,
+          "best_rank": 12,
+          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "雪花多舍不得冬天",
+          "url": "https://www.douyin.com/search/%E9%9B%AA%E8%8A%B1%E5%A4%9A%E8%88%8D%E4%B8%8D%E5%BE%97%E5%86%AC%E5%A4%A9",
+          "hot": 9236073,
+          "best_rank": 11,
+          "first_seen": "2026-12-19T15:24:14.185359932+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 5
+        },
+        {
+          "title": "冷都女的衣橱不止黑色",
+          "url": "https://www.douyin.com/search/%E5%86%B7%E9%83%BD%E5%A5%B3%E7%9A%84%E8%A1%A3%E6%A9%B1%E4%B8%8D%E6%AD%A2%E9%BB%91%E8%89%B2",
+          "hot": 9222412,
+          "best_rank": 12,
+          "first_seen": "2026-12-19T15:24:14.185359932+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 5
+        },
+        {
           "title": "Claude提出270项生物学猜想",
           "url": "https://www.douyin.com/search/Claude%E6%8F%90%E5%87%BA270%E9%A1%B9%E7%94%9F%E7%89%A9%E5%AD%A6%E7%8C%9C%E6%83%B3",
           "hot": 9200248,
@@ -1604,24 +1757,6 @@
           "first_seen": "2026-12-19T16:24:21.540388256+08:00",
           "last_seen": "2026-12-19T17:24:30.3172432+08:00",
           "appearances": 2
-        },
-        {
-          "title": "雪花多舍不得冬天",
-          "url": "https://www.douyin.com/search/%E9%9B%AA%E8%8A%B1%E5%A4%9A%E8%88%8D%E4%B8%8D%E5%BE%97%E5%86%AC%E5%A4%A9",
-          "hot": 9188363,
-          "best_rank": 11,
-          "first_seen": "2026-12-19T15:24:14.185359932+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 4
-        },
-        {
-          "title": "永劫无间凡人修仙传联动",
-          "url": "https://www.douyin.com/search/%E6%B0%B8%E5%8A%AB%E6%97%A0%E9%97%B4%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0%E8%81%94%E5%8A%A8",
-          "hot": 9179551,
-          "best_rank": 10,
-          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 1
         },
         {
           "title": "沙丘3多城首轮点映场次取消",
@@ -1651,15 +1786,6 @@
           "appearances": 1
         },
         {
-          "title": "冷都女的衣橱不止黑色",
-          "url": "https://www.douyin.com/search/%E5%86%B7%E9%83%BD%E5%A5%B3%E7%9A%84%E8%A1%A3%E6%A9%B1%E4%B8%8D%E6%AD%A2%E9%BB%91%E8%89%B2",
-          "hot": 9102209,
-          "best_rank": 12,
-          "first_seen": "2026-12-19T15:24:14.185359932+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 4
-        },
-        {
           "title": "第五人格春节前瞻",
           "url": "https://www.douyin.com/search/%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BC%E6%98%A5%E8%8A%82%E5%89%8D%E7%9E%BB",
           "hot": 9079268,
@@ -1678,22 +1804,13 @@
           "appearances": 12
         },
         {
-          "title": "今年考研管综难不难",
-          "url": "https://www.douyin.com/search/%E4%BB%8A%E5%B9%B4%E8%80%83%E7%A0%94%E7%AE%A1%E7%BB%BC%E9%9A%BE%E4%B8%8D%E9%9A%BE",
-          "hot": 9051444,
-          "best_rank": 12,
-          "first_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 1
-        },
-        {
           "title": "单依纯北京演唱会",
           "url": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
           "hot": 9038503,
           "best_rank": 15,
           "first_seen": "2026-12-19T00:24:48.713389933+08:00",
-          "last_seen": "2026-12-19T04:24:32.920555139+08:00",
-          "appearances": 5
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 6
         },
         {
           "title": "阿如那新剧喊出老实人的委屈",
@@ -1703,6 +1820,15 @@
           "first_seen": "2026-12-19T09:24:38.338243304+08:00",
           "last_seen": "2026-12-19T09:24:38.338243304+08:00",
           "appearances": 1
+        },
+        {
+          "title": "特朗普称台湾造芯片就是中国制造",
+          "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E9%80%A0%E8%8A%AF%E7%89%87%E5%B0%B1%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0",
+          "hot": 9026043,
+          "best_rank": 14,
+          "first_seen": "2026-12-19T16:24:21.540388256+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 4
         },
         {
           "title": "恭喜老己拿到大奖状了",
@@ -1734,11 +1860,11 @@
         {
           "title": "周杰伦三亚演唱会",
           "url": "https://www.douyin.com/search/%E5%91%A8%E6%9D%B0%E4%BC%A6%E4%B8%89%E4%BA%9A%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "hot": 8848093,
+          "hot": 8885876,
           "best_rank": 14,
           "first_seen": "2026-12-19T00:24:48.713389933+08:00",
-          "last_seen": "2026-12-19T13:24:23.881772819+08:00",
-          "appearances": 13
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 14
         },
         {
           "title": "复联5细节越扒越有",
@@ -1746,17 +1872,8 @@
           "hot": 8792685,
           "best_rank": 13,
           "first_seen": "2026-12-19T16:24:21.540388256+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 3
-        },
-        {
-          "title": "特朗普称台湾造芯片就是中国制造",
-          "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E9%80%A0%E8%8A%AF%E7%89%87%E5%B0%B1%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0",
-          "hot": 8786025,
-          "best_rank": 14,
-          "first_seen": "2026-12-19T16:24:21.540388256+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 4
         },
         {
           "title": "勇士对阵猛龙吹罚引争议",
@@ -1860,11 +1977,11 @@
         {
           "title": "冬至之歌是时候出场了",
           "url": "https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E4%B9%8B%E6%AD%8C%E6%98%AF%E6%97%B6%E5%80%99%E5%87%BA%E5%9C%BA%E4%BA%86",
-          "hot": 8411690,
+          "hot": 8431649,
           "best_rank": 16,
           "first_seen": "2026-12-19T17:24:30.3172432+08:00",
-          "last_seen": "2026-12-19T18:24:20.508286038+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 3
         },
         {
           "title": "就此发动虚式茈吧",
@@ -1874,6 +1991,15 @@
           "first_seen": "2026-12-19T00:24:48.713389933+08:00",
           "last_seen": "2026-12-19T14:24:32.265828652+08:00",
           "appearances": 8
+        },
+        {
+          "title": "AQ击败UR晋级启点赛",
+          "url": "https://www.douyin.com/search/AQ%E5%87%BB%E8%B4%A5UR%E6%99%8B%E7%BA%A7%E5%90%AF%E7%82%B9%E8%B5%9B",
+          "hot": 8372562,
+          "best_rank": 20,
+          "first_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "last_seen": "2026-12-19T19:24:21.749599181+08:00",
+          "appearances": 1
         },
         {
           "title": "心诉观后感",
