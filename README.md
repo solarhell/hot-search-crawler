@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-19 16:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-19 17:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [尊界V800调查结果公布](https://s.weibo.com/weibo?q=%23%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%85%AC%E5%B8%83%23) — 1008万 · 新
 2. [考研政治](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB) — 622万 · 热
 3. [刘德华公开结婚日期](https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E5%85%AC%E5%BC%80%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%23) — 338.1万 · 新
-4. [世界第一例试管婴儿怎么样了](https://s.weibo.com/weibo?q=%23%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E4%BE%8B%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86%23) — 184.1万 · 新
-5. [推动农业农村现代化迈出坚实步伐](https://s.weibo.com/weibo?q=%23%E6%8E%A8%E5%8A%A8%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E8%BF%88%E5%87%BA%E5%9D%9A%E5%AE%9E%E6%AD%A5%E4%BC%90%23) — 154.9万 · 新
-6. [奶奶不敢打扰儿媳睡觉孩子却没了](https://s.weibo.com/weibo?q=%23%E5%A5%B6%E5%A5%B6%E4%B8%8D%E6%95%A2%E6%89%93%E6%89%B0%E5%84%BF%E5%AA%B3%E7%9D%A1%E8%A7%89%E5%AD%A9%E5%AD%90%E5%8D%B4%E6%B2%A1%E4%BA%86%23) — 141.4万 · 新
-7. [考研政治徐涛发文](https://s.weibo.com/weibo?q=%23%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E5%BE%90%E6%B6%9B%E5%8F%91%E6%96%87%23) — 140.5万 · 新
-8. [考研](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94) — 137.8万 · 新
-9. [suk 青稚白小纯](https://s.weibo.com/weibo?q=suk+%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF) — 128.4万
-10. [沙丘3宣布中国首映礼取消](https://s.weibo.com/weibo?q=%23%E6%B2%99%E4%B8%983%E5%AE%A3%E5%B8%83%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%98%A0%E7%A4%BC%E5%8F%96%E6%B6%88%23) — 119万 · 新
+4. [考研英语 英二简单英一难](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD+%E8%8B%B1%E4%BA%8C%E7%AE%80%E5%8D%95%E8%8B%B1%E4%B8%80%E9%9A%BE) — 214.7万 · 新
+5. [考研英语一](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80) — 191.9万 · 新
+6. [世界第一例试管婴儿怎么样了](https://s.weibo.com/weibo?q=%23%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E4%BE%8B%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86%23) — 184.1万 · 新
+7. [推动农业农村现代化迈出坚实步伐](https://s.weibo.com/weibo?q=%23%E6%8E%A8%E5%8A%A8%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E8%BF%88%E5%87%BA%E5%9D%9A%E5%AE%9E%E6%AD%A5%E4%BC%90%23) — 154.9万 · 新
+8. [奶奶不敢打扰儿媳睡觉孩子却没了](https://s.weibo.com/weibo?q=%23%E5%A5%B6%E5%A5%B6%E4%B8%8D%E6%95%A2%E6%89%93%E6%89%B0%E5%84%BF%E5%AA%B3%E7%9D%A1%E8%A7%89%E5%AD%A9%E5%AD%90%E5%8D%B4%E6%B2%A1%E4%BA%86%23) — 141.4万 · 新
+9. [考研政治徐涛发文](https://s.weibo.com/weibo?q=%23%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E5%BE%90%E6%B6%9B%E5%8F%91%E6%96%87%23) — 140.5万 · 新
+10. [考研](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94) — 137.8万 · 新
 
 ### 抖音
 
