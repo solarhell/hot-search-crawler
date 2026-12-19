@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-19 14:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-19 15:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -23,8 +23,8 @@
 6. [考研政治徐涛发文](https://s.weibo.com/weibo?q=%23%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E5%BE%90%E6%B6%9B%E5%8F%91%E6%96%87%23) — 140.5万 · 新
 7. [考研](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94) — 137.8万 · 新
 8. [suk 青稚白小纯](https://s.weibo.com/weibo?q=suk+%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF) — 128.4万
-9. [买房前没人告诉我的避坑清单](https://s.weibo.com/weibo?q=%E4%B9%B0%E6%88%BF%E5%89%8D%E6%B2%A1%E4%BA%BA%E5%91%8A%E8%AF%89%E6%88%91%E7%9A%84%E9%81%BF%E5%9D%91%E6%B8%85%E5%8D%95) — 109.9万 · 新
-10. [2027年三农工作怎么干](https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2%23) — 103.5万
+9. [沙丘3宣布中国首映礼取消](https://s.weibo.com/weibo?q=%23%E6%B2%99%E4%B8%983%E5%AE%A3%E5%B8%83%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%98%A0%E7%A4%BC%E5%8F%96%E6%B6%88%23) — 119万 · 新
+10. [买房前没人告诉我的避坑清单](https://s.weibo.com/weibo?q=%E4%B9%B0%E6%88%BF%E5%89%8D%E6%B2%A1%E4%BA%BA%E5%91%8A%E8%AF%89%E6%88%91%E7%9A%84%E9%81%BF%E5%9D%91%E6%B8%85%E5%8D%95) — 109.9万 · 新
 
 ### 抖音
 
