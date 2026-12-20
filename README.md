@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-20 22:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-20 23:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -28,16 +28,16 @@
 
 ### 抖音
 
-1. [考研数学结束](https://www.douyin.com/search/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E7%BB%93%E6%9D%9F) — 1238.9万
-2. [AQ击败UR晋级启点赛](https://www.douyin.com/search/AQ%E5%87%BB%E8%B4%A5UR%E6%99%8B%E7%BA%A7%E5%90%AF%E7%82%B9%E8%B5%9B) — 1233.2万
-3. [中国选手提前包揽苏格兰赛冠亚军](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%80%89%E6%89%8B%E6%8F%90%E5%89%8D%E5%8C%85%E6%8F%BD%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%B5%9B%E5%86%A0%E4%BA%9A%E5%86%9B) — 1226.4万
+1. [中国选手提前包揽苏格兰赛冠亚军](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%80%89%E6%89%8B%E6%8F%90%E5%89%8D%E5%8C%85%E6%8F%BD%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%B5%9B%E5%86%A0%E4%BA%9A%E5%86%9B) — 1239.4万
+2. [考研数学结束](https://www.douyin.com/search/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E7%BB%93%E6%9D%9F) — 1238.9万
+3. [AQ击败UR晋级启点赛](https://www.douyin.com/search/AQ%E5%87%BB%E8%B4%A5UR%E6%99%8B%E7%BA%A7%E5%90%AF%E7%82%B9%E8%B5%9B) — 1233.2万
 4. [弗拉格48分率独行侠大胜公牛](https://www.douyin.com/search/%E5%BC%97%E6%8B%89%E6%A0%BC48%E5%88%86%E7%8E%87%E7%8B%AC%E8%A1%8C%E4%BE%A0%E5%A4%A7%E8%83%9C%E5%85%AC%E7%89%9B) — 1215.5万
 5. [2026最值得打卡的机位](https://www.douyin.com/search/2026%E6%9C%80%E5%80%BC%E5%BE%97%E6%89%93%E5%8D%A1%E7%9A%84%E6%9C%BA%E4%BD%8D) — 1210.2万
 6. [吴宜泽6:5希金斯晋级决赛](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD6:5%E5%B8%8C%E9%87%91%E6%96%AF%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B) — 1208.7万
 7. [歌手伍佳丽病逝年仅40岁](https://www.douyin.com/search/%E6%AD%8C%E6%89%8B%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%97%85%E9%80%9D%E5%B9%B4%E4%BB%8540%E5%B2%81) — 1207.3万
 8. [湖人114:106战胜掘金](https://www.douyin.com/search/%E6%B9%96%E4%BA%BA114:106%E6%88%98%E8%83%9C%E6%8E%98%E9%87%91) — 1207万
 9. [农业强链激发乡村新活力](https://www.douyin.com/search/%E5%86%9C%E4%B8%9A%E5%BC%BA%E9%93%BE%E6%BF%80%E5%8F%91%E4%B9%A1%E6%9D%91%E6%96%B0%E6%B4%BB%E5%8A%9B) — 1204.3万
-10. [2027考研开考](https://www.douyin.com/search/2027%E8%80%83%E7%A0%94%E5%BC%80%E8%80%83) — 1201.4万
+10. [跨年烟花去哪看](https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E7%83%9F%E8%8A%B1%E5%8E%BB%E5%93%AA%E7%9C%8B) — 1203.7万
 
 ### 小红书
 
