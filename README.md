@@ -11,12 +11,12 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-21 00:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-21 01:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [佘诗曼母亲去世](https://s.weibo.com/weibo?q=%23%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E5%8E%BB%E4%B8%96%23) — 139.8万 · 新
-2. [PEL 领域](https://s.weibo.com/weibo?q=PEL+%E9%A2%86%E5%9F%9F) — 72.9万 · 新
+1. [PEL 领域](https://s.weibo.com/weibo?q=PEL+%E9%A2%86%E5%9F%9F) — 149.3万 · 新
+2. [佘诗曼母亲去世](https://s.weibo.com/weibo?q=%23%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E5%8E%BB%E4%B8%96%23) — 139.8万 · 新
 3. [持续筑牢农业农村发展基础](https://s.weibo.com/weibo?q=%23%E6%8C%81%E7%BB%AD%E7%AD%91%E7%89%A2%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E5%8F%91%E5%B1%95%E5%9F%BA%E7%A1%80%23) — 57.7万
 4. [2026星光大赏VIP之星](https://s.weibo.com/weibo?q=2026%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8FVIP%E4%B9%8B%E6%98%9F) — 56.6万 · 新
 5. [十日终焉](https://s.weibo.com/weibo?q=%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89) — 54.4万 · 新
@@ -29,14 +29,14 @@
 ### 抖音
 
 1. [跨年烟花去哪看](https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E7%83%9F%E8%8A%B1%E5%8E%BB%E5%93%AA%E7%9C%8B) — 1239.6万
-2. [冬至就爱这一口糯叽叽](https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E5%B0%B1%E7%88%B1%E8%BF%99%E4%B8%80%E5%8F%A3%E7%B3%AF%E5%8F%BD%E5%8F%BD) — 1228.5万
+2. [冬至就爱这一口糯叽叽](https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E5%B0%B1%E7%88%B1%E8%BF%99%E4%B8%80%E5%8F%A3%E7%B3%AF%E5%8F%BD%E5%8F%BD) — 1236.4万
 3. [六张网培育经济新动能](https://www.douyin.com/search/%E5%85%AD%E5%BC%A0%E7%BD%91%E5%9F%B9%E8%82%B2%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD) — 1147.8万
 4. [沙超杯利雅得胜利vs拉斯永恒](https://www.douyin.com/search/%E6%B2%99%E8%B6%85%E6%9D%AF%E5%88%A9%E9%9B%85%E5%BE%97%E8%83%9C%E5%88%A9vs%E6%8B%89%E6%96%AF%E6%B0%B8%E6%81%92) — 1130.7万
 5. [考研数学结束](https://www.douyin.com/search/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E7%BB%93%E6%9D%9F) — 1069.6万
 6. [不小心拍出了人生街拍](https://www.douyin.com/search/%E4%B8%8D%E5%B0%8F%E5%BF%83%E6%8B%8D%E5%87%BA%E4%BA%86%E4%BA%BA%E7%94%9F%E8%A1%97%E6%8B%8D) — 1055.2万
-7. [这届网友开始自己手搓春晚短片](https://www.douyin.com/search/%E8%BF%99%E5%B1%8A%E7%BD%91%E5%8F%8B%E5%BC%80%E5%A7%8B%E8%87%AA%E5%B7%B1%E6%89%8B%E6%90%93%E6%98%A5%E6%99%9A%E7%9F%AD%E7%89%87) — 936.7万
+7. [这届网友开始自己手搓春晚短片](https://www.douyin.com/search/%E8%BF%99%E5%B1%8A%E7%BD%91%E5%8F%8B%E5%BC%80%E5%A7%8B%E8%87%AA%E5%B7%B1%E6%89%8B%E6%90%93%E6%98%A5%E6%99%9A%E7%9F%AD%E7%89%87) — 1040.3万
 8. [全网沦陷雪中悍刀行](https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E6%B2%A6%E9%99%B7%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C) — 931.2万
-9. [江寻千学习竹海飞人](https://www.douyin.com/search/%E6%B1%9F%E5%AF%BB%E5%8D%83%E5%AD%A6%E4%B9%A0%E7%AB%B9%E6%B5%B7%E9%A3%9E%E4%BA%BA) — 928.2万
+9. [江寻千学习竹海飞人](https://www.douyin.com/search/%E6%B1%9F%E5%AF%BB%E5%8D%83%E5%AD%A6%E4%B9%A0%E7%AB%B9%E6%B5%B7%E9%A3%9E%E4%BA%BA) — 930.6万
 10. [湖远行挑战南极大陆骑行探险](https://www.douyin.com/search/%E6%B9%96%E8%BF%9C%E8%A1%8C%E6%8C%91%E6%88%98%E5%8D%97%E6%9E%81%E5%A4%A7%E9%99%86%E9%AA%91%E8%A1%8C%E6%8E%A2%E9%99%A9) — 927.7万
 
 ### 小红书
