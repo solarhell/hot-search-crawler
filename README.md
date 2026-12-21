@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-21 17:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-21 18:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -24,7 +24,7 @@
 7. [87版红楼梦晴雯扮演者去世](https://s.weibo.com/weibo?q=%2387%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%8E%BB%E4%B8%96%23) — 113.7万 · 新
 8. [上海交通委回应清退几万辆网约车](https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A7%94%E5%9B%9E%E5%BA%94%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6) — 112.2万 · 新
 9. [上海出租车司机称收入明显增加](https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E6%94%B6%E5%85%A5%E6%98%8E%E6%98%BE%E5%A2%9E%E5%8A%A0%23) — 112.1万
-10. [致敬冰天雪地中的温暖守护](https://s.weibo.com/weibo?q=%23%E8%87%B4%E6%95%AC%E5%86%B0%E5%A4%A9%E9%9B%AA%E5%9C%B0%E4%B8%AD%E7%9A%84%E6%B8%A9%E6%9A%96%E5%AE%88%E6%8A%A4%23) — 104.8万 · 新
+10. [初代跑男五哈合体](https://s.weibo.com/weibo?q=%E5%88%9D%E4%BB%A3%E8%B7%91%E7%94%B7%E4%BA%94%E5%93%88%E5%90%88%E4%BD%93) — 111.3万 · 新
 
 ### 抖音
 
@@ -34,10 +34,10 @@
 4. [吴宜泽9:3击败周跃龙夺冠](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD9:3%E5%87%BB%E8%B4%A5%E5%91%A8%E8%B7%83%E9%BE%99%E5%A4%BA%E5%86%A0) — 1226万
 5. [沙超杯利雅得胜利vs拉斯永恒](https://www.douyin.com/search/%E6%B2%99%E8%B6%85%E6%9D%AF%E5%88%A9%E9%9B%85%E5%BE%97%E8%83%9C%E5%88%A9vs%E6%8B%89%E6%96%AF%E6%B0%B8%E6%81%92) — 1221.6万
 6. [六张网培育经济新动能](https://www.douyin.com/search/%E5%85%AD%E5%BC%A0%E7%BD%91%E5%9F%B9%E8%82%B2%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD) — 1210.8万
-7. [冬至最想吃的饺子belike](https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E6%9C%80%E6%83%B3%E5%90%83%E7%9A%84%E9%A5%BA%E5%AD%90belike) — 1209.5万
-8. [阿森纳3:2击败曼联](https://www.douyin.com/search/%E9%98%BF%E6%A3%AE%E7%BA%B33:2%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94) — 1199.4万
-9. [我国投资结构不断优化](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%8A%95%E8%B5%84%E7%BB%93%E6%9E%84%E4%B8%8D%E6%96%AD%E4%BC%98%E5%8C%96) — 1177.7万
-10. [勇士116:101逆转雄鹿](https://www.douyin.com/search/%E5%8B%87%E5%A3%AB116:101%E9%80%86%E8%BD%AC%E9%9B%84%E9%B9%BF) — 1156.6万
+7. [浙江省委原书记易炼红被双开](https://www.douyin.com/search/%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%98%93%E7%82%BC%E7%BA%A2%E8%A2%AB%E5%8F%8C%E5%BC%80) — 1210.2万
+8. [冬至最想吃的饺子belike](https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E6%9C%80%E6%83%B3%E5%90%83%E7%9A%84%E9%A5%BA%E5%AD%90belike) — 1209.5万
+9. [阿森纳3:2击败曼联](https://www.douyin.com/search/%E9%98%BF%E6%A3%AE%E7%BA%B33:2%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94) — 1199.4万
+10. [我国投资结构不断优化](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%8A%95%E8%B5%84%E7%BB%93%E6%9E%84%E4%B8%8D%E6%96%AD%E4%BC%98%E5%8C%96) — 1177.7万
 
 ### 小红书
 
