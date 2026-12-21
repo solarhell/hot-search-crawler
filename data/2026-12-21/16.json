@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-21T16:24:23.487162096+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-21T16:24:24.341154866+08:00",
+      "elapsed_ms": 853,
+      "items": [
+        {
+          "rank": 1,
+          "title": "AG领域风波不能一罚了之",
+          "url": "https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E9%A3%8E%E6%B3%A2%E4%B8%8D%E8%83%BD%E4%B8%80%E7%BD%9A%E4%BA%86%E4%B9%8B%23",
+          "hot": 1134769,
+          "tag": "热"
+        },
+        {
+          "rank": 2,
+          "title": "初代跑男五哈合体",
+          "url": "https://s.weibo.com/weibo?q=%E5%88%9D%E4%BB%A3%E8%B7%91%E7%94%B7%E4%BA%94%E5%93%88%E5%90%88%E4%BD%93",
+          "hot": 804145,
+          "tag": "新"
+        },
+        {
+          "rank": 3,
+          "title": "我国成功发射卫星互联网低轨32组卫星",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E5%8D%AB%E6%98%9F%E4%BA%92%E8%81%94%E7%BD%91%E4%BD%8E%E8%BD%A832%E7%BB%84%E5%8D%AB%E6%98%9F%23",
+          "hot": 647033
+        },
+        {
+          "rank": 4,
+          "title": "宝马5系国补后裸车22.98万",
+          "url": "https://s.weibo.com/weibo?q=%E5%AE%9D%E9%A9%AC5%E7%B3%BB%E5%9B%BD%E8%A1%A5%E5%90%8E%E8%A3%B8%E8%BD%A622.98%E4%B8%87",
+          "hot": 646882,
+          "tag": "新"
+        },
+        {
+          "rank": 5,
+          "title": "嫌母丑员工被辞退后下跪认错被拒",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AB%8C%E6%AF%8D%E4%B8%91%E5%91%98%E5%B7%A5%E8%A2%AB%E8%BE%9E%E9%80%80%E5%90%8E%E4%B8%8B%E8%B7%AA%E8%AE%A4%E9%94%99%E8%A2%AB%E6%8B%92%23",
+          "hot": 644967
+        },
+        {
+          "rank": 6,
+          "title": "金价",
+          "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7",
+          "hot": 623831,
+          "tag": "新"
+        },
+        {
+          "rank": 7,
+          "title": "宝马5系降价促销",
+          "url": "https://s.weibo.com/weibo?q=%E5%AE%9D%E9%A9%AC5%E7%B3%BB%E9%99%8D%E4%BB%B7%E4%BF%83%E9%94%80",
+          "hot": 473134,
+          "tag": "新"
+        },
+        {
+          "rank": 8,
+          "title": "白小纯对青稚说你是小可爱",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%AF%B9%E9%9D%92%E7%A8%9A%E8%AF%B4%E4%BD%A0%E6%98%AF%E5%B0%8F%E5%8F%AF%E7%88%B1%23",
+          "hot": 361642,
+          "tag": "新"
+        },
+        {
+          "rank": 9,
+          "title": "易方达6亿基金无人认领",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%93%E6%96%B9%E8%BE%BE6%E4%BA%BF%E5%9F%BA%E9%87%91%E6%97%A0%E4%BA%BA%E8%AE%A4%E9%A2%86",
+          "hot": 349128,
+          "tag": "新"
+        },
+        {
+          "rank": 10,
+          "title": "孙浩曝胡歌随身携带除颤仪",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%B5%A9%E6%9B%9D%E8%83%A1%E6%AD%8C%E9%9A%8F%E8%BA%AB%E6%90%BA%E5%B8%A6%E9%99%A4%E9%A2%A4%E4%BB%AA%23",
+          "hot": 346161,
+          "tag": "综艺"
+        },
+        {
+          "rank": 11,
+          "title": "甲亢哥日本行遇冷",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%97%A5%E6%9C%AC%E8%A1%8C%E9%81%87%E5%86%B7",
+          "hot": 342582,
+          "tag": "新"
+        },
+        {
+          "rank": 12,
+          "title": "胡先煦李宛妲是圈内公开了吧",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%83%A1%E5%85%88%E7%85%A6%E6%9D%8E%E5%AE%9B%E5%A6%B2%E6%98%AF%E5%9C%88%E5%86%85%E5%85%AC%E5%BC%80%E4%BA%86%E5%90%A7%23",
+          "hot": 331633,
+          "tag": "热"
+        },
+        {
+          "rank": 13,
+          "title": "金店忙疯了",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E5%BA%97%E5%BF%99%E7%96%AF%E4%BA%86%23",
+          "hot": 323404,
+          "tag": "新"
+        },
+        {
+          "rank": 14,
+          "title": "上海网约车司机月交七八千份子钱",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E6%9C%88%E4%BA%A4%E4%B8%83%E5%85%AB%E5%8D%83%E4%BB%BD%E5%AD%90%E9%92%B1",
+          "hot": 315392,
+          "tag": "新"
+        },
+        {
+          "rank": 15,
+          "title": "虞书欣自己接档自己",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%87%AA%E5%B7%B1%E6%8E%A5%E6%A1%A3%E8%87%AA%E5%B7%B1%23",
+          "hot": 304353,
+          "tag": "新"
+        },
+        {
+          "rank": 16,
+          "title": "王楚然座位从第六排到第一排",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%BA%A7%E4%BD%8D%E4%BB%8E%E7%AC%AC%E5%85%AD%E6%8E%92%E5%88%B0%E7%AC%AC%E4%B8%80%E6%8E%92%23",
+          "hot": 301374,
+          "tag": "盛典"
+        },
+        {
+          "rank": 17,
+          "title": "王者荣耀新赛季",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E6%96%B0%E8%B5%9B%E5%AD%A3",
+          "hot": 273530,
+          "tag": "新"
+        },
+        {
+          "rank": 18,
+          "title": "发1.8亿老板辞退嫌母丑员工",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%911.8%E4%BA%BF%E8%80%81%E6%9D%BF%E8%BE%9E%E9%80%80%E5%AB%8C%E6%AF%8D%E4%B8%91%E5%91%98%E5%B7%A5%23",
+          "hot": 273234
+        },
+        {
+          "rank": 19,
+          "title": "DeepSeek包揽全球调用量前三",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%8C%85%E6%8F%BD%E5%85%A8%E7%90%83%E8%B0%83%E7%94%A8%E9%87%8F%E5%89%8D%E4%B8%89%23",
+          "hot": 273115
+        },
+        {
+          "rank": 20,
+          "title": "当地人证实女子偶遇发小墓地属实",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BD%93%E5%9C%B0%E4%BA%BA%E8%AF%81%E5%AE%9E%E5%A5%B3%E5%AD%90%E5%81%B6%E9%81%87%E5%8F%91%E5%B0%8F%E5%A2%93%E5%9C%B0%E5%B1%9E%E5%AE%9E%23",
+          "hot": 272599,
+          "tag": "新"
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-21T16:24:25.437134876+08:00",
+      "elapsed_ms": 1949,
+      "items": [
+        {
+          "rank": 1,
+          "title": "87版红楼梦晴雯扮演者安雯去世",
+          "url": "https://www.douyin.com/search/87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E5%8E%BB%E4%B8%96",
+          "hot": 11532498,
+          "extra": {
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2822347",
+            "event_time": 1797781437,
+            "label": 3
+          }
+        },
+        {
+          "rank": 2,
+          "title": "吴宜泽9:3击败周跃龙夺冠",
+          "url": "https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD9:3%E5%87%BB%E8%B4%A5%E5%91%A8%E8%B7%83%E9%BE%99%E5%A4%BA%E5%86%A0",
+          "hot": 11405794,
+          "extra": {
+            "label": 3,
+            "video_count": 7,
+            "discuss_video_count": 1,
+            "sentence_id": "2822391",
+            "event_time": 1797808698
+          }
+        },
+        {
+          "rank": 3,
+          "title": "住房消费政策组合拳持续发力",
+          "url": "https://www.douyin.com/search/%E4%BD%8F%E6%88%BF%E6%B6%88%E8%B4%B9%E6%94%BF%E7%AD%96%E7%BB%84%E5%90%88%E6%8B%B3%E6%8C%81%E7%BB%AD%E5%8F%91%E5%8A%9B",
+          "hot": 11198366,
+          "extra": {
+            "sentence_id": "2823781",
+            "event_time": 1797836723,
+            "video_count": 1,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 4,
+          "title": "勇士116:101逆转雄鹿",
+          "url": "https://www.douyin.com/search/%E5%8B%87%E5%A3%AB116:101%E9%80%86%E8%BD%AC%E9%9B%84%E9%B9%BF",
+          "hot": 11098510,
+          "extra": {
+            "label": 3,
+            "video_count": 4,
+            "discuss_video_count": 1,
+            "sentence_id": "2823268",
+            "event_time": 1797824805
+          }
+        },
+        {
+          "rank": 5,
+          "title": "阿森纳3:2击败曼联",
+          "url": "https://www.douyin.com/search/%E9%98%BF%E6%A3%AE%E7%BA%B33:2%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94",
+          "hot": 10484334,
+          "extra": {
+            "sentence_id": "2822494",
+            "event_time": 1797811292,
+            "video_count": 14,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 6,
+          "title": "年末聚会穿搭没有对手",
+          "url": "https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E8%81%9A%E4%BC%9A%E7%A9%BF%E6%90%AD%E6%B2%A1%E6%9C%89%E5%AF%B9%E6%89%8B",
+          "hot": 10419593,
+          "extra": {
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2823027",
+            "event_time": 1797821000
+          }
+        },
+        {
+          "rank": 7,
+          "title": "送一杯奶茶给2026收个官",
+          "url": "https://www.douyin.com/search/%E9%80%81%E4%B8%80%E6%9D%AF%E5%A5%B6%E8%8C%B6%E7%BB%992026%E6%94%B6%E4%B8%AA%E5%AE%98",
+          "hot": 9309356,
+          "extra": {
+            "label": 8,
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2823139",
+            "event_time": 1797823120
+          }
+        },
+        {
+          "rank": 8,
+          "title": "江寻千学习竹海飞人",
+          "url": "https://www.douyin.com/search/%E6%B1%9F%E5%AF%BB%E5%8D%83%E5%AD%A6%E4%B9%A0%E7%AB%B9%E6%B5%B7%E9%A3%9E%E4%BA%BA",
+          "hot": 9297769,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2820336",
+            "event_time": 1797730019,
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 9,
+          "title": "冬至最想吃的饺子belike",
+          "url": "https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E6%9C%80%E6%83%B3%E5%90%83%E7%9A%84%E9%A5%BA%E5%AD%90belike",
+          "hot": 9284620,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2820772",
+            "event_time": 1797739601
+          }
+        },
+        {
+          "rank": 10,
+          "title": "用一篇长文回顾我的2026",
+          "url": "https://www.douyin.com/search/%E7%94%A8%E4%B8%80%E7%AF%87%E9%95%BF%E6%96%87%E5%9B%9E%E9%A1%BE%E6%88%91%E7%9A%842026",
+          "hot": 9280212,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2823279",
+            "event_time": 1797824989,
+            "label": 8,
+            "video_count": 10
+          }
+        },
+        {
+          "rank": 11,
+          "title": "说出你的跨年愿望吧",
+          "url": "https://www.douyin.com/search/%E8%AF%B4%E5%87%BA%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4%E6%84%BF%E6%9C%9B%E5%90%A7",
+          "hot": 9276441,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2822191",
+            "event_time": 1797774869,
+            "label": 3,
+            "video_count": 6
+          }
+        },
+        {
+          "rank": 12,
+          "title": "心诉方蕙指认男友是帮凶",
+          "url": "https://www.douyin.com/search/%E5%BF%83%E8%AF%89%E6%96%B9%E8%95%99%E6%8C%87%E8%AE%A4%E7%94%B7%E5%8F%8B%E6%98%AF%E5%B8%AE%E5%87%B6",
+          "hot": 9261764,
+          "extra": {
+            "label": 5,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2820588",
+            "event_time": 1797734933
+          }
+        },
+        {
+          "rank": 13,
+          "title": "上海交通委回应清退网约车传闻",
+          "url": "https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A7%94%E5%9B%9E%E5%BA%94%E6%B8%85%E9%80%80%E7%BD%91%E7%BA%A6%E8%BD%A6%E4%BC%A0%E9%97%BB",
+          "hot": 9228376,
+          "extra": {
+            "sentence_id": "2822920",
+            "event_time": 1797819331,
+            "label": 16,
+            "video_count": 13,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 14,
+          "title": "王楚然黄景瑜同台领奖",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E7%84%B6%E9%BB%84%E6%99%AF%E7%91%9C%E5%90%8C%E5%8F%B0%E9%A2%86%E5%A5%96",
+          "hot": 9083299,
+          "extra": {
+            "label": 3,
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2822174",
+            "event_time": 1797774402
+          }
+        },
+        {
+          "rank": 15,
+          "title": "全世界都抢着和喜羊羊联名",
+          "url": "https://www.douyin.com/search/%E5%85%A8%E4%B8%96%E7%95%8C%E9%83%BD%E6%8A%A2%E7%9D%80%E5%92%8C%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%81%94%E5%90%8D",
+          "hot": 9073810,
+          "extra": {
+            "label": 3,
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2822243",
+            "event_time": 1797775966
+          }
+        },
+        {
+          "rank": 16,
+          "title": "谁能拒绝一锅热乎乎的美食",
+          "url": "https://www.douyin.com/search/%E8%B0%81%E8%83%BD%E6%8B%92%E7%BB%9D%E4%B8%80%E9%94%85%E7%83%AD%E4%B9%8E%E4%B9%8E%E7%9A%84%E7%BE%8E%E9%A3%9F",
+          "hot": 9048108,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2821889",
+            "event_time": 1797766961,
+            "label": 3
+          }
+        },
+        {
+          "rank": 17,
+          "title": "佘诗曼母亲抗癌五年离世",
+          "url": "https://www.douyin.com/search/%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E6%8A%97%E7%99%8C%E4%BA%94%E5%B9%B4%E7%A6%BB%E4%B8%96",
+          "hot": 8965662,
+          "extra": {
+            "label": 3,
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2822493",
+            "event_time": 1797811283
+          }
+        },
+        {
+          "rank": 18,
+          "title": "一口麻辣面爱上沈阳烟火气",
+          "url": "https://www.douyin.com/search/%E4%B8%80%E5%8F%A3%E9%BA%BB%E8%BE%A3%E9%9D%A2%E7%88%B1%E4%B8%8A%E6%B2%88%E9%98%B3%E7%83%9F%E7%81%AB%E6%B0%94",
+          "hot": 8960442,
+          "extra": {
+            "label": 3,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2820721",
+            "event_time": 1797737925
+          }
+        },
+        {
+          "rank": 19,
+          "title": "2026刺激杯嘉年华来啦",
+          "url": "https://www.douyin.com/search/2026%E5%88%BA%E6%BF%80%E6%9D%AF%E5%98%89%E5%B9%B4%E5%8D%8E%E6%9D%A5%E5%95%A6",
+          "hot": 8934847,
+          "extra": {
+            "label": 17,
+            "video_count": 4,
+            "discuss_video_count": 1,
+            "sentence_id": "2823431",
+            "event_time": 1797828438
+          }
+        },
+        {
+          "rank": 20,
+          "title": "吴克群想做普通人的打光师",
+          "url": "https://www.douyin.com/search/%E5%90%B4%E5%85%8B%E7%BE%A4%E6%83%B3%E5%81%9A%E6%99%AE%E9%80%9A%E4%BA%BA%E7%9A%84%E6%89%93%E5%85%89%E5%B8%88",
+          "hot": 8906231,
+          "extra": {
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2823316",
+            "event_time": 1797825742
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-21T16:24:23.947058237+08:00",
+      "elapsed_ms": 459,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
