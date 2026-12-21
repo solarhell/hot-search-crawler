@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-21 22:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-21 23:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [女子买18pm被强卖配件当场摔新机](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E4%B9%B018pm%E8%A2%AB%E5%BC%BA%E5%8D%96%E9%85%8D%E4%BB%B6%E5%BD%93%E5%9C%BA%E6%91%94%E6%96%B0%E6%9C%BA%23) — 153.6万 · 新
-2. [PEL 领域](https://s.weibo.com/weibo?q=PEL+%E9%A2%86%E5%9F%9F) — 149.3万 · 新
-3. [佘诗曼母亲去世](https://s.weibo.com/weibo?q=%23%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E5%8E%BB%E4%B8%96%23) — 139.8万 · 新
-4. [AG领域事件处罚该看事实还是情绪](https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E4%BA%8B%E4%BB%B6%E5%A4%84%E7%BD%9A%E8%AF%A5%E7%9C%8B%E4%BA%8B%E5%AE%9E%E8%BF%98%E6%98%AF%E6%83%85%E7%BB%AA%23) — 118.8万 · 热
-5. [AG领域风波不能一罚了之](https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E9%A3%8E%E6%B3%A2%E4%B8%8D%E8%83%BD%E4%B8%80%E7%BD%9A%E4%BA%86%E4%B9%8B%23) — 116.8万 · 新
-6. [甲亢哥日本行遇冷](https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%97%A5%E6%9C%AC%E8%A1%8C%E9%81%87%E5%86%B7) — 116.7万 · 新
-7. [易炼红被双开](https://s.weibo.com/weibo?q=%E6%98%93%E7%82%BC%E7%BA%A2%E8%A2%AB%E5%8F%8C%E5%BC%80) — 116.7万 · 新
-8. [87版红楼梦晴雯扮演者去世](https://s.weibo.com/weibo?q=%2387%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%8E%BB%E4%B8%96%23) — 113.7万 · 新
-9. [上海交通委回应清退几万辆网约车](https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A7%94%E5%9B%9E%E5%BA%94%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6) — 112.2万 · 新
-10. [上海出租车司机称收入明显增加](https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E6%94%B6%E5%85%A5%E6%98%8E%E6%98%BE%E5%A2%9E%E5%8A%A0%23) — 112.1万
+1. [青稚说我给礼根复仇](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%AF%B4%E6%88%91%E7%BB%99%E7%A4%BC%E6%A0%B9%E5%A4%8D%E4%BB%87%23) — 184.6万 · 新
+2. [女子买18pm被强卖配件当场摔新机](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E4%B9%B018pm%E8%A2%AB%E5%BC%BA%E5%8D%96%E9%85%8D%E4%BB%B6%E5%BD%93%E5%9C%BA%E6%91%94%E6%96%B0%E6%9C%BA%23) — 153.6万 · 新
+3. [PEL 领域](https://s.weibo.com/weibo?q=PEL+%E9%A2%86%E5%9F%9F) — 149.3万 · 新
+4. [佘诗曼母亲去世](https://s.weibo.com/weibo?q=%23%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E5%8E%BB%E4%B8%96%23) — 139.8万 · 新
+5. [AG领域事件处罚该看事实还是情绪](https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E4%BA%8B%E4%BB%B6%E5%A4%84%E7%BD%9A%E8%AF%A5%E7%9C%8B%E4%BA%8B%E5%AE%9E%E8%BF%98%E6%98%AF%E6%83%85%E7%BB%AA%23) — 118.8万 · 热
+6. [AG领域风波不能一罚了之](https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E9%A3%8E%E6%B3%A2%E4%B8%8D%E8%83%BD%E4%B8%80%E7%BD%9A%E4%BA%86%E4%B9%8B%23) — 116.8万 · 新
+7. [甲亢哥日本行遇冷](https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%97%A5%E6%9C%AC%E8%A1%8C%E9%81%87%E5%86%B7) — 116.7万 · 新
+8. [易炼红被双开](https://s.weibo.com/weibo?q=%E6%98%93%E7%82%BC%E7%BA%A2%E8%A2%AB%E5%8F%8C%E5%BC%80) — 116.7万 · 新
+9. [87版红楼梦晴雯扮演者去世](https://s.weibo.com/weibo?q=%2387%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%8E%BB%E4%B8%96%23) — 113.7万 · 新
+10. [上海交通委回应清退几万辆网约车](https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A7%94%E5%9B%9E%E5%BA%94%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6) — 112.2万 · 新
 
 ### 抖音
 
