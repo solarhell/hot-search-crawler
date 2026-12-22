@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-22 19:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-22 20:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -19,12 +19,12 @@
 2. [电影院为抓大臭脚暂停电影](https://s.weibo.com/weibo?q=%E7%94%B5%E5%BD%B1%E9%99%A2%E4%B8%BA%E6%8A%93%E5%A4%A7%E8%87%AD%E8%84%9A%E6%9A%82%E5%81%9C%E7%94%B5%E5%BD%B1) — 230万 · 新
 3. [白小纯芭莎男士开售](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%8A%AD%E8%8E%8E%E7%94%B7%E5%A3%AB%E5%BC%80%E5%94%AE) — 156.6万 · 新
 4. [耐克终止与杜兰特合作](https://s.weibo.com/weibo?q=%E8%80%90%E5%85%8B%E7%BB%88%E6%AD%A2%E4%B8%8E%E6%9D%9C%E5%85%B0%E7%89%B9%E5%90%88%E4%BD%9C) — 148.3万 · 新
-5. [公司让41名员工替公司贷款5000万](https://s.weibo.com/weibo?q=%23%E5%85%AC%E5%8F%B8%E8%AE%A941%E5%90%8D%E5%91%98%E5%B7%A5%E6%9B%BF%E5%85%AC%E5%8F%B8%E8%B4%B7%E6%AC%BE5000%E4%B8%87%23) — 129万 · 新
-6. [京东声明注资追觅](https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C%E5%A3%B0%E6%98%8E%E6%B3%A8%E8%B5%84%E8%BF%BD%E8%A7%85%23) — 128.6万 · 新
-7. [冬至](https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3) — 124万 · 新
-8. [白小纯说和青稚有秘密但不能说](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%AF%B4%E5%92%8C%E9%9D%92%E7%A8%9A%E6%9C%89%E7%A7%98%E5%AF%86%E4%BD%86%E4%B8%8D%E8%83%BD%E8%AF%B4) — 123.7万 · 新
-9. [女子存款少1700元点钞机后找回](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%AD%98%E6%AC%BE%E5%B0%911700%E5%85%83%E7%82%B9%E9%92%9E%E6%9C%BA%E5%90%8E%E6%89%BE%E5%9B%9E%23) — 118.1万 · 新
-10. [情深深雨濛濛本世纪最伟大的改编](https://s.weibo.com/weibo?q=%23%E6%83%85%E6%B7%B1%E6%B7%B1%E9%9B%A8%E6%BF%9B%E6%BF%9B%E6%9C%AC%E4%B8%96%E7%BA%AA%E6%9C%80%E4%BC%9F%E5%A4%A7%E7%9A%84%E6%94%B9%E7%BC%96%23) — 113万 · 新
+5. [高中生确诊白血病后冻精家人发声](https://s.weibo.com/weibo?q=%23%E9%AB%98%E4%B8%AD%E7%94%9F%E7%A1%AE%E8%AF%8A%E7%99%BD%E8%A1%80%E7%97%85%E5%90%8E%E5%86%BB%E7%B2%BE%E5%AE%B6%E4%BA%BA%E5%8F%91%E5%A3%B0%23) — 144.3万 · 新
+6. [公司让41名员工替公司贷款5000万](https://s.weibo.com/weibo?q=%23%E5%85%AC%E5%8F%B8%E8%AE%A941%E5%90%8D%E5%91%98%E5%B7%A5%E6%9B%BF%E5%85%AC%E5%8F%B8%E8%B4%B7%E6%AC%BE5000%E4%B8%87%23) — 129万 · 新
+7. [京东声明注资追觅](https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C%E5%A3%B0%E6%98%8E%E6%B3%A8%E8%B5%84%E8%BF%BD%E8%A7%85%23) — 128.6万 · 新
+8. [冬至](https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3) — 124万 · 新
+9. [白小纯说和青稚有秘密但不能说](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%AF%B4%E5%92%8C%E9%9D%92%E7%A8%9A%E6%9C%89%E7%A7%98%E5%AF%86%E4%BD%86%E4%B8%8D%E8%83%BD%E8%AF%B4) — 123.7万 · 新
+10. [女子存款少1700元点钞机后找回](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%AD%98%E6%AC%BE%E5%B0%911700%E5%85%83%E7%82%B9%E9%92%9E%E6%9C%BA%E5%90%8E%E6%89%BE%E5%9B%9E%23) — 118.1万 · 新
 
 ### 抖音
 
