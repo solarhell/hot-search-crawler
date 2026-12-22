@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-22 18:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-22 19:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -23,8 +23,8 @@
 6. [京东声明注资追觅](https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C%E5%A3%B0%E6%98%8E%E6%B3%A8%E8%B5%84%E8%BF%BD%E8%A7%85%23) — 128.6万 · 新
 7. [冬至](https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3) — 124万 · 新
 8. [白小纯说和青稚有秘密但不能说](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%AF%B4%E5%92%8C%E9%9D%92%E7%A8%9A%E6%9C%89%E7%A7%98%E5%AF%86%E4%BD%86%E4%B8%8D%E8%83%BD%E8%AF%B4) — 123.7万 · 新
-9. [情深深雨濛濛本世纪最伟大的改编](https://s.weibo.com/weibo?q=%23%E6%83%85%E6%B7%B1%E6%B7%B1%E9%9B%A8%E6%BF%9B%E6%BF%9B%E6%9C%AC%E4%B8%96%E7%BA%AA%E6%9C%80%E4%BC%9F%E5%A4%A7%E7%9A%84%E6%94%B9%E7%BC%96%23) — 113万 · 新
-10. [中央农村工作会议释放多重信号](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%A4%9A%E9%87%8D%E4%BF%A1%E5%8F%B7%23) — 111.1万 · 新
+9. [女子存款少1700元点钞机后找回](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%AD%98%E6%AC%BE%E5%B0%911700%E5%85%83%E7%82%B9%E9%92%9E%E6%9C%BA%E5%90%8E%E6%89%BE%E5%9B%9E%23) — 118.1万 · 新
+10. [情深深雨濛濛本世纪最伟大的改编](https://s.weibo.com/weibo?q=%23%E6%83%85%E6%B7%B1%E6%B7%B1%E9%9B%A8%E6%BF%9B%E6%BF%9B%E6%9C%AC%E4%B8%96%E7%BA%AA%E6%9C%80%E4%BC%9F%E5%A4%A7%E7%9A%84%E6%94%B9%E7%BC%96%23) — 113万 · 新
 
 ### 抖音
 
@@ -33,11 +33,11 @@
 3. [A股开盘](https://www.douyin.com/search/A%E8%82%A1%E5%BC%80%E7%9B%98) — 1207.9万
 4. [杨瀚森复出砍4分2篮板2助攻](https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%A4%8D%E5%87%BA%E7%A0%8D4%E5%88%862%E7%AF%AE%E6%9D%BF2%E5%8A%A9%E6%94%BB) — 1200.9万
 5. [黄蜂107:96战胜76人](https://www.douyin.com/search/%E9%BB%84%E8%9C%82107:96%E6%88%98%E8%83%9C76%E4%BA%BA) — 1197.8万
-6. [浏阳烟花厂爆炸事故调查报告发布](https://www.douyin.com/search/%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A%E5%8F%91%E5%B8%83) — 1194.6万
-7. [我的饺子肥嘟嘟的](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E9%A5%BA%E5%AD%90%E8%82%A5%E5%98%9F%E5%98%9F%E7%9A%84) — 1190万
-8. [美参众两院通过芯片出口管制法案](https://www.douyin.com/search/%E7%BE%8E%E5%8F%82%E4%BC%97%E4%B8%A4%E9%99%A2%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88) — 1175.8万
-9. [AG领域直播念不雅ID被处罚](https://www.douyin.com/search/AG%E9%A2%86%E5%9F%9F%E7%9B%B4%E6%92%AD%E5%BF%B5%E4%B8%8D%E9%9B%85ID%E8%A2%AB%E5%A4%84%E7%BD%9A) — 1172.7万
-10. [年末聚会穿搭没有对手](https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E8%81%9A%E4%BC%9A%E7%A9%BF%E6%90%AD%E6%B2%A1%E6%9C%89%E5%AF%B9%E6%89%8B) — 1172.5万
+6. [京东决定向追觅科技注资](https://www.douyin.com/search/%E4%BA%AC%E4%B8%9C%E5%86%B3%E5%AE%9A%E5%90%91%E8%BF%BD%E8%A7%85%E7%A7%91%E6%8A%80%E6%B3%A8%E8%B5%84) — 1196.4万
+7. [浏阳烟花厂爆炸事故调查报告发布](https://www.douyin.com/search/%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A%E5%8F%91%E5%B8%83) — 1194.6万
+8. [我的饺子肥嘟嘟的](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E9%A5%BA%E5%AD%90%E8%82%A5%E5%98%9F%E5%98%9F%E7%9A%84) — 1190万
+9. [美参众两院通过芯片出口管制法案](https://www.douyin.com/search/%E7%BE%8E%E5%8F%82%E4%BC%97%E4%B8%A4%E9%99%A2%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88) — 1175.8万
+10. [AG领域直播念不雅ID被处罚](https://www.douyin.com/search/AG%E9%A2%86%E5%9F%9F%E7%9B%B4%E6%92%AD%E5%BF%B5%E4%B8%8D%E9%9B%85ID%E8%A2%AB%E5%A4%84%E7%BD%9A) — 1172.7万
 
 ### 小红书
 
