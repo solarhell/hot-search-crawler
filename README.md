@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-23 04:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-23 05:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -33,11 +33,11 @@
 3. [星舰第16次试飞发射成功](https://www.douyin.com/search/%E6%98%9F%E8%88%B0%E7%AC%AC16%E6%AC%A1%E8%AF%95%E9%A3%9E%E5%8F%91%E5%B0%84%E6%88%90%E5%8A%9F) — 1136.9万
 4. [耐克终止与杜兰特合作](https://www.douyin.com/search/%E8%80%90%E5%85%8B%E7%BB%88%E6%AD%A2%E4%B8%8E%E6%9D%9C%E5%85%B0%E7%89%B9%E5%90%88%E4%BD%9C) — 1133.6万
 5. [雪假带热北方多地冬季旅游](https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8) — 1133.2万
-6. [周雨两次摔拍出言不逊遭禁赛](https://www.douyin.com/search/%E5%91%A8%E9%9B%A8%E4%B8%A4%E6%AC%A1%E6%91%94%E6%8B%8D%E5%87%BA%E8%A8%80%E4%B8%8D%E9%80%8A%E9%81%AD%E7%A6%81%E8%B5%9B) — 1052.6万
-7. [杨瀚森复出砍4分2篮板2助攻](https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%A4%8D%E5%87%BA%E7%A0%8D4%E5%88%862%E7%AF%AE%E6%9D%BF2%E5%8A%A9%E6%94%BB) — 1049.9万
-8. [浏阳烟花厂爆炸事故调查报告发布](https://www.douyin.com/search/%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A%E5%8F%91%E5%B8%83) — 937.9万
+6. [浏阳烟花厂爆炸事故调查报告发布](https://www.douyin.com/search/%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A%E5%8F%91%E5%B8%83) — 1059.5万
+7. [周雨两次摔拍出言不逊遭禁赛](https://www.douyin.com/search/%E5%91%A8%E9%9B%A8%E4%B8%A4%E6%AC%A1%E6%91%94%E6%8B%8D%E5%87%BA%E8%A8%80%E4%B8%8D%E9%80%8A%E9%81%AD%E7%A6%81%E8%B5%9B) — 1057.9万
+8. [杨瀚森复出砍4分2篮板2助攻](https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%A4%8D%E5%87%BA%E7%A0%8D4%E5%88%862%E7%AF%AE%E6%9D%BF2%E5%8A%A9%E6%94%BB) — 1049.9万
 9. [VCTCN启点赛抽签结果出炉](https://www.douyin.com/search/VCTCN%E5%90%AF%E7%82%B9%E8%B5%9B%E6%8A%BD%E7%AD%BE%E7%BB%93%E6%9E%9C%E5%87%BA%E7%82%89) — 936.2万
-10. [2026无畏之夜](https://www.douyin.com/search/2026%E6%97%A0%E7%95%8F%E4%B9%8B%E5%A4%9C) — 936.1万
+10. [豹纹水饺在冬至拿到了大结果](https://www.douyin.com/search/%E8%B1%B9%E7%BA%B9%E6%B0%B4%E9%A5%BA%E5%9C%A8%E5%86%AC%E8%87%B3%E6%8B%BF%E5%88%B0%E4%BA%86%E5%A4%A7%E7%BB%93%E6%9E%9C) — 936.2万
 
 ### 小红书
 
