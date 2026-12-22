@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-22 09:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-22 10:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -19,9 +19,9 @@
 2. [冬至](https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3) — 124万 · 新
 3. [青稚说我给礼根复仇](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%AF%B4%E6%88%91%E7%BB%99%E7%A4%BC%E6%A0%B9%E5%A4%8D%E4%BB%87%23) — 109.9万 · 热
 4. [蛟龙号升级后完成7000米级海试](https://s.weibo.com/weibo?q=%23%E8%9B%9F%E9%BE%99%E5%8F%B7%E5%8D%87%E7%BA%A7%E5%90%8E%E5%AE%8C%E6%88%907000%E7%B1%B3%E7%BA%A7%E6%B5%B7%E8%AF%95%23) — 100.2万
-5. [甲亢哥取消东京直播后发中国行内容](https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E5%8F%96%E6%B6%88%E4%B8%9C%E4%BA%AC%E7%9B%B4%E6%92%AD%E5%90%8E%E5%8F%91%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%86%85%E5%AE%B9%23) — 95.8万 · 新
-6. [DeepSeek将向普通用户收费](https://s.weibo.com/weibo?q=%23DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9%23) — 83.4万 · 新
-7. [女友癌症去世他逃跑愧疚十年](https://s.weibo.com/weibo?q=%E5%A5%B3%E5%8F%8B%E7%99%8C%E7%97%87%E5%8E%BB%E4%B8%96%E4%BB%96%E9%80%83%E8%B7%91%E6%84%A7%E7%96%9A%E5%8D%81%E5%B9%B4) — 83.2万 · 新
+5. [女友癌症去世他逃跑愧疚十年](https://s.weibo.com/weibo?q=%E5%A5%B3%E5%8F%8B%E7%99%8C%E7%97%87%E5%8E%BB%E4%B8%96%E4%BB%96%E9%80%83%E8%B7%91%E6%84%A7%E7%96%9A%E5%8D%81%E5%B9%B4) — 98.4万 · 新
+6. [甲亢哥取消东京直播后发中国行内容](https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E5%8F%96%E6%B6%88%E4%B8%9C%E4%BA%AC%E7%9B%B4%E6%92%AD%E5%90%8E%E5%8F%91%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%86%85%E5%AE%B9%23) — 95.8万 · 新
+7. [DeepSeek将向普通用户收费](https://s.weibo.com/weibo?q=%23DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9%23) — 83.4万 · 新
 8. [东京楼市崩了](https://s.weibo.com/weibo?q=%23%E4%B8%9C%E4%BA%AC%E6%A5%BC%E5%B8%82%E5%B4%A9%E4%BA%86%23) — 80.2万 · 热
 9. [青稚单挑输给伞兵](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E5%8D%95%E6%8C%91%E8%BE%93%E7%BB%99%E4%BC%9E%E5%85%B5%23) — 78.7万 · 新
 10. [近年多名吃播离世](https://s.weibo.com/weibo?q=%23%E8%BF%91%E5%B9%B4%E5%A4%9A%E5%90%8D%E5%90%83%E6%92%AD%E7%A6%BB%E4%B8%96%23) — 74.3万 · 热
@@ -29,15 +29,15 @@
 ### 抖音
 
 1. [塞尔维亚前总理武切维奇被捕](https://www.douyin.com/search/%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%89%8D%E6%80%BB%E7%90%86%E6%AD%A6%E5%88%87%E7%BB%B4%E5%A5%87%E8%A2%AB%E6%8D%95) — 1210.1万
-2. [美参众两院通过芯片出口管制法案](https://www.douyin.com/search/%E7%BE%8E%E5%8F%82%E4%BC%97%E4%B8%A4%E9%99%A2%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88) — 1175.8万
-3. [AG领域直播念不雅ID被处罚](https://www.douyin.com/search/AG%E9%A2%86%E5%9F%9F%E7%9B%B4%E6%92%AD%E5%BF%B5%E4%B8%8D%E9%9B%85ID%E8%A2%AB%E5%A4%84%E7%BD%9A) — 1172.7万
-4. [年末聚会穿搭没有对手](https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E8%81%9A%E4%BC%9A%E7%A9%BF%E6%90%AD%E6%B2%A1%E6%9C%89%E5%AF%B9%E6%89%8B) — 1172.5万
-5. [著名播音员徐曼逝世享年86岁](https://www.douyin.com/search/%E8%91%97%E5%90%8D%E6%92%AD%E9%9F%B3%E5%91%98%E5%BE%90%E6%9B%BC%E9%80%9D%E4%B8%96%E4%BA%AB%E5%B9%B486%E5%B2%81) — 1172.1万
-6. [世行上调2026年中国经济增速预期](https://www.douyin.com/search/%E4%B8%96%E8%A1%8C%E4%B8%8A%E8%B0%832026%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F%E9%A2%84%E6%9C%9F) — 1171万
-7. [送一杯奶茶给2026收个官](https://www.douyin.com/search/%E9%80%81%E4%B8%80%E6%9D%AF%E5%A5%B6%E8%8C%B6%E7%BB%992026%E6%94%B6%E4%B8%AA%E5%AE%98) — 1141.5万
-8. [SpaceX取消星舰第16次试飞](https://www.douyin.com/search/SpaceX%E5%8F%96%E6%B6%88%E6%98%9F%E8%88%B0%E7%AC%AC16%E6%AC%A1%E8%AF%95%E9%A3%9E) — 1131.9万
-9. [浙江省委原书记易炼红被双开](https://www.douyin.com/search/%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%98%93%E7%82%BC%E7%BA%A2%E8%A2%AB%E5%8F%8C%E5%BC%80) — 1130.9万
-10. [我的饺子肥嘟嘟的](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E9%A5%BA%E5%AD%90%E8%82%A5%E5%98%9F%E5%98%9F%E7%9A%84) — 1129.3万
+2. [耐克终止与杜兰特合作](https://www.douyin.com/search/%E8%80%90%E5%85%8B%E7%BB%88%E6%AD%A2%E4%B8%8E%E6%9D%9C%E5%85%B0%E7%89%B9%E5%90%88%E4%BD%9C) — 1180.1万
+3. [我的饺子肥嘟嘟的](https://www.douyin.com/search/%E6%88%91%E7%9A%84%E9%A5%BA%E5%AD%90%E8%82%A5%E5%98%9F%E5%98%9F%E7%9A%84) — 1179.1万
+4. [美参众两院通过芯片出口管制法案](https://www.douyin.com/search/%E7%BE%8E%E5%8F%82%E4%BC%97%E4%B8%A4%E9%99%A2%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88) — 1175.8万
+5. [AG领域直播念不雅ID被处罚](https://www.douyin.com/search/AG%E9%A2%86%E5%9F%9F%E7%9B%B4%E6%92%AD%E5%BF%B5%E4%B8%8D%E9%9B%85ID%E8%A2%AB%E5%A4%84%E7%BD%9A) — 1172.7万
+6. [年末聚会穿搭没有对手](https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E8%81%9A%E4%BC%9A%E7%A9%BF%E6%90%AD%E6%B2%A1%E6%9C%89%E5%AF%B9%E6%89%8B) — 1172.5万
+7. [著名播音员徐曼逝世享年86岁](https://www.douyin.com/search/%E8%91%97%E5%90%8D%E6%92%AD%E9%9F%B3%E5%91%98%E5%BE%90%E6%9B%BC%E9%80%9D%E4%B8%96%E4%BA%AB%E5%B9%B486%E5%B2%81) — 1172.1万
+8. [世行上调2026年中国经济增速预期](https://www.douyin.com/search/%E4%B8%96%E8%A1%8C%E4%B8%8A%E8%B0%832026%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F%E9%A2%84%E6%9C%9F) — 1171万
+9. [送一杯奶茶给2026收个官](https://www.douyin.com/search/%E9%80%81%E4%B8%80%E6%9D%AF%E5%A5%B6%E8%8C%B6%E7%BB%992026%E6%94%B6%E4%B8%AA%E5%AE%98) — 1141.5万
+10. [SpaceX取消星舰第16次试飞](https://www.douyin.com/search/SpaceX%E5%8F%96%E6%B6%88%E6%98%9F%E8%88%B0%E7%AC%AC16%E6%AC%A1%E8%AF%95%E9%A3%9E) — 1131.9万
 
 ### 小红书
 
