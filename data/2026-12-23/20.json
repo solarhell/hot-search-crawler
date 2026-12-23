@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-23T20:24:24.84208984+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-23T20:24:25.955794419+08:00",
+      "elapsed_ms": 1113,
+      "items": [
+        {
+          "rank": 1,
+          "title": "郭二娃被执行死刑",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%23",
+          "hot": 1587962,
+          "tag": "热"
+        },
+        {
+          "rank": 2,
+          "title": "微博时尚盛典红毯",
+          "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E6%97%B6%E5%B0%9A%E7%9B%9B%E5%85%B8%E7%BA%A2%E6%AF%AF",
+          "hot": 1006181,
+          "tag": "热"
+        },
+        {
+          "rank": 3,
+          "title": "我国工业经济发展韧性稳步跃升",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E5%B7%A5%E4%B8%9A%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E9%9F%A7%E6%80%A7%E7%A8%B3%E6%AD%A5%E8%B7%83%E5%8D%87%23",
+          "hot": 702237
+        },
+        {
+          "rank": 4,
+          "title": "白小纯听到走慢点的反应",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%90%AC%E5%88%B0%E8%B5%B0%E6%85%A2%E7%82%B9%E7%9A%84%E5%8F%8D%E5%BA%94%23",
+          "hot": 643995
+        },
+        {
+          "rank": 5,
+          "title": "税务部门联系不上潘张欣等人",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A8%8E%E5%8A%A1%E9%83%A8%E9%97%A8%E8%81%94%E7%B3%BB%E4%B8%8D%E4%B8%8A%E6%BD%98%E5%BC%A0%E6%AC%A3%E7%AD%89%E4%BA%BA%23",
+          "hot": 615704,
+          "tag": "热"
+        },
+        {
+          "rank": 6,
+          "title": "潘石屹",
+          "url": "https://s.weibo.com/weibo?q=%E6%BD%98%E7%9F%B3%E5%B1%B9",
+          "hot": 498203
+        },
+        {
+          "rank": 7,
+          "title": "SOHO张欣或需补税22.5亿元",
+          "url": "https://s.weibo.com/weibo?q=%23SOHO%E5%BC%A0%E6%AC%A3%E6%88%96%E9%9C%80%E8%A1%A5%E7%A8%8E22.5%E4%BA%BF%E5%85%83%23",
+          "hot": 477043
+        },
+        {
+          "rank": 8,
+          "title": "刘学义说和沈腾黄景瑜王楚然不认识",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%AD%A6%E4%B9%89%E8%AF%B4%E5%92%8C%E6%B2%88%E8%85%BE%E9%BB%84%E6%99%AF%E7%91%9C%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%8D%E8%AE%A4%E8%AF%86%23",
+          "hot": 409880,
+          "tag": "盛典"
+        },
+        {
+          "rank": 9,
+          "title": "微博时尚盛典内场",
+          "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E6%97%B6%E5%B0%9A%E7%9B%9B%E5%85%B8%E5%86%85%E5%9C%BA",
+          "hot": 381266,
+          "tag": "新"
+        },
+        {
+          "rank": 10,
+          "title": "网传谍报上不封顶第三次开机",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E4%BC%A0%E8%B0%8D%E6%8A%A5%E4%B8%8A%E4%B8%8D%E5%B0%81%E9%A1%B6%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%BC%80%E6%9C%BA%23",
+          "hot": 377714,
+          "tag": "新"
+        },
+        {
+          "rank": 11,
+          "title": "马天宇叫白小纯宝贝疙瘩",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%8F%AB%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%AE%9D%E8%B4%9D%E7%96%99%E7%98%A9%23",
+          "hot": 370377,
+          "tag": "新"
+        },
+        {
+          "rank": 12,
+          "title": "仅退款的风吹向了白小纯粉丝",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%85%E9%80%80%E6%AC%BE%E7%9A%84%E9%A3%8E%E5%90%B9%E5%90%91%E4%BA%86%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%B2%89%E4%B8%9D%23",
+          "hot": 362042,
+          "tag": "新"
+        },
+        {
+          "rank": 13,
+          "title": "沈腾老婆瘦身成功",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%80%81%E5%A9%86%E7%98%A6%E8%BA%AB%E6%88%90%E5%8A%9F%23",
+          "hot": 360950,
+          "tag": "热"
+        },
+        {
+          "rank": 14,
+          "title": "曝虞书欣不告张昊玥的原因",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%B8%8D%E5%91%8A%E5%BC%A0%E6%98%8A%E7%8E%A5%E7%9A%84%E5%8E%9F%E5%9B%A0%23",
+          "hot": 352348
+        },
+        {
+          "rank": 15,
+          "title": "时尚芭莎",
+          "url": "https://s.weibo.com/weibo?q=%E6%97%B6%E5%B0%9A%E8%8A%AD%E8%8E%8E",
+          "hot": 343529,
+          "tag": "新"
+        },
+        {
+          "rank": 16,
+          "title": "上海回应近期网约车运营情况",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%9B%9E%E5%BA%94%E8%BF%91%E6%9C%9F%E7%BD%91%E7%BA%A6%E8%BD%A6%E8%BF%90%E8%90%A5%E6%83%85%E5%86%B5%23",
+          "hot": 342299,
+          "tag": "新"
+        },
+        {
+          "rank": 17,
+          "title": "恋与深空三周年",
+          "url": "https://s.weibo.com/weibo?q=%E6%81%8B%E4%B8%8E%E6%B7%B1%E7%A9%BA%E4%B8%89%E5%91%A8%E5%B9%B4",
+          "hot": 327975
+        },
+        {
+          "rank": 18,
+          "title": "雷军称中国手机市场最离谱",
+          "url": "https://s.weibo.com/weibo?q=%E9%9B%B7%E5%86%9B%E7%A7%B0%E4%B8%AD%E5%9B%BD%E6%89%8B%E6%9C%BA%E5%B8%82%E5%9C%BA%E6%9C%80%E7%A6%BB%E8%B0%B1",
+          "hot": 321311,
+          "tag": "新"
+        },
+        {
+          "rank": 19,
+          "title": "黄景瑜说现发团最近在互相考古",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E6%99%AF%E7%91%9C%E8%AF%B4%E7%8E%B0%E5%8F%91%E5%9B%A2%E6%9C%80%E8%BF%91%E5%9C%A8%E4%BA%92%E7%9B%B8%E8%80%83%E5%8F%A4%23",
+          "hot": 301009,
+          "tag": "盛典"
+        },
+        {
+          "rank": 20,
+          "title": "重庆幼童坠亡案新进展",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%8D%E5%BA%86%E5%B9%BC%E7%AB%A5%E5%9D%A0%E4%BA%A1%E6%A1%88%E6%96%B0%E8%BF%9B%E5%B1%95%23",
+          "hot": 291642,
+          "tag": "新"
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-23T20:24:26.662272732+08:00",
+      "elapsed_ms": 1820,
+      "items": [
+        {
+          "rank": 1,
+          "title": "LPL联盟之夜",
+          "url": "https://www.douyin.com/search/LPL%E8%81%94%E7%9B%9F%E4%B9%8B%E5%A4%9C",
+          "hot": 11515470,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2829566",
+            "event_time": 1798017947
+          }
+        },
+        {
+          "rank": 2,
+          "title": "冬天的牛羊肉火锅馋很久了",
+          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E7%9A%84%E7%89%9B%E7%BE%8A%E8%82%89%E7%81%AB%E9%94%85%E9%A6%8B%E5%BE%88%E4%B9%85%E4%BA%86",
+          "hot": 11435411,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2828694",
+            "event_time": 1798001379,
+            "label": 8
+          }
+        },
+        {
+          "rank": 3,
+          "title": "一分钟见证中国力量",
+          "url": "https://www.douyin.com/search/%E4%B8%80%E5%88%86%E9%92%9F%E8%A7%81%E8%AF%81%E4%B8%AD%E5%9B%BD%E5%8A%9B%E9%87%8F",
+          "hot": 11341159,
+          "extra": {
+            "event_time": 1798010559,
+            "label": 3,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2829153"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Coke杯参赛选手公布",
+          "url": "https://www.douyin.com/search/Coke%E6%9D%AF%E5%8F%82%E8%B5%9B%E9%80%89%E6%89%8B%E5%85%AC%E5%B8%83",
+          "hot": 11127851,
+          "extra": {
+            "event_time": 1797997478,
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2828507"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "重庆原市长胡衡华被双开",
+          "url": "https://www.douyin.com/search/%E9%87%8D%E5%BA%86%E5%8E%9F%E5%B8%82%E9%95%BF%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80",
+          "hot": 10555466,
+          "extra": {
+            "video_count": 7,
+            "discuss_video_count": 1,
+            "sentence_id": "2829681",
+            "event_time": 1798020167
+          }
+        },
+        {
+          "rank": 6,
+          "title": "马拉多纳死亡案宣判",
+          "url": "https://www.douyin.com/search/%E9%A9%AC%E6%8B%89%E5%A4%9A%E7%BA%B3%E6%AD%BB%E4%BA%A1%E6%A1%88%E5%AE%A3%E5%88%A4",
+          "hot": 10528424,
+          "extra": {
+            "label": 3,
+            "video_count": 6,
+            "discuss_video_count": 1,
+            "sentence_id": "2827645",
+            "event_time": 1797980840
+          }
+        },
+        {
+          "rank": 7,
+          "title": "巴西就迫害9名中国公民正式道歉",
+          "url": "https://www.douyin.com/search/%E5%B7%B4%E8%A5%BF%E5%B0%B1%E8%BF%AB%E5%AE%B39%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E6%AD%A3%E5%BC%8F%E9%81%93%E6%AD%89",
+          "hot": 9393012,
+          "extra": {
+            "sentence_id": "2828099",
+            "event_time": 1797990155,
+            "video_count": 6,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 8,
+          "title": "温瑞博首次晋级全锦赛男单决赛",
+          "url": "https://www.douyin.com/search/%E6%B8%A9%E7%91%9E%E5%8D%9A%E9%A6%96%E6%AC%A1%E6%99%8B%E7%BA%A7%E5%85%A8%E9%94%A6%E8%B5%9B%E7%94%B7%E5%8D%95%E5%86%B3%E8%B5%9B",
+          "hot": 9303927,
+          "extra": {
+            "event_time": 1798004431,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2828767"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "陕北“孙小果案”主犯被执行死刑",
+          "url": "https://www.douyin.com/search/%E9%99%95%E5%8C%97%E2%80%9C%E5%AD%99%E5%B0%8F%E6%9E%9C%E6%A1%88%E2%80%9D%E4%B8%BB%E7%8A%AF%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
+          "hot": 9264159,
+          "extra": {
+            "event_time": 1798016087,
+            "label": 1,
+            "video_count": 6,
+            "discuss_video_count": 1,
+            "sentence_id": "2829428"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "潘张欣等5人被提醒报税",
+          "url": "https://www.douyin.com/search/%E6%BD%98%E5%BC%A0%E6%AC%A3%E7%AD%895%E4%BA%BA%E8%A2%AB%E6%8F%90%E9%86%92%E6%8A%A5%E7%A8%8E",
+          "hot": 9231996,
+          "extra": {
+            "sentence_id": "2829314",
+            "event_time": 1798013336,
+            "video_count": 8,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 11,
+          "title": "全锦赛林高远横扫向鹏进决赛",
+          "url": "https://www.douyin.com/search/%E5%85%A8%E9%94%A6%E8%B5%9B%E6%9E%97%E9%AB%98%E8%BF%9C%E6%A8%AA%E6%89%AB%E5%90%91%E9%B9%8F%E8%BF%9B%E5%86%B3%E8%B5%9B",
+          "hot": 9218980,
+          "extra": {
+            "video_count": 4,
+            "discuss_video_count": 1,
+            "sentence_id": "2828568",
+            "event_time": 1797998888
+          }
+        },
+        {
+          "rank": 12,
+          "title": "武切维奇被捕如何影响局势",
+          "url": "https://www.douyin.com/search/%E6%AD%A6%E5%88%87%E7%BB%B4%E5%A5%87%E8%A2%AB%E6%8D%95%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E5%B1%80%E5%8A%BF",
+          "hot": 9189805,
+          "extra": {
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2828684",
+            "event_time": 1798000922
+          }
+        },
+        {
+          "rank": 13,
+          "title": "美顺与长生过日子烟火气",
+          "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E8%BF%87%E6%97%A5%E5%AD%90%E7%83%9F%E7%81%AB%E6%B0%94",
+          "hot": 9183673,
+          "extra": {
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2829007",
+            "event_time": 1798008287
+          }
+        },
+        {
+          "rank": 14,
+          "title": "喜羊羊与灰太狼的年终回信",
+          "url": "https://www.douyin.com/search/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC%E7%9A%84%E5%B9%B4%E7%BB%88%E5%9B%9E%E4%BF%A1",
+          "hot": 9178478,
+          "extra": {
+            "label": 8,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2827183",
+            "event_time": 1797941193
+          }
+        },
+        {
+          "rank": 15,
+          "title": "定格一张2026绝版照片",
+          "url": "https://www.douyin.com/search/%E5%AE%9A%E6%A0%BC%E4%B8%80%E5%BC%A02026%E7%BB%9D%E7%89%88%E7%85%A7%E7%89%87",
+          "hot": 9110834,
+          "extra": {
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2828657",
+            "event_time": 1798000197,
+            "label": 3
+          }
+        },
+        {
+          "rank": 16,
+          "title": "2026最会用AI的普通人出现了",
+          "url": "https://www.douyin.com/search/2026%E6%9C%80%E4%BC%9A%E7%94%A8AI%E7%9A%84%E6%99%AE%E9%80%9A%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86",
+          "hot": 8999947,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2828433",
+            "event_time": 1797996101,
+            "label": 3
+          }
+        },
+        {
+          "rank": 17,
+          "title": "美国著名演员伊斯特伍德去世",
+          "url": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E8%91%97%E5%90%8D%E6%BC%94%E5%91%98%E4%BC%8A%E6%96%AF%E7%89%B9%E4%BC%8D%E5%BE%B7%E5%8E%BB%E4%B8%96",
+          "hot": 8995245,
+          "extra": {
+            "video_count": 14,
+            "discuss_video_count": 1,
+            "sentence_id": "2828244",
+            "event_time": 1797992348
+          }
+        },
+        {
+          "rank": 18,
+          "title": "抖王杯四强诞生",
+          "url": "https://www.douyin.com/search/%E6%8A%96%E7%8E%8B%E6%9D%AF%E5%9B%9B%E5%BC%BA%E8%AF%9E%E7%94%9F",
+          "hot": 8947247,
+          "extra": {
+            "video_count": 4,
+            "discuss_video_count": 1,
+            "sentence_id": "2828538",
+            "event_time": 1797997985,
+            "label": 3
+          }
+        },
+        {
+          "rank": 19,
+          "title": "自永高速拆迁款引讨论",
+          "url": "https://www.douyin.com/search/%E8%87%AA%E6%B0%B8%E9%AB%98%E9%80%9F%E6%8B%86%E8%BF%81%E6%AC%BE%E5%BC%95%E8%AE%A8%E8%AE%BA",
+          "hot": 8732433,
+          "extra": {
+            "label": 3,
+            "video_count": 4,
+            "discuss_video_count": 1,
+            "sentence_id": "2826215",
+            "event_time": 1797921116
+          }
+        },
+        {
+          "rank": 20,
+          "title": "过了冬至白天就一天比一天长了",
+          "url": "https://www.douyin.com/search/%E8%BF%87%E4%BA%86%E5%86%AC%E8%87%B3%E7%99%BD%E5%A4%A9%E5%B0%B1%E4%B8%80%E5%A4%A9%E6%AF%94%E4%B8%80%E5%A4%A9%E9%95%BF%E4%BA%86",
+          "hot": 8591253,
+          "extra": {
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2827449",
+            "event_time": 1797947743
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-23T20:24:25.725376131+08:00",
+      "elapsed_ms": 883,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
