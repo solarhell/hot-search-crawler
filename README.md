@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-24 04:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-24 05:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -32,12 +32,12 @@
 2. [LPL联盟之夜](https://www.douyin.com/search/LPL%E8%81%94%E7%9B%9F%E4%B9%8B%E5%A4%9C) — 1208.9万
 3. [沙超杯决赛吉达国民vs利雅得胜利](https://www.douyin.com/search/%E6%B2%99%E8%B6%85%E6%9D%AF%E5%86%B3%E8%B5%9B%E5%90%89%E8%BE%BE%E5%9B%BD%E6%B0%91vs%E5%88%A9%E9%9B%85%E5%BE%97%E8%83%9C%E5%88%A9) — 1173.5万
 4. [人工智能从会答题走向能办事](https://www.douyin.com/search/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BB%8E%E4%BC%9A%E7%AD%94%E9%A2%98%E8%B5%B0%E5%90%91%E8%83%BD%E5%8A%9E%E4%BA%8B) — 1163.1万
-5. [山西新绛爆炸至少造成2人死亡](https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8%E8%87%B3%E5%B0%91%E9%80%A0%E6%88%902%E4%BA%BA%E6%AD%BB%E4%BA%A1) — 1139.7万
-6. [长春莲花山滑雪场游客伤情稳定](https://www.douyin.com/search/%E9%95%BF%E6%98%A5%E8%8E%B2%E8%8A%B1%E5%B1%B1%E6%BB%91%E9%9B%AA%E5%9C%BA%E6%B8%B8%E5%AE%A2%E4%BC%A4%E6%83%85%E7%A8%B3%E5%AE%9A) — 1089.2万
-7. [重庆原市长胡衡华被双开](https://www.douyin.com/search/%E9%87%8D%E5%BA%86%E5%8E%9F%E5%B8%82%E9%95%BF%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80) — 1050.7万
-8. [山西运城一厂区发生爆炸](https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8) — 1050.4万
-9. [武切维奇被捕如何影响局势](https://www.douyin.com/search/%E6%AD%A6%E5%88%87%E7%BB%B4%E5%A5%87%E8%A2%AB%E6%8D%95%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E5%B1%80%E5%8A%BF) — 1050.1万
-10. [俄军72小时攻克奥列霍沃](https://www.douyin.com/search/%E4%BF%84%E5%86%9B72%E5%B0%8F%E6%97%B6%E6%94%BB%E5%85%8B%E5%A5%A5%E5%88%97%E9%9C%8D%E6%B2%83) — 927.8万
+5. [山西新绛爆炸至少造成2人死亡](https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8%E8%87%B3%E5%B0%91%E9%80%A0%E6%88%902%E4%BA%BA%E6%AD%BB%E4%BA%A1) — 1148.8万
+6. [长春莲花山滑雪场游客伤情稳定](https://www.douyin.com/search/%E9%95%BF%E6%98%A5%E8%8E%B2%E8%8A%B1%E5%B1%B1%E6%BB%91%E9%9B%AA%E5%9C%BA%E6%B8%B8%E5%AE%A2%E4%BC%A4%E6%83%85%E7%A8%B3%E5%AE%9A) — 1117.9万
+7. [武切维奇被捕如何影响局势](https://www.douyin.com/search/%E6%AD%A6%E5%88%87%E7%BB%B4%E5%A5%87%E8%A2%AB%E6%8D%95%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E5%B1%80%E5%8A%BF) — 1053万
+8. [重庆原市长胡衡华被双开](https://www.douyin.com/search/%E9%87%8D%E5%BA%86%E5%8E%9F%E5%B8%82%E9%95%BF%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80) — 1050.7万
+9. [山西运城一厂区发生爆炸](https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8) — 1050.4万
+10. [冬天的牛羊肉火锅馋很久了](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E7%9A%84%E7%89%9B%E7%BE%8A%E8%82%89%E7%81%AB%E9%94%85%E9%A6%8B%E5%BE%88%E4%B9%85%E4%BA%86) — 928.4万
 
 ### 小红书
 
