@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-23 17:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-23 18:25**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [白小纯破亿](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%A0%B4%E4%BA%BF%23) — 157.4万 · 新
-2. [陌生人凌晨从床上抬走女子送戒瘾机构](https://s.weibo.com/weibo?q=%23%E9%99%8C%E7%94%9F%E4%BA%BA%E5%87%8C%E6%99%A8%E4%BB%8E%E5%BA%8A%E4%B8%8A%E6%8A%AC%E8%B5%B0%E5%A5%B3%E5%AD%90%E9%80%81%E6%88%92%E7%98%BE%E6%9C%BA%E6%9E%84%23) — 154.9万 · 新
-3. [女子靠邻居地暖过冬家里17度](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E9%9D%A0%E9%82%BB%E5%B1%85%E5%9C%B0%E6%9A%96%E8%BF%87%E5%86%AC%E5%AE%B6%E9%87%8C17%E5%BA%A6%23) — 154.2万 · 新
-4. [31岁女子做游戏陪玩被父亲送戒瘾机构](https://s.weibo.com/weibo?q=%2331%E5%B2%81%E5%A5%B3%E5%AD%90%E5%81%9A%E6%B8%B8%E6%88%8F%E9%99%AA%E7%8E%A9%E8%A2%AB%E7%88%B6%E4%BA%B2%E9%80%81%E6%88%92%E7%98%BE%E6%9C%BA%E6%9E%84%23) — 142.5万 · 新
-5. [税务部门联系不上潘张欣等人](https://s.weibo.com/weibo?q=%23%E7%A8%8E%E5%8A%A1%E9%83%A8%E9%97%A8%E8%81%94%E7%B3%BB%E4%B8%8D%E4%B8%8A%E6%BD%98%E5%BC%A0%E6%AC%A3%E7%AD%89%E4%BA%BA%23) — 136.9万 · 新
-6. [中国半导体行业协会呼吁反制](https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6) — 125.5万 · 新
-7. [到底是谁设计这种停车位啊](https://s.weibo.com/weibo?q=%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%E8%AE%BE%E8%AE%A1%E8%BF%99%E7%A7%8D%E5%81%9C%E8%BD%A6%E4%BD%8D%E5%95%8A) — 115.5万 · 新
-8. [追觅年收入400亿怎么就崩了](https://s.weibo.com/weibo?q=%E8%BF%BD%E8%A7%85%E5%B9%B4%E6%94%B6%E5%85%A5400%E4%BA%BF%E6%80%8E%E4%B9%88%E5%B0%B1%E5%B4%A9%E4%BA%86) — 112.9万 · 新
-9. [京东上线追觅清仓专题页](https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C%E4%B8%8A%E7%BA%BF%E8%BF%BD%E8%A7%85%E6%B8%85%E4%BB%93%E4%B8%93%E9%A2%98%E9%A1%B5%23) — 112.8万 · 新
-10. [徐刘蔚被双开](https://s.weibo.com/weibo?q=%E5%BE%90%E5%88%98%E8%94%9A%E8%A2%AB%E5%8F%8C%E5%BC%80) — 110万 · 新
+1. [微博时尚盛典](https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E6%97%B6%E5%B0%9A%E7%9B%9B%E5%85%B8) — 220.5万 · 新
+2. [潘石屹](https://s.weibo.com/weibo?q=%E6%BD%98%E7%9F%B3%E5%B1%B9) — 171.1万 · 新
+3. [白小纯破亿](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%A0%B4%E4%BA%BF%23) — 157.4万 · 新
+4. [陌生人凌晨从床上抬走女子送戒瘾机构](https://s.weibo.com/weibo?q=%23%E9%99%8C%E7%94%9F%E4%BA%BA%E5%87%8C%E6%99%A8%E4%BB%8E%E5%BA%8A%E4%B8%8A%E6%8A%AC%E8%B5%B0%E5%A5%B3%E5%AD%90%E9%80%81%E6%88%92%E7%98%BE%E6%9C%BA%E6%9E%84%23) — 154.9万 · 新
+5. [女子靠邻居地暖过冬家里17度](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E9%9D%A0%E9%82%BB%E5%B1%85%E5%9C%B0%E6%9A%96%E8%BF%87%E5%86%AC%E5%AE%B6%E9%87%8C17%E5%BA%A6%23) — 154.2万 · 新
+6. [热雪新疆e起来](https://s.weibo.com/weibo?q=%23%E7%83%AD%E9%9B%AA%E6%96%B0%E7%96%86e%E8%B5%B7%E6%9D%A5%23) — 154.1万 · 新
+7. [郭二娃被执行死刑](https://s.weibo.com/weibo?q=%23%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%23) — 153.9万 · 新
+8. [31岁女子做游戏陪玩被父亲送戒瘾机构](https://s.weibo.com/weibo?q=%2331%E5%B2%81%E5%A5%B3%E5%AD%90%E5%81%9A%E6%B8%B8%E6%88%8F%E9%99%AA%E7%8E%A9%E8%A2%AB%E7%88%B6%E4%BA%B2%E9%80%81%E6%88%92%E7%98%BE%E6%9C%BA%E6%9E%84%23) — 142.5万 · 新
+9. [税务部门联系不上潘张欣等人](https://s.weibo.com/weibo?q=%23%E7%A8%8E%E5%8A%A1%E9%83%A8%E9%97%A8%E8%81%94%E7%B3%BB%E4%B8%8D%E4%B8%8A%E6%BD%98%E5%BC%A0%E6%AC%A3%E7%AD%89%E4%BA%BA%23) — 136.9万 · 新
+10. [中国半导体行业协会呼吁反制](https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6) — 125.5万 · 新
 
 ### 抖音
 
@@ -37,7 +37,7 @@
 7. [NBA新球队落户拉斯维加斯](https://www.douyin.com/search/NBA%E6%96%B0%E7%90%83%E9%98%9F%E8%90%BD%E6%88%B7%E6%8B%89%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF) — 1180.4万
 8. [徐刘蔚严重违纪违法被双开](https://www.douyin.com/search/%E5%BE%90%E5%88%98%E8%94%9A%E4%B8%A5%E9%87%8D%E8%BF%9D%E7%BA%AA%E8%BF%9D%E6%B3%95%E8%A2%AB%E5%8F%8C%E5%BC%80) — 1175.2万
 9. [中国制造进阶记](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E8%BF%9B%E9%98%B6%E8%AE%B0) — 1171.5万
-10. [喜羊羊与灰太狼的年终回信](https://www.douyin.com/search/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC%E7%9A%84%E5%B9%B4%E7%BB%88%E5%9B%9E%E4%BF%A1) — 1163.9万
+10. [巴西就迫害9名中国公民正式道歉](https://www.douyin.com/search/%E5%B7%B4%E8%A5%BF%E5%B0%B1%E8%BF%AB%E5%AE%B39%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E6%AD%A3%E5%BC%8F%E9%81%93%E6%AD%89) — 1169.7万
 
 ### 小红书
 
