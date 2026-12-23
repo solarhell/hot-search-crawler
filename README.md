@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-23 13:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-23 14:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [白小纯破亿](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%A0%B4%E4%BA%BF%23) — 157.4万 · 新
-2. [女子靠邻居地暖过冬家里17度](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E9%9D%A0%E9%82%BB%E5%B1%85%E5%9C%B0%E6%9A%96%E8%BF%87%E5%86%AC%E5%AE%B6%E9%87%8C17%E5%BA%A6%23) — 154.2万 · 新
-3. [31岁女子做游戏陪玩被父亲送戒瘾机构](https://s.weibo.com/weibo?q=%2331%E5%B2%81%E5%A5%B3%E5%AD%90%E5%81%9A%E6%B8%B8%E6%88%8F%E9%99%AA%E7%8E%A9%E8%A2%AB%E7%88%B6%E4%BA%B2%E9%80%81%E6%88%92%E7%98%BE%E6%9C%BA%E6%9E%84%23) — 142.5万 · 新
-4. [中国半导体行业协会呼吁反制](https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6) — 125.5万 · 新
-5. [追觅年收入400亿怎么就崩了](https://s.weibo.com/weibo?q=%E8%BF%BD%E8%A7%85%E5%B9%B4%E6%94%B6%E5%85%A5400%E4%BA%BF%E6%80%8E%E4%B9%88%E5%B0%B1%E5%B4%A9%E4%BA%86) — 112.9万 · 新
-6. [京东上线追觅清仓专题页](https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C%E4%B8%8A%E7%BA%BF%E8%BF%BD%E8%A7%85%E6%B8%85%E4%BB%93%E4%B8%93%E9%A2%98%E9%A1%B5%23) — 112.8万 · 新
-7. [中国半导体行业协会发表最新声明](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%8F%91%E8%A1%A8%E6%9C%80%E6%96%B0%E5%A3%B0%E6%98%8E%23) — 95.7万 · 新
-8. [徐刘蔚被双开](https://s.weibo.com/weibo?q=%E5%BE%90%E5%88%98%E8%94%9A%E8%A2%AB%E5%8F%8C%E5%BC%80) — 89.2万 · 新
-9. [逼生3胎男子称心疼妻子熬夜上班](https://s.weibo.com/weibo?q=%23%E9%80%BC%E7%94%9F3%E8%83%8E%E7%94%B7%E5%AD%90%E7%A7%B0%E5%BF%83%E7%96%BC%E5%A6%BB%E5%AD%90%E7%86%AC%E5%A4%9C%E4%B8%8A%E7%8F%AD%23) — 88.1万 · 热
-10. [白小纯芭莎男士销售额破3500万](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%8A%AD%E8%8E%8E%E7%94%B7%E5%A3%AB%E9%94%80%E5%94%AE%E9%A2%9D%E7%A0%B43500%E4%B8%87%23) — 87.9万 · 新
+2. [陌生人凌晨从床上抬走女子送戒瘾机构](https://s.weibo.com/weibo?q=%23%E9%99%8C%E7%94%9F%E4%BA%BA%E5%87%8C%E6%99%A8%E4%BB%8E%E5%BA%8A%E4%B8%8A%E6%8A%AC%E8%B5%B0%E5%A5%B3%E5%AD%90%E9%80%81%E6%88%92%E7%98%BE%E6%9C%BA%E6%9E%84%23) — 154.9万 · 新
+3. [女子靠邻居地暖过冬家里17度](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E9%9D%A0%E9%82%BB%E5%B1%85%E5%9C%B0%E6%9A%96%E8%BF%87%E5%86%AC%E5%AE%B6%E9%87%8C17%E5%BA%A6%23) — 154.2万 · 新
+4. [31岁女子做游戏陪玩被父亲送戒瘾机构](https://s.weibo.com/weibo?q=%2331%E5%B2%81%E5%A5%B3%E5%AD%90%E5%81%9A%E6%B8%B8%E6%88%8F%E9%99%AA%E7%8E%A9%E8%A2%AB%E7%88%B6%E4%BA%B2%E9%80%81%E6%88%92%E7%98%BE%E6%9C%BA%E6%9E%84%23) — 142.5万 · 新
+5. [中国半导体行业协会呼吁反制](https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6) — 125.5万 · 新
+6. [追觅年收入400亿怎么就崩了](https://s.weibo.com/weibo?q=%E8%BF%BD%E8%A7%85%E5%B9%B4%E6%94%B6%E5%85%A5400%E4%BA%BF%E6%80%8E%E4%B9%88%E5%B0%B1%E5%B4%A9%E4%BA%86) — 112.9万 · 新
+7. [京东上线追觅清仓专题页](https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C%E4%B8%8A%E7%BA%BF%E8%BF%BD%E8%A7%85%E6%B8%85%E4%BB%93%E4%B8%93%E9%A2%98%E9%A1%B5%23) — 112.8万 · 新
+8. [中国半导体行业协会发表最新声明](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%8F%91%E8%A1%A8%E6%9C%80%E6%96%B0%E5%A3%B0%E6%98%8E%23) — 95.7万 · 新
+9. [徐刘蔚被双开](https://s.weibo.com/weibo?q=%E5%BE%90%E5%88%98%E8%94%9A%E8%A2%AB%E5%8F%8C%E5%BC%80) — 89.2万 · 新
+10. [逼生3胎男子称心疼妻子熬夜上班](https://s.weibo.com/weibo?q=%23%E9%80%BC%E7%94%9F3%E8%83%8E%E7%94%B7%E5%AD%90%E7%A7%B0%E5%BF%83%E7%96%BC%E5%A6%BB%E5%AD%90%E7%86%AC%E5%A4%9C%E4%B8%8A%E7%8F%AD%23) — 88.1万 · 热
 
 ### 抖音
 
@@ -34,10 +34,10 @@
 4. [美国著名演员伊斯特伍德去世](https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E8%91%97%E5%90%8D%E6%BC%94%E5%91%98%E4%BC%8A%E6%96%AF%E7%89%B9%E4%BC%8D%E5%BE%B7%E5%8E%BB%E4%B8%96) — 1184.3万
 5. [星舰第16次试飞实现双级回收](https://www.douyin.com/search/%E6%98%9F%E8%88%B0%E7%AC%AC16%E6%AC%A1%E8%AF%95%E9%A3%9E%E5%AE%9E%E7%8E%B0%E5%8F%8C%E7%BA%A7%E5%9B%9E%E6%94%B6) — 1183.1万
 6. [NBA新球队落户拉斯维加斯](https://www.douyin.com/search/NBA%E6%96%B0%E7%90%83%E9%98%9F%E8%90%BD%E6%88%B7%E6%8B%89%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF) — 1180.4万
-7. [中国制造进阶记](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E8%BF%9B%E9%98%B6%E8%AE%B0) — 1171.5万
-8. [喜羊羊与灰太狼的年终回信](https://www.douyin.com/search/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC%E7%9A%84%E5%B9%B4%E7%BB%88%E5%9B%9E%E4%BF%A1) — 1163.9万
-9. [京东决定向追觅科技注资](https://www.douyin.com/search/%E4%BA%AC%E4%B8%9C%E5%86%B3%E5%AE%9A%E5%90%91%E8%BF%BD%E8%A7%85%E7%A7%91%E6%8A%80%E6%B3%A8%E8%B5%84) — 1159.4万
-10. [拉齐奥夺得意大利超级杯冠军](https://www.douyin.com/search/%E6%8B%89%E9%BD%90%E5%A5%A5%E5%A4%BA%E5%BE%97%E6%84%8F%E5%A4%A7%E5%88%A9%E8%B6%85%E7%BA%A7%E6%9D%AF%E5%86%A0%E5%86%9B) — 1149万
+7. [徐刘蔚严重违纪违法被双开](https://www.douyin.com/search/%E5%BE%90%E5%88%98%E8%94%9A%E4%B8%A5%E9%87%8D%E8%BF%9D%E7%BA%AA%E8%BF%9D%E6%B3%95%E8%A2%AB%E5%8F%8C%E5%BC%80) — 1175.2万
+8. [中国制造进阶记](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E8%BF%9B%E9%98%B6%E8%AE%B0) — 1171.5万
+9. [喜羊羊与灰太狼的年终回信](https://www.douyin.com/search/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC%E7%9A%84%E5%B9%B4%E7%BB%88%E5%9B%9E%E4%BF%A1) — 1163.9万
+10. [京东决定向追觅科技注资](https://www.douyin.com/search/%E4%BA%AC%E4%B8%9C%E5%86%B3%E5%AE%9A%E5%90%91%E8%BF%BD%E8%A7%85%E7%A7%91%E6%8A%80%E6%B3%A8%E8%B5%84) — 1159.4万
 
 ### 小红书
 
