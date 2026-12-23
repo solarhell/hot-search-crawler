@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-24 00:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-24 01:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -21,10 +21,10 @@
 4. [郭二娃被执行死刑](https://s.weibo.com/weibo?q=%23%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%23) — 39.4万 · 热
 5. [DeepSeek开到1000万招人](https://s.weibo.com/weibo?q=%23DeepSeek%E5%BC%80%E5%88%B01000%E4%B8%87%E6%8B%9B%E4%BA%BA%23) — 35.6万
 6. [山西运城一厂区爆炸](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E7%88%86%E7%82%B8%23) — 35.4万 · 新
-7. [虞书欣贴脸开大林更新好敢说](https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%B4%B4%E8%84%B8%E5%BC%80%E5%A4%A7%E6%9E%97%E6%9B%B4%E6%96%B0%E5%A5%BD%E6%95%A2%E8%AF%B4%23) — 27.6万 · 热
-8. [新绛爆炸](https://s.weibo.com/weibo?q=%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8) — 27.5万 · 热
-9. [白小纯是献丑了不是出丑了](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%98%AF%E7%8C%AE%E4%B8%91%E4%BA%86%E4%B8%8D%E6%98%AF%E5%87%BA%E4%B8%91%E4%BA%86%23) — 26.8万
-10. [内娱进入大延期时代](https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E8%BF%9B%E5%85%A5%E5%A4%A7%E5%BB%B6%E6%9C%9F%E6%97%B6%E4%BB%A3%23) — 26.8万
+7. [Anthropic宣布将对人类实施知识禁运](https://s.weibo.com/weibo?q=%23Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90%23) — 31.2万 · 新
+8. [金靖说不去拍戏可能连配角都保不住了](https://s.weibo.com/weibo?q=%23%E9%87%91%E9%9D%96%E8%AF%B4%E4%B8%8D%E5%8E%BB%E6%8B%8D%E6%88%8F%E5%8F%AF%E8%83%BD%E8%BF%9E%E9%85%8D%E8%A7%92%E9%83%BD%E4%BF%9D%E4%B8%8D%E4%BD%8F%E4%BA%86%23) — 31万 · 新
+9. [白鹿撒娇裙子开了](https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E6%92%92%E5%A8%87%E8%A3%99%E5%AD%90%E5%BC%80%E4%BA%86%23) — 30.3万 · 热
+10. [虞书欣贴脸开大林更新好敢说](https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%B4%B4%E8%84%B8%E5%BC%80%E5%A4%A7%E6%9E%97%E6%9B%B4%E6%96%B0%E5%A5%BD%E6%95%A2%E8%AF%B4%23) — 27.6万 · 热
 
 ### 抖音
 
@@ -32,12 +32,12 @@
 2. [LPL联盟之夜](https://www.douyin.com/search/LPL%E8%81%94%E7%9B%9F%E4%B9%8B%E5%A4%9C) — 1208.9万
 3. [人工智能从会答题走向能办事](https://www.douyin.com/search/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BB%8E%E4%BC%9A%E7%AD%94%E9%A2%98%E8%B5%B0%E5%90%91%E8%83%BD%E5%8A%9E%E4%BA%8B) — 1163.1万
 4. [沙超杯决赛吉达国民vs利雅得胜利](https://www.douyin.com/search/%E6%B2%99%E8%B6%85%E6%9D%AF%E5%86%B3%E8%B5%9B%E5%90%89%E8%BE%BE%E5%9B%BD%E6%B0%91vs%E5%88%A9%E9%9B%85%E5%BE%97%E8%83%9C%E5%88%A9) — 1134.8万
-5. [重庆原市长胡衡华被双开](https://www.douyin.com/search/%E9%87%8D%E5%BA%86%E5%8E%9F%E5%B8%82%E9%95%BF%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80) — 1050.7万
-6. [山西运城一厂区发生爆炸](https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8) — 1049.2万
-7. [武切维奇被捕如何影响局势](https://www.douyin.com/search/%E6%AD%A6%E5%88%87%E7%BB%B4%E5%A5%87%E8%A2%AB%E6%8D%95%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E5%B1%80%E5%8A%BF) — 922.6万
-8. [浙BA温州81:72战胜诸暨](https://www.douyin.com/search/%E6%B5%99BA%E6%B8%A9%E5%B7%9E81:72%E6%88%98%E8%83%9C%E8%AF%B8%E6%9A%A8) — 917.1万
-9. [吕德华帮天蚕土豆王者上分](https://www.douyin.com/search/%E5%90%95%E5%BE%B7%E5%8D%8E%E5%B8%AE%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E7%8E%8B%E8%80%85%E4%B8%8A%E5%88%86) — 916万
-10. [山西新绛多栋建筑玻璃被爆炸震碎](https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E6%96%B0%E7%BB%9B%E5%A4%9A%E6%A0%8B%E5%BB%BA%E7%AD%91%E7%8E%BB%E7%92%83%E8%A2%AB%E7%88%86%E7%82%B8%E9%9C%87%E7%A2%8E) — 910.5万
+5. [山西新绛爆炸至少造成2人死亡](https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8%E8%87%B3%E5%B0%91%E9%80%A0%E6%88%902%E4%BA%BA%E6%AD%BB%E4%BA%A1) — 1122.5万
+6. [重庆原市长胡衡华被双开](https://www.douyin.com/search/%E9%87%8D%E5%BA%86%E5%8E%9F%E5%B8%82%E9%95%BF%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80) — 1050.7万
+7. [山西运城一厂区发生爆炸](https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8) — 1050.4万
+8. [武切维奇被捕如何影响局势](https://www.douyin.com/search/%E6%AD%A6%E5%88%87%E7%BB%B4%E5%A5%87%E8%A2%AB%E6%8D%95%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E5%B1%80%E5%8A%BF) — 935.4万
+9. [浙BA温州81:72战胜诸暨](https://www.douyin.com/search/%E6%B5%99BA%E6%B8%A9%E5%B7%9E81:72%E6%88%98%E8%83%9C%E8%AF%B8%E6%9A%A8) — 917.1万
+10. [吕德华帮天蚕土豆王者上分](https://www.douyin.com/search/%E5%90%95%E5%BE%B7%E5%8D%8E%E5%B8%AE%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E7%8E%8B%E8%80%85%E4%B8%8A%E5%88%86) — 916万
 
 ### 小红书
 
