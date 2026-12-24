@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-24 18:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-24 19:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -21,10 +21,10 @@
 4. [刘强东父母双手冻红给员工煮饺子](https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BC%BA%E4%B8%9C%E7%88%B6%E6%AF%8D%E5%8F%8C%E6%89%8B%E5%86%BB%E7%BA%A2%E7%BB%99%E5%91%98%E5%B7%A5%E7%85%AE%E9%A5%BA%E5%AD%90%23) — 117.8万 · 新
 5. [Anthropic收书85万公斤](https://s.weibo.com/weibo?q=Anthropic%E6%94%B6%E4%B9%A685%E4%B8%87%E5%85%AC%E6%96%A4) — 116.8万
 6. [正午阳光](https://s.weibo.com/weibo?q=%E6%AD%A3%E5%8D%88%E9%98%B3%E5%85%89) — 115.5万 · 新
-7. [副省长主动投案降为副处再次被查](https://s.weibo.com/weibo?q=%23%E5%89%AF%E7%9C%81%E9%95%BF%E4%B8%BB%E5%8A%A8%E6%8A%95%E6%A1%88%E9%99%8D%E4%B8%BA%E5%89%AF%E5%A4%84%E5%86%8D%E6%AC%A1%E8%A2%AB%E6%9F%A5%23) — 113.1万 · 新
-8. [Anthropic宣布将对人类实施知识禁运](https://s.weibo.com/weibo?q=%23Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90%23) — 111.2万 · 新
-9. [村驴麻辣烫商品下架](https://s.weibo.com/weibo?q=%23%E6%9D%91%E9%A9%B4%E9%BA%BB%E8%BE%A3%E7%83%AB%E5%95%86%E5%93%81%E4%B8%8B%E6%9E%B6%23) — 93.4万 · 热
-10. [新绛化工厂爆炸现场航拍画面](https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E7%8E%B0%E5%9C%BA%E8%88%AA%E6%8B%8D%E7%94%BB%E9%9D%A2%23) — 87.9万 · 新
+7. [AI一天 人间一年](https://s.weibo.com/weibo?q=AI%E4%B8%80%E5%A4%A9+%E4%BA%BA%E9%97%B4%E4%B8%80%E5%B9%B4) — 114.7万 · 新
+8. [腾讯龙虾只活了9个月](https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E9%BE%99%E8%99%BE%E5%8F%AA%E6%B4%BB%E4%BA%869%E4%B8%AA%E6%9C%88%23) — 114.1万 · 新
+9. [小包裹澎湃发展新活力](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E5%8C%85%E8%A3%B9%E6%BE%8E%E6%B9%83%E5%8F%91%E5%B1%95%E6%96%B0%E6%B4%BB%E5%8A%9B%23) — 113.9万
+10. [央视起底社保挂靠代缴](https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B5%B7%E5%BA%95%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4%23) — 113.3万 · 新
 
 ### 抖音
 
