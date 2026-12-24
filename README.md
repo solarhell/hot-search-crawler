@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-24 21:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-24 22:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [山西运城一厂区爆炸](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E7%88%86%E7%82%B8%23) — 143.3万 · 新
 2. [特斯拉销量44万小米38万](https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89%E9%94%80%E9%87%8F44%E4%B8%87%E5%B0%8F%E7%B1%B338%E4%B8%87) — 121.4万 · 新
-3. [东宫 嫁金钗](https://s.weibo.com/weibo?q=%E4%B8%9C%E5%AE%AB+%E5%AB%81%E9%87%91%E9%92%97) — 118.3万 · 新
-4. [刘强东父母双手冻红给员工煮饺子](https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BC%BA%E4%B8%9C%E7%88%B6%E6%AF%8D%E5%8F%8C%E6%89%8B%E5%86%BB%E7%BA%A2%E7%BB%99%E5%91%98%E5%B7%A5%E7%85%AE%E9%A5%BA%E5%AD%90%23) — 117.8万 · 新
-5. [Anthropic收书85万公斤](https://s.weibo.com/weibo?q=Anthropic%E6%94%B6%E4%B9%A685%E4%B8%87%E5%85%AC%E6%96%A4) — 116.8万
-6. [正午阳光](https://s.weibo.com/weibo?q=%E6%AD%A3%E5%8D%88%E9%98%B3%E5%85%89) — 115.5万 · 新
-7. [AI一天 人间一年](https://s.weibo.com/weibo?q=AI%E4%B8%80%E5%A4%A9+%E4%BA%BA%E9%97%B4%E4%B8%80%E5%B9%B4) — 114.7万 · 新
-8. [后会友期大结局集体破防](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80%E9%9B%86%E4%BD%93%E7%A0%B4%E9%98%B2%23) — 114.4万 · 新
-9. [腾讯龙虾只活了9个月](https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E9%BE%99%E8%99%BE%E5%8F%AA%E6%B4%BB%E4%BA%869%E4%B8%AA%E6%9C%88%23) — 114.1万 · 新
-10. [小包裹澎湃发展新活力](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E5%8C%85%E8%A3%B9%E6%BE%8E%E6%B9%83%E5%8F%91%E5%B1%95%E6%96%B0%E6%B4%BB%E5%8A%9B%23) — 113.9万
+3. [难怪女明星无论多瘦脸都是饱满的](https://s.weibo.com/weibo?q=%23%E9%9A%BE%E6%80%AA%E5%A5%B3%E6%98%8E%E6%98%9F%E6%97%A0%E8%AE%BA%E5%A4%9A%E7%98%A6%E8%84%B8%E9%83%BD%E6%98%AF%E9%A5%B1%E6%BB%A1%E7%9A%84%23) — 119.6万 · 新
+4. [东宫 嫁金钗](https://s.weibo.com/weibo?q=%E4%B8%9C%E5%AE%AB+%E5%AB%81%E9%87%91%E9%92%97) — 118.3万 · 新
+5. [刘强东父母双手冻红给员工煮饺子](https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BC%BA%E4%B8%9C%E7%88%B6%E6%AF%8D%E5%8F%8C%E6%89%8B%E5%86%BB%E7%BA%A2%E7%BB%99%E5%91%98%E5%B7%A5%E7%85%AE%E9%A5%BA%E5%AD%90%23) — 117.8万 · 新
+6. [Anthropic收书85万公斤](https://s.weibo.com/weibo?q=Anthropic%E6%94%B6%E4%B9%A685%E4%B8%87%E5%85%AC%E6%96%A4) — 116.8万
+7. [正午阳光](https://s.weibo.com/weibo?q=%E6%AD%A3%E5%8D%88%E9%98%B3%E5%85%89) — 115.5万 · 新
+8. [AI一天 人间一年](https://s.weibo.com/weibo?q=AI%E4%B8%80%E5%A4%A9+%E4%BA%BA%E9%97%B4%E4%B8%80%E5%B9%B4) — 114.7万 · 新
+9. [后会友期大结局集体破防](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80%E9%9B%86%E4%BD%93%E7%A0%B4%E9%98%B2%23) — 114.4万 · 新
+10. [腾讯龙虾只活了9个月](https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E9%BE%99%E8%99%BE%E5%8F%AA%E6%B4%BB%E4%BA%869%E4%B8%AA%E6%9C%88%23) — 114.1万 · 新
 
 ### 抖音
 
