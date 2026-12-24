@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-24 17:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-24 18:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [山西运城一厂区爆炸](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E7%88%86%E7%82%B8%23) — 143.3万 · 新
-2. [东宫 嫁金钗](https://s.weibo.com/weibo?q=%E4%B8%9C%E5%AE%AB+%E5%AB%81%E9%87%91%E9%92%97) — 118.3万 · 新
-3. [刘强东父母双手冻红给员工煮饺子](https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BC%BA%E4%B8%9C%E7%88%B6%E6%AF%8D%E5%8F%8C%E6%89%8B%E5%86%BB%E7%BA%A2%E7%BB%99%E5%91%98%E5%B7%A5%E7%85%AE%E9%A5%BA%E5%AD%90%23) — 117.8万 · 新
-4. [Anthropic收书85万公斤](https://s.weibo.com/weibo?q=Anthropic%E6%94%B6%E4%B9%A685%E4%B8%87%E5%85%AC%E6%96%A4) — 116.8万
-5. [正午阳光](https://s.weibo.com/weibo?q=%E6%AD%A3%E5%8D%88%E9%98%B3%E5%85%89) — 115.5万 · 新
-6. [副省长主动投案降为副处再次被查](https://s.weibo.com/weibo?q=%23%E5%89%AF%E7%9C%81%E9%95%BF%E4%B8%BB%E5%8A%A8%E6%8A%95%E6%A1%88%E9%99%8D%E4%B8%BA%E5%89%AF%E5%A4%84%E5%86%8D%E6%AC%A1%E8%A2%AB%E6%9F%A5%23) — 113.1万 · 新
-7. [Anthropic宣布将对人类实施知识禁运](https://s.weibo.com/weibo?q=%23Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90%23) — 111.2万 · 新
-8. [村驴麻辣烫商品下架](https://s.weibo.com/weibo?q=%23%E6%9D%91%E9%A9%B4%E9%BA%BB%E8%BE%A3%E7%83%AB%E5%95%86%E5%93%81%E4%B8%8B%E6%9E%B6%23) — 93.4万 · 热
-9. [新绛化工厂爆炸现场航拍画面](https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E7%8E%B0%E5%9C%BA%E8%88%AA%E6%8B%8D%E7%94%BB%E9%9D%A2%23) — 87.9万 · 新
-10. [山西化工厂爆炸威力非常大](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E5%A8%81%E5%8A%9B%E9%9D%9E%E5%B8%B8%E5%A4%A7%23) — 85.5万 · 新
+2. [特斯拉销量44万小米38万](https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89%E9%94%80%E9%87%8F44%E4%B8%87%E5%B0%8F%E7%B1%B338%E4%B8%87) — 121.4万 · 新
+3. [东宫 嫁金钗](https://s.weibo.com/weibo?q=%E4%B8%9C%E5%AE%AB+%E5%AB%81%E9%87%91%E9%92%97) — 118.3万 · 新
+4. [刘强东父母双手冻红给员工煮饺子](https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BC%BA%E4%B8%9C%E7%88%B6%E6%AF%8D%E5%8F%8C%E6%89%8B%E5%86%BB%E7%BA%A2%E7%BB%99%E5%91%98%E5%B7%A5%E7%85%AE%E9%A5%BA%E5%AD%90%23) — 117.8万 · 新
+5. [Anthropic收书85万公斤](https://s.weibo.com/weibo?q=Anthropic%E6%94%B6%E4%B9%A685%E4%B8%87%E5%85%AC%E6%96%A4) — 116.8万
+6. [正午阳光](https://s.weibo.com/weibo?q=%E6%AD%A3%E5%8D%88%E9%98%B3%E5%85%89) — 115.5万 · 新
+7. [副省长主动投案降为副处再次被查](https://s.weibo.com/weibo?q=%23%E5%89%AF%E7%9C%81%E9%95%BF%E4%B8%BB%E5%8A%A8%E6%8A%95%E6%A1%88%E9%99%8D%E4%B8%BA%E5%89%AF%E5%A4%84%E5%86%8D%E6%AC%A1%E8%A2%AB%E6%9F%A5%23) — 113.1万 · 新
+8. [Anthropic宣布将对人类实施知识禁运](https://s.weibo.com/weibo?q=%23Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90%23) — 111.2万 · 新
+9. [村驴麻辣烫商品下架](https://s.weibo.com/weibo?q=%23%E6%9D%91%E9%A9%B4%E9%BA%BB%E8%BE%A3%E7%83%AB%E5%95%86%E5%93%81%E4%B8%8B%E6%9E%B6%23) — 93.4万 · 热
+10. [新绛化工厂爆炸现场航拍画面](https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E7%8E%B0%E5%9C%BA%E8%88%AA%E6%8B%8D%E7%94%BB%E9%9D%A2%23) — 87.9万 · 新
 
 ### 抖音
 
