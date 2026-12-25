@@ -11,26 +11,26 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-25 15:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-25 16:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [金晨 午餐肉怎么这么像假的](https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8+%E5%8D%88%E9%A4%90%E8%82%89%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E5%83%8F%E5%81%87%E7%9A%84) — 812.8万 · 爆
 2. [后会友期大结局](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80) — 257.9万 · 新
-3. [后会友期下期才是真结局](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%8B%E6%9C%9F%E6%89%8D%E6%98%AF%E7%9C%9F%E7%BB%93%E5%B1%80) — 223.7万 · 新
-4. [海底捞工作人员回应午餐肉像假的](https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9B%9E%E5%BA%94%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84) — 195.4万 · 新
-5. [PEL](https://s.weibo.com/weibo?q=PEL) — 147万 · 新
-6. [国宝时刻](https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%9D%E6%97%B6%E5%88%BB%23) — 143万
-7. [海底捞称午餐肉事件会与当事人沟通](https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E4%BA%8B%E4%BB%B6%E4%BC%9A%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%B2%9F%E9%80%9A%23) — 139.6万 · 新
-8. [你跟你老公也没血脉关系](https://s.weibo.com/weibo?q=%E4%BD%A0%E8%B7%9F%E4%BD%A0%E8%80%81%E5%85%AC%E4%B9%9F%E6%B2%A1%E8%A1%80%E8%84%89%E5%85%B3%E7%B3%BB) — 131.3万 · 新
-9. [城市更新让老百姓住得更舒心](https://s.weibo.com/weibo?q=%23%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%AE%A9%E8%80%81%E7%99%BE%E5%A7%93%E4%BD%8F%E5%BE%97%E6%9B%B4%E8%88%92%E5%BF%83%23) — 126.9万 · 新
-10. [1.5cm肺结节2年后确诊肺癌](https://s.weibo.com/weibo?q=%231.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C%23) — 117.9万 · 新
+3. [哈利波特](https://s.weibo.com/weibo?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9) — 247.4万 · 新
+4. [后会友期下期才是真结局](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%8B%E6%9C%9F%E6%89%8D%E6%98%AF%E7%9C%9F%E7%BB%93%E5%B1%80) — 223.7万 · 新
+5. [海底捞工作人员回应午餐肉像假的](https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9B%9E%E5%BA%94%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84) — 195.4万 · 新
+6. [雷军点错了直播间](https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E7%82%B9%E9%94%99%E4%BA%86%E7%9B%B4%E6%92%AD%E9%97%B4%23) — 161.7万 · 新
+7. [三十项举措护航民营经济高质量发展](https://s.weibo.com/weibo?q=%23%E4%B8%89%E5%8D%81%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%23) — 161.2万 · 新
+8. [马天宇回应不和好](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%9B%9E%E5%BA%94%E4%B8%8D%E5%92%8C%E5%A5%BD%23) — 161.2万 · 新
+9. [PEL](https://s.weibo.com/weibo?q=PEL) — 147万 · 新
+10. [国宝时刻](https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%9D%E6%97%B6%E5%88%BB%23) — 143万
 
 ### 抖音
 
 1. [全网都在找豆包做年度总结](https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E9%83%BD%E5%9C%A8%E6%89%BE%E8%B1%86%E5%8C%85%E5%81%9A%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93) — 1213.4万
-2. [小奶酪甜品节爽吃测评](https://www.douyin.com/search/%E5%B0%8F%E5%A5%B6%E9%85%AA%E7%94%9C%E5%93%81%E8%8A%82%E7%88%BD%E5%90%83%E6%B5%8B%E8%AF%84) — 1211.7万
-3. [鸣潮二创已经卷到做电影了](https://www.douyin.com/search/%E9%B8%A3%E6%BD%AE%E4%BA%8C%E5%88%9B%E5%B7%B2%E7%BB%8F%E5%8D%B7%E5%88%B0%E5%81%9A%E7%94%B5%E5%BD%B1%E4%BA%86) — 1210.3万
+2. [鸣潮二创已经卷到做电影了](https://www.douyin.com/search/%E9%B8%A3%E6%BD%AE%E4%BA%8C%E5%88%9B%E5%B7%B2%E7%BB%8F%E5%8D%B7%E5%88%B0%E5%81%9A%E7%94%B5%E5%BD%B1%E4%BA%86) — 1212.6万
+3. [小奶酪甜品节爽吃测评](https://www.douyin.com/search/%E5%B0%8F%E5%A5%B6%E9%85%AA%E7%94%9C%E5%93%81%E8%8A%82%E7%88%BD%E5%90%83%E6%B5%8B%E8%AF%84) — 1211.7万
 4. [人民日报：“经济寒冬论”是流感病毒](https://www.douyin.com/search/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E2%80%9C%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA%E2%80%9D%E6%98%AF%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92) — 1208.5万
 5. [浙BA苍南81:77再胜宁波晋级](https://www.douyin.com/search/%E6%B5%99BA%E8%8B%8D%E5%8D%9781:77%E5%86%8D%E8%83%9C%E5%AE%81%E6%B3%A2%E6%99%8B%E7%BA%A7) — 1189.6万
 6. [俄乌节日停火正式启动](https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E8%8A%82%E6%97%A5%E5%81%9C%E7%81%AB%E6%AD%A3%E5%BC%8F%E5%90%AF%E5%8A%A8) — 1151.2万
