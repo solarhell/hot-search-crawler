@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-26 02:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-26 03:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -36,8 +36,8 @@
 6. [查看你的抖音2026年度回忆](https://www.douyin.com/search/%E6%9F%A5%E7%9C%8B%E4%BD%A0%E7%9A%84%E6%8A%96%E9%9F%B32026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86) — 1109.4万
 7. [特朗普将签署芯片管制法案](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%86%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88) — 1048.3万
 8. [新年我给搭子加个冕](https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E6%88%91%E7%BB%99%E6%90%AD%E5%AD%90%E5%8A%A0%E4%B8%AA%E5%86%95) — 1041.6万
-9. [冬天咕嘟一口热乎的](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%92%95%E5%98%9F%E4%B8%80%E5%8F%A3%E7%83%AD%E4%B9%8E%E7%9A%84) — 928.3万
-10. [蒙古国11省遭遇白灾极端天气](https://www.douyin.com/search/%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE%E6%9E%81%E7%AB%AF%E5%A4%A9%E6%B0%94) — 926.6万
+9. [蒙古国11省遭遇白灾极端天气](https://www.douyin.com/search/%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE%E6%9E%81%E7%AB%AF%E5%A4%A9%E6%B0%94) — 930万
+10. [冬天咕嘟一口热乎的](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%92%95%E5%98%9F%E4%B8%80%E5%8F%A3%E7%83%AD%E4%B9%8E%E7%9A%84) — 928.3万
 
 ### 小红书
 
