@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-26 13:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-26 14:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -23,8 +23,8 @@
 6. [校方回应乡镇女教师厕所烧炭身亡](https://s.weibo.com/weibo?q=%23%E6%A0%A1%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23) — 82.1万 · 新
 7. [詹姆斯vs詹姆斯](https://s.weibo.com/weibo?q=%E8%A9%B9%E5%A7%86%E6%96%AFvs%E8%A9%B9%E5%A7%86%E6%96%AF) — 82.1万 · 新
 8. [存储芯片价格或将反转](https://s.weibo.com/weibo?q=%23%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC%23) — 81.6万 · 新
-9. [后会友期 芒果赚翻了](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E8%8A%92%E6%9E%9C%E8%B5%9A%E7%BF%BB%E4%BA%86) — 79.4万 · 综艺
-10. [我是家乡代言人](https://s.weibo.com/weibo?q=%23%E6%88%91%E6%98%AF%E5%AE%B6%E4%B9%A1%E4%BB%A3%E8%A8%80%E4%BA%BA%23) — 69.1万
+9. [海底捞称午餐肉经三方送检](https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E7%BB%8F%E4%B8%89%E6%96%B9%E9%80%81%E6%A3%80%23) — 80.8万 · 新
+10. [后会友期 芒果赚翻了](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E8%8A%92%E6%9E%9C%E8%B5%9A%E7%BF%BB%E4%BA%86) — 79.4万 · 综艺
 
 ### 抖音
 

@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T14:24:19.59207724+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-26T14:24:20.460676918+08:00",
+      "elapsed_ms": 868,
+      "items": [
+        {
+          "rank": 1,
+          "title": "中国人均每年吃巧克力不到100克",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B%23",
+          "hot": 1099163
+        },
+        {
+          "rank": 2,
+          "title": "海底捞称午餐肉经三方送检",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E7%BB%8F%E4%B8%89%E6%96%B9%E9%80%81%E6%A3%80%23",
+          "hot": 807758,
+          "tag": "新"
+        },
+        {
+          "rank": 3,
+          "title": "30项硬举措护航民营经济",
+          "url": "https://s.weibo.com/weibo?q=%2330%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%23",
+          "hot": 618197
+        },
+        {
+          "rank": 4,
+          "title": "黄晓明曾因闹太套差点轻生",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E6%99%93%E6%98%8E%E6%9B%BE%E5%9B%A0%E9%97%B9%E5%A4%AA%E5%A5%97%E5%B7%AE%E7%82%B9%E8%BD%BB%E7%94%9F%23",
+          "hot": 568297,
+          "tag": "新"
+        },
+        {
+          "rank": 5,
+          "title": "美国一AI公司囤了850吨实体书",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23",
+          "hot": 407772,
+          "tag": "新"
+        },
+        {
+          "rank": 6,
+          "title": "厉娜还在跨晚许飞已经在春晚了",
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E8%BF%98%E5%9C%A8%E8%B7%A8%E6%99%9A%E8%AE%B8%E9%A3%9E%E5%B7%B2%E7%BB%8F%E5%9C%A8%E6%98%A5%E6%99%9A%E4%BA%86",
+          "hot": 362004,
+          "tag": "新"
+        },
+        {
+          "rank": 7,
+          "title": "PEL",
+          "url": "https://s.weibo.com/weibo?q=PEL",
+          "hot": 313845
+        },
+        {
+          "rank": 8,
+          "title": "存储芯片价格或将反转",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC%23",
+          "hot": 254175
+        },
+        {
+          "rank": 9,
+          "title": "金价暴跌核心原因",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0%23",
+          "hot": 253712
+        },
+        {
+          "rank": 10,
+          "title": "为啥有那么多人相信有假鸡蛋的原因",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E5%95%A5%E6%9C%89%E9%82%A3%E4%B9%88%E5%A4%9A%E4%BA%BA%E7%9B%B8%E4%BF%A1%E6%9C%89%E5%81%87%E9%B8%A1%E8%9B%8B%E7%9A%84%E5%8E%9F%E5%9B%A0%23",
+          "hot": 250663
+        },
+        {
+          "rank": 11,
+          "title": "拆迁款487万不买房住酒店",
+          "url": "https://s.weibo.com/weibo?q=%E6%8B%86%E8%BF%81%E6%AC%BE487%E4%B8%87%E4%B8%8D%E4%B9%B0%E6%88%BF%E4%BD%8F%E9%85%92%E5%BA%97",
+          "hot": 249860,
+          "tag": "热"
+        },
+        {
+          "rank": 12,
+          "title": "海底捞 金晨",
+          "url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E+%E9%87%91%E6%99%A8",
+          "hot": 247548,
+          "tag": "新"
+        },
+        {
+          "rank": 13,
+          "title": "李奕臻 午餐肉好最爱午餐肉",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E5%A5%95%E8%87%BB+%E5%8D%88%E9%A4%90%E8%82%89%E5%A5%BD%E6%9C%80%E7%88%B1%E5%8D%88%E9%A4%90%E8%82%89",
+          "hot": 243684,
+          "tag": "新"
+        },
+        {
+          "rank": 14,
+          "title": "22岁乡镇女教师厕所烧炭身亡",
+          "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23",
+          "hot": 242893
+        },
+        {
+          "rank": 15,
+          "title": "TES官宣369离队",
+          "url": "https://s.weibo.com/weibo?q=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F",
+          "hot": 241162,
+          "tag": "新"
+        },
+        {
+          "rank": 16,
+          "title": "后会友期节目组太傲慢了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23",
+          "hot": 238028,
+          "tag": "热"
+        },
+        {
+          "rank": 17,
+          "title": "22岁女教师烧炭轻生民警提供遗书",
+          "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E5%A5%B3%E6%95%99%E5%B8%88%E7%83%A7%E7%82%AD%E8%BD%BB%E7%94%9F%E6%B0%91%E8%AD%A6%E6%8F%90%E4%BE%9B%E9%81%97%E4%B9%A6%23",
+          "hot": 235203
+        },
+        {
+          "rank": 18,
+          "title": "在编教师吃空饷直播卖玉",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E5%90%83%E7%A9%BA%E9%A5%B7%E7%9B%B4%E6%92%AD%E5%8D%96%E7%8E%89%23",
+          "hot": 233875,
+          "tag": "新"
+        },
+        {
+          "rank": 19,
+          "title": "王俊凯劲仔直播原地过年",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%8A%B2%E4%BB%94%E7%9B%B4%E6%92%AD%E5%8E%9F%E5%9C%B0%E8%BF%87%E5%B9%B4%23",
+          "hot": 232165,
+          "tag": "新"
+        },
+        {
+          "rank": 20,
+          "title": "黄多多在妈妈的镜头下更漂亮了",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86%23",
+          "hot": 230759
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-26T14:24:20.733247602+08:00",
+      "elapsed_ms": 1141,
+      "items": [
+        {
+          "rank": 1,
+          "title": "NBA首次上演詹姆斯父子对决",
+          "url": "https://www.douyin.com/search/NBA%E9%A6%96%E6%AC%A1%E4%B8%8A%E6%BC%94%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
+          "hot": 11452124,
+          "extra": {
+            "video_count": 7,
+            "discuss_video_count": 1,
+            "sentence_id": "2835827",
+            "event_time": 1798250551,
+            "label": 3
+          }
+        },
+        {
+          "rank": 2,
+          "title": "76人大胜湖人",
+          "url": "https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%B9%96%E4%BA%BA",
+          "hot": 11209097,
+          "extra": {
+            "video_count": 6,
+            "discuss_video_count": 1,
+            "sentence_id": "2835689",
+            "event_time": 1798247256,
+            "label": 3
+          }
+        },
+        {
+          "rank": 3,
+          "title": "推动消费扩容提质",
+          "url": "https://www.douyin.com/search/%E6%8E%A8%E5%8A%A8%E6%B6%88%E8%B4%B9%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8",
+          "hot": 11108514,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2835796",
+            "event_time": 1798249606
+          }
+        },
+        {
+          "rank": 4,
+          "title": "北京地铁22号线通车运营",
+          "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E9%80%9A%E8%BD%A6%E8%BF%90%E8%90%A5",
+          "hot": 11103077,
+          "extra": {
+            "event_time": 1798241989,
+            "label": 3,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2835508"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Coke杯四强出炉复活投票开启",
+          "url": "https://www.douyin.com/search/Coke%E6%9D%AF%E5%9B%9B%E5%BC%BA%E5%87%BA%E7%82%89%E5%A4%8D%E6%B4%BB%E6%8A%95%E7%A5%A8%E5%BC%80%E5%90%AF",
+          "hot": 10544450,
+          "extra": {
+            "label": 3,
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2835256",
+            "event_time": 1798211679
+          }
+        },
+        {
+          "rank": 6,
+          "title": "你失约的威海我替你去了",
+          "url": "https://www.douyin.com/search/%E4%BD%A0%E5%A4%B1%E7%BA%A6%E7%9A%84%E5%A8%81%E6%B5%B7%E6%88%91%E6%9B%BF%E4%BD%A0%E5%8E%BB%E4%BA%86",
+          "hot": 10504478,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2833779",
+            "event_time": 1798178029
+          }
+        },
+        {
+          "rank": 7,
+          "title": "秋冬女生的年度风格穿搭",
+          "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%A5%B3%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD",
+          "hot": 9341359,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2836145",
+            "event_time": 1798257173,
+            "label": 1,
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 8,
+          "title": "王者荣耀S46新赛季优化汇总",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80S46%E6%96%B0%E8%B5%9B%E5%AD%A3%E4%BC%98%E5%8C%96%E6%B1%87%E6%80%BB",
+          "hot": 9313317,
+          "extra": {
+            "event_time": 1798195477,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2834708"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "TES官宣369离队",
+          "url": "https://www.douyin.com/search/TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F",
+          "hot": 9276188,
+          "extra": {
+            "sentence_id": "2836288",
+            "event_time": 1798261320,
+            "label": 1,
+            "video_count": 3,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 10,
+          "title": "你不必衣锦也可以还乡",
+          "url": "https://www.douyin.com/search/%E4%BD%A0%E4%B8%8D%E5%BF%85%E8%A1%A3%E9%94%A6%E4%B9%9F%E5%8F%AF%E4%BB%A5%E8%BF%98%E4%B9%A1",
+          "hot": 9263828,
+          "extra": {
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2836162",
+            "event_time": 1798257942
+          }
+        },
+        {
+          "rank": 11,
+          "title": "普京签署总统令征兵28.6万人",
+          "url": "https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%AD%BE%E7%BD%B2%E6%80%BB%E7%BB%9F%E4%BB%A4%E5%BE%81%E5%85%B528.6%E4%B8%87%E4%BA%BA",
+          "hot": 9258495,
+          "extra": {
+            "event_time": 1798240490,
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2835410"
+          }
+        },
+        {
+          "rank": 12,
+          "title": "2027年公历与2021年完全重合",
+          "url": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%AC%E5%8E%86%E4%B8%8E2021%E5%B9%B4%E5%AE%8C%E5%85%A8%E9%87%8D%E5%90%88",
+          "hot": 9190858,
+          "extra": {
+            "event_time": 1798194232,
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2834649"
+          }
+        },
+        {
+          "rank": 13,
+          "title": "查看你的抖音2026年度回忆",
+          "url": "https://www.douyin.com/search/%E6%9F%A5%E7%9C%8B%E4%BD%A0%E7%9A%84%E6%8A%96%E9%9F%B32026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86",
+          "hot": 9150267,
+          "extra": {
+            "label": 9,
+            "video_count": 7,
+            "discuss_video_count": 1,
+            "sentence_id": "2833512",
+            "event_time": 1798171543
+          }
+        },
+        {
+          "rank": 14,
+          "title": "你的跨年NPC人脉来了",
+          "url": "https://www.douyin.com/search/%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4NPC%E4%BA%BA%E8%84%89%E6%9D%A5%E4%BA%86",
+          "hot": 9029526,
+          "extra": {
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2834894",
+            "event_time": 1798199716
+          }
+        },
+        {
+          "rank": 15,
+          "title": "央行：完善资本市场稳市机制",
+          "url": "https://www.douyin.com/search/%E5%A4%AE%E8%A1%8C%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6",
+          "hot": 8960137,
+          "extra": {
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2834703",
+            "event_time": 1798195447,
+            "label": 17
+          }
+        },
+        {
+          "rank": 16,
+          "title": "这日子没法过了",
+          "url": "https://www.douyin.com/search/%E8%BF%99%E6%97%A5%E5%AD%90%E6%B2%A1%E6%B3%95%E8%BF%87%E4%BA%86",
+          "hot": 8867212,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2834272",
+            "event_time": 1798188150,
+            "label": 9,
+            "video_count": 10
+          }
+        },
+        {
+          "rank": 17,
+          "title": "迪温琴佐复出",
+          "url": "https://www.douyin.com/search/%E8%BF%AA%E6%B8%A9%E7%90%B4%E4%BD%90%E5%A4%8D%E5%87%BA",
+          "hot": 8739212,
+          "extra": {
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2835802",
+            "event_time": 1798249671,
+            "label": 3
+          }
+        },
+        {
+          "rank": 18,
+          "title": "冬天咕嘟一口热乎的",
+          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%92%95%E5%98%9F%E4%B8%80%E5%8F%A3%E7%83%AD%E4%B9%8E%E7%9A%84",
+          "hot": 8442997,
+          "extra": {
+            "sentence_id": "2833560",
+            "event_time": 1798172193,
+            "video_count": 3,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 19,
+          "title": "保洁大叔上海街头拍硬帅大片",
+          "url": "https://www.douyin.com/search/%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E4%B8%8A%E6%B5%B7%E8%A1%97%E5%A4%B4%E6%8B%8D%E7%A1%AC%E5%B8%85%E5%A4%A7%E7%89%87",
+          "hot": 8410444,
+          "extra": {
+            "event_time": 1798256244,
+            "label": 1,
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2836112"
+          }
+        },
+        {
+          "rank": 20,
+          "title": "许飞厉娜没和好",
+          "url": "https://www.douyin.com/search/%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD",
+          "hot": 8345611,
+          "extra": {
+            "label": 3,
+            "video_count": 4,
+            "discuss_video_count": 1,
+            "sentence_id": "2833766",
+            "event_time": 1798177587
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-26T14:24:20.067235924+08:00",
+      "elapsed_ms": 475,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
