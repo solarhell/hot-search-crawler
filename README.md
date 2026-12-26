@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-26 07:12**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-26 08:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [警方通报许某某高坠死亡](https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E8%AE%B8%E6%9F%90%E6%9F%90%E9%AB%98%E5%9D%A0%E6%AD%BB%E4%BA%A1%23) — 196.7万 · 热
-2. [后会友期节目组太傲慢了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23) — 88.7万 · 新
-3. [后会友期 芒果赚翻了](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E8%8A%92%E6%9E%9C%E8%B5%9A%E7%BF%BB%E4%BA%86) — 79.4万 · 综艺
-4. [英国首相称希望学习中国](https://s.weibo.com/weibo?q=%23%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E7%A7%B0%E5%B8%8C%E6%9C%9B%E5%AD%A6%E4%B9%A0%E4%B8%AD%E5%9B%BD%23) — 63万
-5. [金晨曾回应庆余年2叶灵儿换角事件](https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E6%9B%BE%E5%9B%9E%E5%BA%94%E5%BA%86%E4%BD%99%E5%B9%B42%E5%8F%B6%E7%81%B5%E5%84%BF%E6%8D%A2%E8%A7%92%E4%BA%8B%E4%BB%B6%23) — 62.9万 · 热
-6. [人民日报评上海打车新规](https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23) — 62.8万
-7. [保洁大叔直播包饺子赞助超一年工资](https://s.weibo.com/weibo?q=%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%9B%B4%E6%92%AD%E5%8C%85%E9%A5%BA%E5%AD%90%E8%B5%9E%E5%8A%A9%E8%B6%85%E4%B8%80%E5%B9%B4%E5%B7%A5%E8%B5%84) — 62.5万 · 新
-8. [第一批严重依赖AI者已经出现了](https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E6%89%B9%E4%B8%A5%E9%87%8D%E4%BE%9D%E8%B5%96AI%E8%80%85%E5%B7%B2%E7%BB%8F%E5%87%BA%E7%8E%B0%E4%BA%86) — 62.2万
-9. [麦当劳回应河南餐厅暂停营业](https://s.weibo.com/weibo?q=%23%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A%23) — 61.8万 · 新
-10. [广东人在零下36度漠河扎帐篷露营](https://s.weibo.com/weibo?q=%23%E5%B9%BF%E4%B8%9C%E4%BA%BA%E5%9C%A8%E9%9B%B6%E4%B8%8B36%E5%BA%A6%E6%BC%A0%E6%B2%B3%E6%89%8E%E5%B8%90%E7%AF%B7%E9%9C%B2%E8%90%A5%23) — 61.4万
+2. [后会友期节目组太傲慢了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23) — 114.6万 · 新
+3. [人类简史作者预言AI两种结局](https://s.weibo.com/weibo?q=%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E4%BD%9C%E8%80%85%E9%A2%84%E8%A8%80AI%E4%B8%A4%E7%A7%8D%E7%BB%93%E5%B1%80) — 84.8万 · 新
+4. [后会友期 芒果赚翻了](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E8%8A%92%E6%9E%9C%E8%B5%9A%E7%BF%BB%E4%BA%86) — 79.4万 · 综艺
+5. [我是家乡代言人](https://s.weibo.com/weibo?q=%23%E6%88%91%E6%98%AF%E5%AE%B6%E4%B9%A1%E4%BB%A3%E8%A8%80%E4%BA%BA%23) — 64万
+6. [英国首相称希望学习中国](https://s.weibo.com/weibo?q=%23%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E7%A7%B0%E5%B8%8C%E6%9C%9B%E5%AD%A6%E4%B9%A0%E4%B8%AD%E5%9B%BD%23) — 63万
+7. [金晨曾回应庆余年2叶灵儿换角事件](https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E6%9B%BE%E5%9B%9E%E5%BA%94%E5%BA%86%E4%BD%99%E5%B9%B42%E5%8F%B6%E7%81%B5%E5%84%BF%E6%8D%A2%E8%A7%92%E4%BA%8B%E4%BB%B6%23) — 62.9万 · 热
+8. [人民日报评上海打车新规](https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23) — 62.8万
+9. [保洁大叔直播包饺子赞助超一年工资](https://s.weibo.com/weibo?q=%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%9B%B4%E6%92%AD%E5%8C%85%E9%A5%BA%E5%AD%90%E8%B5%9E%E5%8A%A9%E8%B6%85%E4%B8%80%E5%B9%B4%E5%B7%A5%E8%B5%84) — 62.5万 · 新
+10. [第一批严重依赖AI者已经出现了](https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E6%89%B9%E4%B8%A5%E9%87%8D%E4%BE%9D%E8%B5%96AI%E8%80%85%E5%B7%B2%E7%BB%8F%E5%87%BA%E7%8E%B0%E4%BA%86) — 62.2万
 
 ### 抖音
 
@@ -33,11 +33,11 @@
 3. [央行：完善资本市场稳市机制](https://www.douyin.com/search/%E5%A4%AE%E8%A1%8C%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6) — 1173.2万
 4. [王者荣耀S46新赛季优化汇总](https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80S46%E6%96%B0%E8%B5%9B%E5%AD%A3%E4%BC%98%E5%8C%96%E6%B1%87%E6%80%BB) — 1172.8万
 5. [用一篇长文回顾我的2026](https://www.douyin.com/search/%E7%94%A8%E4%B8%80%E7%AF%87%E9%95%BF%E6%96%87%E5%9B%9E%E9%A1%BE%E6%88%91%E7%9A%842026) — 1164.3万
-6. [热雪新疆e起来](https://www.douyin.com/search/%E7%83%AD%E9%9B%AA%E6%96%B0%E7%96%86e%E8%B5%B7%E6%9D%A5) — 1135.3万
-7. [尼克斯4年2.2亿续约唐斯](https://www.douyin.com/search/%E5%B0%BC%E5%85%8B%E6%96%AF4%E5%B9%B42.2%E4%BA%BF%E7%BB%AD%E7%BA%A6%E5%94%90%E6%96%AF) — 1127.8万
-8. [查看你的抖音2026年度回忆](https://www.douyin.com/search/%E6%9F%A5%E7%9C%8B%E4%BD%A0%E7%9A%84%E6%8A%96%E9%9F%B32026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86) — 1110.1万
+6. [热雪新疆e起来](https://www.douyin.com/search/%E7%83%AD%E9%9B%AA%E6%96%B0%E7%96%86e%E8%B5%B7%E6%9D%A5) — 1144.8万
+7. [查看你的抖音2026年度回忆](https://www.douyin.com/search/%E6%9F%A5%E7%9C%8B%E4%BD%A0%E7%9A%84%E6%8A%96%E9%9F%B32026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86) — 1137.4万
+8. [尼克斯4年2.2亿续约唐斯](https://www.douyin.com/search/%E5%B0%BC%E5%85%8B%E6%96%AF4%E5%B9%B42.2%E4%BA%BF%E7%BB%AD%E7%BA%A6%E5%94%90%E6%96%AF) — 1127.8万
 9. [新年我给搭子加个冕](https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E6%88%91%E7%BB%99%E6%90%AD%E5%AD%90%E5%8A%A0%E4%B8%AA%E5%86%95) — 1041.6万
-10. [蒙古国11省遭遇白灾极端天气](https://www.douyin.com/search/%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE%E6%9E%81%E7%AB%AF%E5%A4%A9%E6%B0%94) — 941.3万
+10. [你的跨年NPC人脉来了](https://www.douyin.com/search/%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4NPC%E4%BA%BA%E8%84%89%E6%9D%A5%E4%BA%86) — 942.3万
 
 ### 小红书
 
