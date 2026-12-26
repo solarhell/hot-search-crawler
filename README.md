@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-27 05:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-27 06:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -30,7 +30,7 @@
 
 1. [伊朗警告美国勿发动攻击](https://www.douyin.com/search/%E4%BC%8A%E6%9C%97%E8%AD%A6%E5%91%8A%E7%BE%8E%E5%9B%BD%E5%8B%BF%E5%8F%91%E5%8A%A8%E6%94%BB%E5%87%BB) — 1171.5万
 2. [北京首钢128:104胜广东东阳光](https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A2128:104%E8%83%9C%E5%B9%BF%E4%B8%9C%E4%B8%9C%E9%98%B3%E5%85%89) — 1170.2万
-3. [王楚钦2:1击败向鹏](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E5%87%BB%E8%B4%A5%E5%90%91%E9%B9%8F) — 1155.6万
+3. [王楚钦2:1击败向鹏](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E5%87%BB%E8%B4%A5%E5%90%91%E9%B9%8F) — 1164.3万
 4. [庆祝2026的每一个时刻](https://www.douyin.com/search/%E5%BA%86%E7%A5%9D2026%E7%9A%84%E6%AF%8F%E4%B8%80%E4%B8%AA%E6%97%B6%E5%88%BB) — 1148.7万
 5. [七部门出招给民企“撑腰”](https://www.douyin.com/search/%E4%B8%83%E9%83%A8%E9%97%A8%E5%87%BA%E6%8B%9B%E7%BB%99%E6%B0%91%E4%BC%81%E2%80%9C%E6%92%91%E8%85%B0%E2%80%9D) — 1148.2万
 6. [四川泸州地震](https://www.douyin.com/search/%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%B7%9E%E5%9C%B0%E9%9C%87) — 1142.8万
