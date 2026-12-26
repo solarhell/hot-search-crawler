@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-26 16:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-26 17:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [警方通报许某某高坠死亡](https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E8%AE%B8%E6%9F%90%E6%9F%90%E9%AB%98%E5%9D%A0%E6%AD%BB%E4%BA%A1%23) — 196.7万 · 热
-2. [后会友期节目组太傲慢了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23) — 116.1万 · 新
-3. [中国人均每年吃巧克力不到100克](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B%23) — 112.9万 · 新
-4. [PEL春季赛公示期](https://s.weibo.com/weibo?q=%23PEL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%85%AC%E7%A4%BA%E6%9C%9F%23) — 112.3万 · 新
-5. [美国一AI公司囤了850吨实体书](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23) — 108.2万 · 新
-6. [人类简史作者预言AI两种结局](https://s.weibo.com/weibo?q=%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E4%BD%9C%E8%80%85%E9%A2%84%E8%A8%80AI%E4%B8%A4%E7%A7%8D%E7%BB%93%E5%B1%80) — 84.8万 · 新
-7. [PEL](https://s.weibo.com/weibo?q=PEL) — 82.4万 · 新
-8. [校方回应乡镇女教师厕所烧炭身亡](https://s.weibo.com/weibo?q=%23%E6%A0%A1%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23) — 82.1万 · 新
-9. [詹姆斯vs詹姆斯](https://s.weibo.com/weibo?q=%E8%A9%B9%E5%A7%86%E6%96%AFvs%E8%A9%B9%E5%A7%86%E6%96%AF) — 82.1万 · 新
-10. [存储芯片价格或将反转](https://s.weibo.com/weibo?q=%23%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC%23) — 81.6万 · 新
+1. [四川泸州地震](https://s.weibo.com/weibo?q=%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%B7%9E%E5%9C%B0%E9%9C%87) — 254.3万 · 新
+2. [警方通报许某某高坠死亡](https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E8%AE%B8%E6%9F%90%E6%9F%90%E9%AB%98%E5%9D%A0%E6%AD%BB%E4%BA%A1%23) — 196.7万 · 热
+3. [后会友期节目组太傲慢了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23) — 116.1万 · 新
+4. [中国人均每年吃巧克力不到100克](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B%23) — 112.9万 · 新
+5. [PEL春季赛公示期](https://s.weibo.com/weibo?q=%23PEL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%85%AC%E7%A4%BA%E6%9C%9F%23) — 112.3万 · 新
+6. [美国一AI公司囤了850吨实体书](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23) — 108.2万 · 新
+7. [10元咖啡10元肠粉100块没了](https://s.weibo.com/weibo?q=10%E5%85%83%E5%92%96%E5%95%A110%E5%85%83%E8%82%A0%E7%B2%89100%E5%9D%97%E6%B2%A1%E4%BA%86) — 103.4万 · 新
+8. [人类简史作者预言AI两种结局](https://s.weibo.com/weibo?q=%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E4%BD%9C%E8%80%85%E9%A2%84%E8%A8%80AI%E4%B8%A4%E7%A7%8D%E7%BB%93%E5%B1%80) — 84.8万 · 新
+9. [财政加码投资于人厚植民生福祉](https://s.weibo.com/weibo?q=%23%E8%B4%A2%E6%94%BF%E5%8A%A0%E7%A0%81%E6%8A%95%E8%B5%84%E4%BA%8E%E4%BA%BA%E5%8E%9A%E6%A4%8D%E6%B0%91%E7%94%9F%E7%A6%8F%E7%A5%89%23) — 84.3万 · 新
+10. [PEL](https://s.weibo.com/weibo?q=PEL) — 82.4万 · 新
 
 ### 抖音
 
 1. [俄乌互指对方违反停火规定](https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E8%BF%9D%E5%8F%8D%E5%81%9C%E7%81%AB%E8%A7%84%E5%AE%9A) — 1211.7万
 2. [76人大胜湖人](https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%B9%96%E4%BA%BA) — 1210.2万
-3. [特朗普将签署芯片管制法案](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%86%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88) — 1178.6万
-4. [NBA首次上演詹姆斯父子对决](https://www.douyin.com/search/NBA%E9%A6%96%E6%AC%A1%E4%B8%8A%E6%BC%94%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3) — 1176.6万
+3. [NBA首次上演詹姆斯父子对决](https://www.douyin.com/search/NBA%E9%A6%96%E6%AC%A1%E4%B8%8A%E6%BC%94%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3) — 1198.9万
+4. [特朗普将签署芯片管制法案](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%86%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88) — 1178.6万
 5. [央行：完善资本市场稳市机制](https://www.douyin.com/search/%E5%A4%AE%E8%A1%8C%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6) — 1173.2万
 6. [王者荣耀S46新赛季优化汇总](https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80S46%E6%96%B0%E8%B5%9B%E5%AD%A3%E4%BC%98%E5%8C%96%E6%B1%87%E6%80%BB) — 1172.8万
 7. [用一篇长文回顾我的2026](https://www.douyin.com/search/%E7%94%A8%E4%B8%80%E7%AF%87%E9%95%BF%E6%96%87%E5%9B%9E%E9%A1%BE%E6%88%91%E7%9A%842026) — 1164.3万
-8. [北京地铁22号线通车运营](https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E9%80%9A%E8%BD%A6%E8%BF%90%E8%90%A5) — 1148.3万
-9. [热雪新疆e起来](https://www.douyin.com/search/%E7%83%AD%E9%9B%AA%E6%96%B0%E7%96%86e%E8%B5%B7%E6%9D%A5) — 1144.8万
-10. [TES官宣369离队](https://www.douyin.com/search/TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F) — 1141.7万
+8. [TES官宣369离队](https://www.douyin.com/search/TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F) — 1150.8万
+9. [北京地铁22号线通车运营](https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E9%80%9A%E8%BD%A6%E8%BF%90%E8%90%A5) — 1148.3万
+10. [热雪新疆e起来](https://www.douyin.com/search/%E7%83%AD%E9%9B%AA%E6%96%B0%E7%96%86e%E8%B5%B7%E6%9D%A5) — 1144.8万
 
 ### 小红书
 
