@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T13:24:22.647856724+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-26T13:24:23.717283328+08:00",
+      "elapsed_ms": 1069,
+      "items": [
+        {
+          "rank": 1,
+          "title": "中国人均每年吃巧克力不到100克",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B%23",
+          "hot": 1129165,
+          "tag": "新"
+        },
+        {
+          "rank": 2,
+          "title": "PEL",
+          "url": "https://s.weibo.com/weibo?q=PEL",
+          "hot": 823859,
+          "tag": "新"
+        },
+        {
+          "rank": 3,
+          "title": "30项硬举措护航民营经济",
+          "url": "https://s.weibo.com/weibo?q=%2330%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%23",
+          "hot": 622649
+        },
+        {
+          "rank": 4,
+          "title": "存储芯片价格或将反转",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC%23",
+          "hot": 398970
+        },
+        {
+          "rank": 5,
+          "title": "金价暴跌核心原因",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0%23",
+          "hot": 333311
+        },
+        {
+          "rank": 6,
+          "title": "TES官宣369离队",
+          "url": "https://s.weibo.com/weibo?q=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F",
+          "hot": 274854,
+          "tag": "新"
+        },
+        {
+          "rank": 7,
+          "title": "田曦薇张凌赫 脚尖摩挲",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E5%BC%A0%E5%87%8C%E8%B5%AB+%E8%84%9A%E5%B0%96%E6%91%A9%E6%8C%B2",
+          "hot": 271258,
+          "tag": "新"
+        },
+        {
+          "rank": 8,
+          "title": "向野的我们",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%91%E9%87%8E%E7%9A%84%E6%88%91%E4%BB%AC",
+          "hot": 258237,
+          "tag": "新"
+        },
+        {
+          "rank": 9,
+          "title": "为啥有那么多人相信有假鸡蛋的原因",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E5%95%A5%E6%9C%89%E9%82%A3%E4%B9%88%E5%A4%9A%E4%BA%BA%E7%9B%B8%E4%BF%A1%E6%9C%89%E5%81%87%E9%B8%A1%E8%9B%8B%E7%9A%84%E5%8E%9F%E5%9B%A0%23",
+          "hot": 252326
+        },
+        {
+          "rank": 10,
+          "title": "詹姆斯拥抱布朗尼",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%A9%B9%E5%A7%86%E6%96%AF%E6%8B%A5%E6%8A%B1%E5%B8%83%E6%9C%97%E5%B0%BC%23",
+          "hot": 225566,
+          "tag": "新"
+        },
+        {
+          "rank": 11,
+          "title": "拆迁款487万不买房住酒店",
+          "url": "https://s.weibo.com/weibo?q=%E6%8B%86%E8%BF%81%E6%AC%BE487%E4%B8%87%E4%B8%8D%E4%B9%B0%E6%88%BF%E4%BD%8F%E9%85%92%E5%BA%97",
+          "hot": 224696,
+          "tag": "热"
+        },
+        {
+          "rank": 12,
+          "title": "别把什么都归咎于年轻人不抗压",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%88%AB%E6%8A%8A%E4%BB%80%E4%B9%88%E9%83%BD%E5%BD%92%E5%92%8E%E4%BA%8E%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%B8%8D%E6%8A%97%E5%8E%8B%23",
+          "hot": 224200,
+          "tag": "新"
+        },
+        {
+          "rank": 13,
+          "title": "22岁乡镇女教师厕所烧炭身亡",
+          "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23",
+          "hot": 222632,
+          "tag": "热"
+        },
+        {
+          "rank": 14,
+          "title": "后会友期节目组太傲慢了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23",
+          "hot": 222325,
+          "tag": "热"
+        },
+        {
+          "rank": 15,
+          "title": "黄多多在妈妈的镜头下更漂亮了",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86%23",
+          "hot": 220760
+        },
+        {
+          "rank": 16,
+          "title": "乒超空座率近九成",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B9%92%E8%B6%85%E7%A9%BA%E5%BA%A7%E7%8E%87%E8%BF%91%E4%B9%9D%E6%88%90%23",
+          "hot": 220603
+        },
+        {
+          "rank": 17,
+          "title": "曝ally和韩奎真谈过",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9Dally%E5%92%8C%E9%9F%A9%E5%A5%8E%E7%9C%9F%E8%B0%88%E8%BF%87%23",
+          "hot": 219077,
+          "tag": "新"
+        },
+        {
+          "rank": 18,
+          "title": "王者荣耀王昭君",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E7%8E%8B%E6%98%AD%E5%90%9B",
+          "hot": 217855
+        },
+        {
+          "rank": 19,
+          "title": "李勒优的拼豆店比晋妈的面馆生意好",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%8B%92%E4%BC%98%E7%9A%84%E6%8B%BC%E8%B1%86%E5%BA%97%E6%AF%94%E6%99%8B%E5%A6%88%E7%9A%84%E9%9D%A2%E9%A6%86%E7%94%9F%E6%84%8F%E5%A5%BD%23",
+          "hot": 217251
+        },
+        {
+          "rank": 20,
+          "title": "中国AI公司拒绝向Anthropic授权",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23",
+          "hot": 216535
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-26T13:24:23.870114366+08:00",
+      "elapsed_ms": 1222,
+      "items": [
+        {
+          "rank": 1,
+          "title": "NBA首次上演詹姆斯父子对决",
+          "url": "https://www.douyin.com/search/NBA%E9%A6%96%E6%AC%A1%E4%B8%8A%E6%BC%94%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
+          "hot": 11318320,
+          "extra": {
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2835827",
+            "event_time": 1798250551
+          }
+        },
+        {
+          "rank": 2,
+          "title": "普京签署总统令征兵28.6万人",
+          "url": "https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%AD%BE%E7%BD%B2%E6%80%BB%E7%BB%9F%E4%BB%A4%E5%BE%81%E5%85%B528.6%E4%B8%87%E4%BA%BA",
+          "hot": 11201314,
+          "extra": {
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2835410",
+            "event_time": 1798240490
+          }
+        },
+        {
+          "rank": 3,
+          "title": "推动消费扩容提质",
+          "url": "https://www.douyin.com/search/%E6%8E%A8%E5%8A%A8%E6%B6%88%E8%B4%B9%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8",
+          "hot": 11108852,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2835796",
+            "event_time": 1798249606
+          }
+        },
+        {
+          "rank": 4,
+          "title": "76人大胜湖人",
+          "url": "https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%B9%96%E4%BA%BA",
+          "hot": 11083993,
+          "extra": {
+            "event_time": 1798247256,
+            "label": 3,
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2835689"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "北京地铁22号线通车运营",
+          "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E9%80%9A%E8%BD%A6%E8%BF%90%E8%90%A5",
+          "hot": 10526665,
+          "extra": {
+            "label": 3,
+            "video_count": 12,
+            "discuss_video_count": 1,
+            "sentence_id": "2835508",
+            "event_time": 1798241989
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Coke杯四强出炉复活投票开启",
+          "url": "https://www.douyin.com/search/Coke%E6%9D%AF%E5%9B%9B%E5%BC%BA%E5%87%BA%E7%82%89%E5%A4%8D%E6%B4%BB%E6%8A%95%E7%A5%A8%E5%BC%80%E5%90%AF",
+          "hot": 10479452,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2835256",
+            "event_time": 1798211679,
+            "label": 3,
+            "video_count": 2
+          }
+        },
+        {
+          "rank": 7,
+          "title": "王者荣耀S46新赛季优化汇总",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80S46%E6%96%B0%E8%B5%9B%E5%AD%A3%E4%BC%98%E5%8C%96%E6%B1%87%E6%80%BB",
+          "hot": 9349168,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2834708",
+            "event_time": 1798195477,
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 8,
+          "title": "俄乌互指对方违反停火规定",
+          "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E8%BF%9D%E5%8F%8D%E5%81%9C%E7%81%AB%E8%A7%84%E5%AE%9A",
+          "hot": 9344329,
+          "extra": {
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2833762",
+            "event_time": 1798177427
+          }
+        },
+        {
+          "rank": 9,
+          "title": "2027年公历与2021年完全重合",
+          "url": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%AC%E5%8E%86%E4%B8%8E2021%E5%B9%B4%E5%AE%8C%E5%85%A8%E9%87%8D%E5%90%88",
+          "hot": 9278971,
+          "extra": {
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2834649",
+            "event_time": 1798194232
+          }
+        },
+        {
+          "rank": 10,
+          "title": "你不必衣锦也可以还乡",
+          "url": "https://www.douyin.com/search/%E4%BD%A0%E4%B8%8D%E5%BF%85%E8%A1%A3%E9%94%A6%E4%B9%9F%E5%8F%AF%E4%BB%A5%E8%BF%98%E4%B9%A1",
+          "hot": 9272592,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2836162",
+            "event_time": 1798257942,
+            "label": 1,
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 11,
+          "title": "你的跨年NPC人脉来了",
+          "url": "https://www.douyin.com/search/%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4NPC%E4%BA%BA%E8%84%89%E6%9D%A5%E4%BA%86",
+          "hot": 9225010,
+          "extra": {
+            "sentence_id": "2834894",
+            "event_time": 1798199716,
+            "video_count": 5,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 12,
+          "title": "查看你的抖音2026年度回忆",
+          "url": "https://www.douyin.com/search/%E6%9F%A5%E7%9C%8B%E4%BD%A0%E7%9A%84%E6%8A%96%E9%9F%B32026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86",
+          "hot": 9218683,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2833512",
+            "event_time": 1798171543,
+            "label": 9,
+            "video_count": 7
+          }
+        },
+        {
+          "rank": 13,
+          "title": "年度零食红黑榜测评",
+          "url": "https://www.douyin.com/search/%E5%B9%B4%E5%BA%A6%E9%9B%B6%E9%A3%9F%E7%BA%A2%E9%BB%91%E6%A6%9C%E6%B5%8B%E8%AF%84",
+          "hot": 8729889,
+          "extra": {
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2833734",
+            "event_time": 1798176377
+          }
+        },
+        {
+          "rank": 14,
+          "title": "韩系御姐穿搭感觉至上",
+          "url": "https://www.douyin.com/search/%E9%9F%A9%E7%B3%BB%E5%BE%A1%E5%A7%90%E7%A9%BF%E6%90%AD%E6%84%9F%E8%A7%89%E8%87%B3%E4%B8%8A",
+          "hot": 8591256,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2833478",
+            "event_time": 1798170782,
+            "label": 3
+          }
+        },
+        {
+          "rank": 15,
+          "title": "央行：完善资本市场稳市机制",
+          "url": "https://www.douyin.com/search/%E5%A4%AE%E8%A1%8C%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6",
+          "hot": 8531341,
+          "extra": {
+            "label": 17,
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2834703",
+            "event_time": 1798195447
+          }
+        },
+        {
+          "rank": 16,
+          "title": "奶呼呼零食大赏",
+          "url": "https://www.douyin.com/search/%E5%A5%B6%E5%91%BC%E5%91%BC%E9%9B%B6%E9%A3%9F%E5%A4%A7%E8%B5%8F",
+          "hot": 8498977,
+          "extra": {
+            "label": 1,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2836105",
+            "event_time": 1798256012
+          }
+        },
+        {
+          "rank": 17,
+          "title": "这日子没法过了",
+          "url": "https://www.douyin.com/search/%E8%BF%99%E6%97%A5%E5%AD%90%E6%B2%A1%E6%B3%95%E8%BF%87%E4%BA%86",
+          "hot": 8408209,
+          "extra": {
+            "label": 9,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2834272",
+            "event_time": 1798188150
+          }
+        },
+        {
+          "rank": 18,
+          "title": "秋冬女生的年度风格穿搭",
+          "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%A5%B3%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD",
+          "hot": 8267761,
+          "extra": {
+            "label": 1,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2836145",
+            "event_time": 1798257173
+          }
+        },
+        {
+          "rank": 19,
+          "title": "冬天咕嘟一口热乎的",
+          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%92%95%E5%98%9F%E4%B8%80%E5%8F%A3%E7%83%AD%E4%B9%8E%E7%9A%84",
+          "hot": 7918027,
+          "extra": {
+            "event_time": 1798172193,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2833560"
+          }
+        },
+        {
+          "rank": 20,
+          "title": "保洁大叔上海街头拍硬帅大片",
+          "url": "https://www.douyin.com/search/%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E4%B8%8A%E6%B5%B7%E8%A1%97%E5%A4%B4%E6%8B%8D%E7%A1%AC%E5%B8%85%E5%A4%A7%E7%89%87",
+          "hot": 7749977,
+          "extra": {
+            "event_time": 1798256244,
+            "label": 1,
+            "video_count": 2,
+            "discuss_video_count": 1,
+            "sentence_id": "2836112"
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-26T13:24:23.330933799+08:00",
+      "elapsed_ms": 683,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
