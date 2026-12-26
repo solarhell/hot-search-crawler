@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-26 21:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-26 22:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -22,9 +22,9 @@
 5. [后会友期节目组太傲慢了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23) — 116.1万 · 新
 6. [中国人均每年吃巧克力不到100克](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B%23) — 112.9万 · 新
 7. [PEL春季赛公示期](https://s.weibo.com/weibo?q=%23PEL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%85%AC%E7%A4%BA%E6%9C%9F%23) — 112.3万 · 新
-8. [美国一AI公司囤了850吨实体书](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23) — 108.2万 · 新
-9. [10元咖啡10元肠粉100块没了](https://s.weibo.com/weibo?q=10%E5%85%83%E5%92%96%E5%95%A110%E5%85%83%E8%82%A0%E7%B2%89100%E5%9D%97%E6%B2%A1%E4%BA%86) — 103.4万 · 新
-10. [白小纯青稚33雕稳健跨年陪看](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A33%E9%9B%95%E7%A8%B3%E5%81%A5%E8%B7%A8%E5%B9%B4%E9%99%AA%E7%9C%8B%23) — 100.9万 · 新
+8. [科学家发现幽门螺杆菌天然抗体](https://s.weibo.com/weibo?q=%23%E7%A7%91%E5%AD%A6%E5%AE%B6%E5%8F%91%E7%8E%B0%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E5%A4%A9%E7%84%B6%E6%8A%97%E4%BD%93%23) — 110.8万 · 新
+9. [美国一AI公司囤了850吨实体书](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23) — 108.2万 · 新
+10. [10元咖啡10元肠粉100块没了](https://s.weibo.com/weibo?q=10%E5%85%83%E5%92%96%E5%95%A110%E5%85%83%E8%82%A0%E7%B2%89100%E5%9D%97%E6%B2%A1%E4%BA%86) — 103.4万 · 新
 
 ### 抖音
 
