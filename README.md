@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-27 21:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-27 22:00**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [白小纯 没空](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF+%E6%B2%A1%E7%A9%BA) — 142.1万 · 新
-2. [胖东来小羊吊坠每人限购1件](https://s.weibo.com/weibo?q=%23%E8%83%96%E4%B8%9C%E6%9D%A5%E5%B0%8F%E7%BE%8A%E5%90%8A%E5%9D%A0%E6%AF%8F%E4%BA%BA%E9%99%90%E8%B4%AD1%E4%BB%B6%23) — 124.5万 · 新
-3. [告别信 网红](https://s.weibo.com/weibo?q=%E5%91%8A%E5%88%AB%E4%BF%A1+%E7%BD%91%E7%BA%A2) — 122.9万 · 新
-4. [小狗车库被碾死主人称赔钱没多大意义](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%8B%97%E8%BD%A6%E5%BA%93%E8%A2%AB%E7%A2%BE%E6%AD%BB%E4%B8%BB%E4%BA%BA%E7%A7%B0%E8%B5%94%E9%92%B1%E6%B2%A1%E5%A4%9A%E5%A4%A7%E6%84%8F%E4%B9%89%23) — 117.1万 · 新
-5. [TES宣布JackeyLove离队](https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23) — 111.7万 · 新
-6. [鲜牛肉43元一斤卤好只卖39块9](https://s.weibo.com/weibo?q=%23%E9%B2%9C%E7%89%9B%E8%82%8943%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E5%A5%BD%E5%8F%AA%E5%8D%9639%E5%9D%979%23) — 110.3万 · 新
-7. [美国AI失控结婚生女](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BDAI%E5%A4%B1%E6%8E%A7%E7%BB%93%E5%A9%9A%E7%94%9F%E5%A5%B3%23) — 110.3万 · 热
-8. [幽门螺杆菌致癌量排名第一](https://s.weibo.com/weibo?q=%23%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80%23) — 109.5万 · 新
-9. [买短途高铁蹭商务座饭将成历史](https://s.weibo.com/weibo?q=%23%E4%B9%B0%E7%9F%AD%E9%80%94%E9%AB%98%E9%93%81%E8%B9%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E9%A5%AD%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23) — 108.2万 · 新
-10. [古巴称不会投降也不会措手不及](https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E7%A7%B0%E4%B8%8D%E4%BC%9A%E6%8A%95%E9%99%8D%E4%B9%9F%E4%B8%8D%E4%BC%9A%E6%8E%AA%E6%89%8B%E4%B8%8D%E5%8F%8A%23) — 105万 · 新
+1. [天霸刺激杯夺冠](https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8%E5%88%BA%E6%BF%80%E6%9D%AF%E5%A4%BA%E5%86%A0) — 547.4万 · 新
+2. [青稚FMVP](https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9AFMVP) — 255.2万 · 新
+3. [白小纯 没空](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF+%E6%B2%A1%E7%A9%BA) — 142.1万 · 新
+4. [胖东来小羊吊坠每人限购1件](https://s.weibo.com/weibo?q=%23%E8%83%96%E4%B8%9C%E6%9D%A5%E5%B0%8F%E7%BE%8A%E5%90%8A%E5%9D%A0%E6%AF%8F%E4%BA%BA%E9%99%90%E8%B4%AD1%E4%BB%B6%23) — 124.5万 · 新
+5. [告别信 网红](https://s.weibo.com/weibo?q=%E5%91%8A%E5%88%AB%E4%BF%A1+%E7%BD%91%E7%BA%A2) — 122.9万 · 新
+6. [小狗车库被碾死主人称赔钱没多大意义](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%8B%97%E8%BD%A6%E5%BA%93%E8%A2%AB%E7%A2%BE%E6%AD%BB%E4%B8%BB%E4%BA%BA%E7%A7%B0%E8%B5%94%E9%92%B1%E6%B2%A1%E5%A4%9A%E5%A4%A7%E6%84%8F%E4%B9%89%23) — 117.1万 · 新
+7. [中国空间站有位在轨两年的老员工](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E6%9C%89%E4%BD%8D%E5%9C%A8%E8%BD%A8%E4%B8%A4%E5%B9%B4%E7%9A%84%E8%80%81%E5%91%98%E5%B7%A5%23) — 112.3万 · 新
+8. [TES宣布JackeyLove离队](https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23) — 111.7万 · 新
+9. [鲜牛肉43元一斤卤好只卖39块9](https://s.weibo.com/weibo?q=%23%E9%B2%9C%E7%89%9B%E8%82%8943%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E5%A5%BD%E5%8F%AA%E5%8D%9639%E5%9D%979%23) — 110.3万 · 新
+10. [美国AI失控结婚生女](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BDAI%E5%A4%B1%E6%8E%A7%E7%BB%93%E5%A9%9A%E7%94%9F%E5%A5%B3%23) — 110.3万 · 热
 
 ### 抖音
 
