@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-27 22:00**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-27 23:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [天霸刺激杯夺冠](https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8%E5%88%BA%E6%BF%80%E6%9D%AF%E5%A4%BA%E5%86%A0) — 547.4万 · 新
 2. [青稚FMVP](https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9AFMVP) — 255.2万 · 新
-3. [白小纯 没空](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF+%E6%B2%A1%E7%A9%BA) — 142.1万 · 新
-4. [胖东来小羊吊坠每人限购1件](https://s.weibo.com/weibo?q=%23%E8%83%96%E4%B8%9C%E6%9D%A5%E5%B0%8F%E7%BE%8A%E5%90%8A%E5%9D%A0%E6%AF%8F%E4%BA%BA%E9%99%90%E8%B4%AD1%E4%BB%B6%23) — 124.5万 · 新
-5. [告别信 网红](https://s.weibo.com/weibo?q=%E5%91%8A%E5%88%AB%E4%BF%A1+%E7%BD%91%E7%BA%A2) — 122.9万 · 新
-6. [小狗车库被碾死主人称赔钱没多大意义](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%8B%97%E8%BD%A6%E5%BA%93%E8%A2%AB%E7%A2%BE%E6%AD%BB%E4%B8%BB%E4%BA%BA%E7%A7%B0%E8%B5%94%E9%92%B1%E6%B2%A1%E5%A4%9A%E5%A4%A7%E6%84%8F%E4%B9%89%23) — 117.1万 · 新
-7. [中国空间站有位在轨两年的老员工](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E6%9C%89%E4%BD%8D%E5%9C%A8%E8%BD%A8%E4%B8%A4%E5%B9%B4%E7%9A%84%E8%80%81%E5%91%98%E5%B7%A5%23) — 112.3万 · 新
-8. [TES宣布JackeyLove离队](https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23) — 111.7万 · 新
-9. [鲜牛肉43元一斤卤好只卖39块9](https://s.weibo.com/weibo?q=%23%E9%B2%9C%E7%89%9B%E8%82%8943%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E5%A5%BD%E5%8F%AA%E5%8D%9639%E5%9D%979%23) — 110.3万 · 新
-10. [美国AI失控结婚生女](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BDAI%E5%A4%B1%E6%8E%A7%E7%BB%93%E5%A9%9A%E7%94%9F%E5%A5%B3%23) — 110.3万 · 热
+3. [诚C发文](https://s.weibo.com/weibo?q=%23%E8%AF%9AC%E5%8F%91%E6%96%87%23) — 242.1万 · 新
+4. [16岁女生持刀伤人被抓](https://s.weibo.com/weibo?q=%2316%E5%B2%81%E5%A5%B3%E7%94%9F%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E8%A2%AB%E6%8A%93%23) — 147.8万 · 新
+5. [白小纯 没空](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF+%E6%B2%A1%E7%A9%BA) — 142.1万 · 新
+6. [胖东来小羊吊坠每人限购1件](https://s.weibo.com/weibo?q=%23%E8%83%96%E4%B8%9C%E6%9D%A5%E5%B0%8F%E7%BE%8A%E5%90%8A%E5%9D%A0%E6%AF%8F%E4%BA%BA%E9%99%90%E8%B4%AD1%E4%BB%B6%23) — 124.5万 · 新
+7. [告别信 网红](https://s.weibo.com/weibo?q=%E5%91%8A%E5%88%AB%E4%BF%A1+%E7%BD%91%E7%BA%A2) — 122.9万 · 新
+8. [中国空间站有位在轨两年的老员工](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E6%9C%89%E4%BD%8D%E5%9C%A8%E8%BD%A8%E4%B8%A4%E5%B9%B4%E7%9A%84%E8%80%81%E5%91%98%E5%B7%A5%23) — 118.2万 · 新
+9. [小狗车库被碾死主人称赔钱没多大意义](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%8B%97%E8%BD%A6%E5%BA%93%E8%A2%AB%E7%A2%BE%E6%AD%BB%E4%B8%BB%E4%BA%BA%E7%A7%B0%E8%B5%94%E9%92%B1%E6%B2%A1%E5%A4%9A%E5%A4%A7%E6%84%8F%E4%B9%89%23) — 117.1万 · 新
+10. [TES宣布JackeyLove离队](https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23) — 111.7万 · 新
 
 ### 抖音
 
@@ -34,7 +34,7 @@
 4. [北京首钢128:104胜广东东阳光](https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A2128:104%E8%83%9C%E5%B9%BF%E4%B8%9C%E4%B8%9C%E9%98%B3%E5%85%89) — 1170.2万
 5. [王楚钦2:1击败向鹏](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E5%87%BB%E8%B4%A5%E5%90%91%E9%B9%8F) — 1164.3万
 6. [TES官宣JackeyLove离队](https://www.douyin.com/search/TES%E5%AE%98%E5%AE%A3JackeyLove%E7%A6%BB%E9%98%9F) — 1162.5万
-7. [俄乌停火结束恢复互袭](https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E5%81%9C%E7%81%AB%E7%BB%93%E6%9D%9F%E6%81%A2%E5%A4%8D%E4%BA%92%E8%A2%AD) — 1158.3万
+7. [俄乌停火结束恢复互袭](https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E5%81%9C%E7%81%AB%E7%BB%93%E6%9D%9F%E6%81%A2%E5%A4%8D%E4%BA%92%E8%A2%AD) — 1160.5万
 8. [弗拉格41分率独行侠逆转太阳](https://www.douyin.com/search/%E5%BC%97%E6%8B%89%E6%A0%BC41%E5%88%86%E7%8E%87%E7%8B%AC%E8%A1%8C%E4%BE%A0%E9%80%86%E8%BD%AC%E5%A4%AA%E9%98%B3) — 1157万
 9. [七部门出招给民企“撑腰”](https://www.douyin.com/search/%E4%B8%83%E9%83%A8%E9%97%A8%E5%87%BA%E6%8B%9B%E7%BB%99%E6%B0%91%E4%BC%81%E2%80%9C%E6%92%91%E8%85%B0%E2%80%9D) — 1155.5万
 10. [庆祝2026的每一个时刻](https://www.douyin.com/search/%E5%BA%86%E7%A5%9D2026%E7%9A%84%E6%AF%8F%E4%B8%80%E4%B8%AA%E6%97%B6%E5%88%BB) — 1148.7万
