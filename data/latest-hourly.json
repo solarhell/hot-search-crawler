@@ -1,140 +1,139 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T04:24:25.41584199+08:00",
+  "generated_at": "2026-12-29T05:24:35.994144371+08:00",
   "timezone": "Asia/Shanghai",
   "boards": [
     {
       "platform": "weibo",
       "name": "微博",
       "ok": true,
-      "fetched_at": "2026-12-29T04:24:26.593134307+08:00",
-      "elapsed_ms": 1177,
+      "fetched_at": "2026-12-29T05:24:36.8262142+08:00",
+      "elapsed_ms": 832,
       "items": [
         {
           "rank": 1,
-          "title": "美国打击古巴",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23",
-          "hot": 95852
+          "title": "山姆499元羊毛大衣被抢断货",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23",
+          "hot": 137879,
+          "tag": "热"
         },
         {
           "rank": 2,
-          "title": "山姆499元羊毛大衣被抢断货",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23",
-          "hot": 88238,
-          "tag": "热"
+          "title": "美国打击古巴",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23",
+          "hot": 103370
         },
         {
           "rank": 3,
           "title": "我国黑土地体检指标不断转优",
           "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E9%BB%91%E5%9C%9F%E5%9C%B0%E4%BD%93%E6%A3%80%E6%8C%87%E6%A0%87%E4%B8%8D%E6%96%AD%E8%BD%AC%E4%BC%98%23",
-          "hot": 67637
+          "hot": 79126
         },
         {
           "rank": 4,
           "title": "美国对古巴敌对政策根源",
           "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%95%8C%E5%AF%B9%E6%94%BF%E7%AD%96%E6%A0%B9%E6%BA%90",
-          "hot": 67440
+          "hot": 76342
         },
         {
           "rank": 5,
           "title": "白小纯彩排慢下来等青稚",
           "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%BD%A9%E6%8E%92%E6%85%A2%E4%B8%8B%E6%9D%A5%E7%AD%89%E9%9D%92%E7%A8%9A%23",
-          "hot": 64896
+          "hot": 52855
         },
         {
           "rank": 6,
           "title": "李飞 马东",
           "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%A3%9E+%E9%A9%AC%E4%B8%9C",
-          "hot": 61559,
+          "hot": 52714,
           "tag": "热"
         },
         {
           "rank": 7,
-          "title": "文王美颜掉了",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E7%8E%8B%E7%BE%8E%E9%A2%9C%E6%8E%89%E4%BA%86%23",
-          "hot": 56621
+          "title": "黄轩新剧相亲对象是张雪迎",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E8%BD%A9%E6%96%B0%E5%89%A7%E7%9B%B8%E4%BA%B2%E5%AF%B9%E8%B1%A1%E6%98%AF%E5%BC%A0%E9%9B%AA%E8%BF%8E%23",
+          "hot": 52025,
+          "tag": "剧集"
         },
         {
           "rank": 8,
           "title": "古巴与美国断交",
           "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4%23",
-          "hot": 52555
+          "hot": 47382
         },
         {
           "rank": 9,
-          "title": "黄轩新剧相亲对象是张雪迎",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E8%BD%A9%E6%96%B0%E5%89%A7%E7%9B%B8%E4%BA%B2%E5%AF%B9%E8%B1%A1%E6%98%AF%E5%BC%A0%E9%9B%AA%E8%BF%8E%23",
-          "hot": 51134,
-          "tag": "剧集"
+          "title": "文王美颜掉了",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E7%8E%8B%E7%BE%8E%E9%A2%9C%E6%8E%89%E4%BA%86%23",
+          "hot": 43986
         },
         {
           "rank": 10,
-          "title": "古巴否认与美国进行任何谈判",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%90%A6%E8%AE%A4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E8%BF%9B%E8%A1%8C%E4%BB%BB%E4%BD%95%E8%B0%88%E5%88%A4%23",
-          "hot": 49753
+          "title": "美外交人员必须立即撤离古巴",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%A4%96%E4%BA%A4%E4%BA%BA%E5%91%98%E5%BF%85%E9%A1%BB%E7%AB%8B%E5%8D%B3%E6%92%A4%E7%A6%BB%E5%8F%A4%E5%B7%B4%23",
+          "hot": 43811
         },
         {
           "rank": 11,
           "title": "日本一女议员穿内衣拍照引争议",
           "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E4%B8%80%E5%A5%B3%E8%AE%AE%E5%91%98%E7%A9%BF%E5%86%85%E8%A1%A3%E6%8B%8D%E7%85%A7%E5%BC%95%E4%BA%89%E8%AE%AE%23",
-          "hot": 49676,
+          "hot": 43343,
           "tag": "热"
         },
         {
           "rank": 12,
-          "title": "白小纯青稚跨年彩排0互动",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E8%B7%A8%E5%B9%B4%E5%BD%A9%E6%8E%920%E4%BA%92%E5%8A%A8%23",
-          "hot": 48936
+          "title": "围堵女教师涉事学生停课家长道歉",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%9B%B4%E5%A0%B5%E5%A5%B3%E6%95%99%E5%B8%88%E6%B6%89%E4%BA%8B%E5%AD%A6%E7%94%9F%E5%81%9C%E8%AF%BE%E5%AE%B6%E9%95%BF%E9%81%93%E6%AD%89%23",
+          "hot": 43224
         },
         {
           "rank": 13,
           "title": "马东 李飞你完了",
           "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E4%B8%9C+%E6%9D%8E%E9%A3%9E%E4%BD%A0%E5%AE%8C%E4%BA%86",
-          "hot": 48639
+          "hot": 42874
         },
         {
           "rank": 14,
-          "title": "环球足球奖",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%AF%E7%90%83%E8%B6%B3%E7%90%83%E5%A5%96",
-          "hot": 47562,
-          "tag": "新"
+          "title": "白小纯青稚跨年彩排0互动",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E8%B7%A8%E5%B9%B4%E5%BD%A9%E6%8E%920%E4%BA%92%E5%8A%A8%23",
+          "hot": 42854
         },
         {
           "rank": 15,
-          "title": "围堵女教师涉事学生停课家长道歉",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%9B%B4%E5%A0%B5%E5%A5%B3%E6%95%99%E5%B8%88%E6%B6%89%E4%BA%8B%E5%AD%A6%E7%94%9F%E5%81%9C%E8%AF%BE%E5%AE%B6%E9%95%BF%E9%81%93%E6%AD%89%23",
-          "hot": 46878
+          "title": "杨采钰难怪生产之后就立刻复出了",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E9%87%87%E9%92%B0%E9%9A%BE%E6%80%AA%E7%94%9F%E4%BA%A7%E4%B9%8B%E5%90%8E%E5%B0%B1%E7%AB%8B%E5%88%BB%E5%A4%8D%E5%87%BA%E4%BA%86%23",
+          "hot": 42748
         },
         {
           "rank": 16,
-          "title": "美外交人员必须立即撤离古巴",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%A4%96%E4%BA%A4%E4%BA%BA%E5%91%98%E5%BF%85%E9%A1%BB%E7%AB%8B%E5%8D%B3%E6%92%A4%E7%A6%BB%E5%8F%A4%E5%B7%B4%23",
-          "hot": 46799
+          "title": "炎亚纶纠正吴尊错字",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%82%8E%E4%BA%9A%E7%BA%B6%E7%BA%A0%E6%AD%A3%E5%90%B4%E5%B0%8A%E9%94%99%E5%AD%97%23",
+          "hot": 42685
         },
         {
           "rank": 17,
-          "title": "特朗普把台湾放进括号里",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E8%BF%9B%E6%8B%AC%E5%8F%B7%E9%87%8C%23",
-          "hot": 43501
+          "title": "古巴否认与美国进行任何谈判",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%90%A6%E8%AE%A4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E8%BF%9B%E8%A1%8C%E4%BB%BB%E4%BD%95%E8%B0%88%E5%88%A4%23",
+          "hot": 42670
         },
         {
           "rank": 18,
-          "title": "曝后会友期2原班人马",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F2%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC%23",
-          "hot": 40915,
-          "tag": "综艺"
+          "title": "特朗普把台湾放进括号里",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E8%BF%9B%E6%8B%AC%E5%8F%B7%E9%87%8C%23",
+          "hot": 42607
         },
         {
           "rank": 19,
-          "title": "炎亚纶纠正吴尊错字",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%82%8E%E4%BA%9A%E7%BA%B6%E7%BA%A0%E6%AD%A3%E5%90%B4%E5%B0%8A%E9%94%99%E5%AD%97%23",
-          "hot": 40892
+          "title": "粥饼伦自曝流量退潮后生意平淡",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%B2%A5%E9%A5%BC%E4%BC%A6%E8%87%AA%E6%9B%9D%E6%B5%81%E9%87%8F%E9%80%80%E6%BD%AE%E5%90%8E%E7%94%9F%E6%84%8F%E5%B9%B3%E6%B7%A1%23",
+          "hot": 42541,
+          "tag": "新"
         },
         {
           "rank": 20,
-          "title": "打假网红铁头以曝黑料威胁索要黄金",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%89%93%E5%81%87%E7%BD%91%E7%BA%A2%E9%93%81%E5%A4%B4%E4%BB%A5%E6%9B%9D%E9%BB%91%E6%96%99%E5%A8%81%E8%83%81%E7%B4%A2%E8%A6%81%E9%BB%84%E9%87%91%23",
-          "hot": 40878
+          "title": "傅园慧衣柜里全是同款衣服",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%82%85%E5%9B%AD%E6%85%A7%E8%A1%A3%E6%9F%9C%E9%87%8C%E5%85%A8%E6%98%AF%E5%90%8C%E6%AC%BE%E8%A1%A3%E6%9C%8D%23",
+          "hot": 42441
         }
       ]
     },
@@ -142,38 +141,38 @@
       "platform": "douyin",
       "name": "抖音",
       "ok": true,
-      "fetched_at": "2026-12-29T04:24:26.637840307+08:00",
-      "elapsed_ms": 1221,
+      "fetched_at": "2026-12-29T05:24:38.189366712+08:00",
+      "elapsed_ms": 2195,
       "items": [
         {
           "rank": 1,
-          "title": "古巴：将对美国予以军事回应",
-          "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%AF%B9%E7%BE%8E%E5%9B%BD%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94",
-          "hot": 11064765,
+          "title": "美国打击古巴",
+          "url": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
+          "hot": 11354562,
           "extra": {
-            "video_count": 3,
+            "video_count": 9,
             "discuss_video_count": 1,
-            "sentence_id": "2841419",
-            "event_time": 1798457891
+            "sentence_id": "2840673",
+            "event_time": 1798442108
           }
         },
         {
           "rank": 2,
-          "title": "详解美国对古巴动手的背后",
-          "url": "https://www.douyin.com/search/%E8%AF%A6%E8%A7%A3%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E7%9A%84%E8%83%8C%E5%90%8E",
-          "hot": 11057568,
+          "title": "古巴宣布与美国断交",
+          "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
+          "hot": 11069581,
           "extra": {
-            "video_count": 1,
+            "video_count": 5,
             "discuss_video_count": 1,
-            "sentence_id": "2841646",
-            "event_time": 1798466692
+            "sentence_id": "2841641",
+            "event_time": 1798466585
           }
         },
         {
           "rank": 3,
           "title": "中国制造进阶记",
           "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E8%BF%9B%E9%98%B6%E8%AE%B0",
-          "hot": 10994371,
+          "hot": 11052955,
           "extra": {
             "video_count": 1,
             "discuss_video_count": 1,
@@ -183,82 +182,82 @@
         },
         {
           "rank": 4,
-          "title": "古巴宣布与美国断交",
-          "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
-          "hot": 10901161,
+          "title": "古巴：将对美国予以军事回应",
+          "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%AF%B9%E7%BE%8E%E5%9B%BD%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94",
+          "hot": 10883518,
           "extra": {
-            "video_count": 5,
+            "event_time": 1798457891,
+            "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2841641",
-            "event_time": 1798466585
+            "sentence_id": "2841419"
           }
         },
         {
           "rank": 5,
-          "title": "美国打击古巴",
-          "url": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
-          "hot": 10339590,
+          "title": "详解美国对古巴动手的背后",
+          "url": "https://www.douyin.com/search/%E8%AF%A6%E8%A7%A3%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E7%9A%84%E8%83%8C%E5%90%8E",
+          "hot": 10276483,
           "extra": {
-            "video_count": 9,
+            "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2840673",
-            "event_time": 1798442108
+            "sentence_id": "2841646",
+            "event_time": 1798466692
           }
         },
         {
           "rank": 6,
-          "title": "晒晒我的年度妆容盘点",
-          "url": "https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A6%86%E5%AE%B9%E7%9B%98%E7%82%B9",
-          "hot": 10333244,
+          "title": "跨年夜跟着烟花环游世界",
+          "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%B7%9F%E7%9D%80%E7%83%9F%E8%8A%B1%E7%8E%AF%E6%B8%B8%E4%B8%96%E7%95%8C",
+          "hot": 10258553,
           "extra": {
-            "label": 5,
+            "sentence_id": "2841275",
+            "event_time": 1798454198,
+            "label": 3,
             "video_count": 3,
-            "discuss_video_count": 1,
-            "sentence_id": "2840982",
-            "event_time": 1798447723
+            "discuss_video_count": 1
           }
         },
         {
           "rank": 7,
-          "title": "古巴谴责美军袭击",
-          "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%86%9B%E8%A2%AD%E5%87%BB",
-          "hot": 9218107,
+          "title": "普京称与特朗普存在化学反应",
+          "url": "https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%A7%B0%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%AD%98%E5%9C%A8%E5%8C%96%E5%AD%A6%E5%8F%8D%E5%BA%94",
+          "hot": 9058305,
           "extra": {
-            "event_time": 1798450998,
-            "video_count": 4,
+            "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2841140"
+            "sentence_id": "2840525",
+            "event_time": 1798438716
           }
         },
         {
           "rank": 8,
-          "title": "普京称与特朗普存在化学反应",
-          "url": "https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%A7%B0%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%AD%98%E5%9C%A8%E5%8C%96%E5%AD%A6%E5%8F%8D%E5%BA%94",
-          "hot": 8914294,
+          "title": "古巴谴责美军袭击",
+          "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%86%9B%E8%A2%AD%E5%87%BB",
+          "hot": 8750157,
           "extra": {
-            "event_time": 1798438716,
-            "video_count": 7,
+            "video_count": 4,
             "discuss_video_count": 1,
-            "sentence_id": "2840525"
+            "sentence_id": "2841140",
+            "event_time": 1798450998
           }
         },
         {
           "rank": 9,
           "title": "47岁大叔把砍柴拍成武侠片",
           "url": "https://www.douyin.com/search/47%E5%B2%81%E5%A4%A7%E5%8F%94%E6%8A%8A%E7%A0%8D%E6%9F%B4%E6%8B%8D%E6%88%90%E6%AD%A6%E4%BE%A0%E7%89%87",
-          "hot": 8434398,
+          "hot": 8578666,
           "extra": {
+            "video_count": 3,
             "discuss_video_count": 1,
             "sentence_id": "2841425",
-            "event_time": 1798458085,
-            "video_count": 3
+            "event_time": 1798458085
           }
         },
         {
           "rank": 10,
           "title": "2027好运我来接",
           "url": "https://www.douyin.com/search/2027%E5%A5%BD%E8%BF%90%E6%88%91%E6%9D%A5%E6%8E%A5",
-          "hot": 8429554,
+          "hot": 8450821,
           "extra": {
             "label": 9,
             "video_count": 10,
@@ -271,7 +270,7 @@
           "rank": 11,
           "title": "铁头敲诈勒索案二审维持原判",
           "url": "https://www.douyin.com/search/%E9%93%81%E5%A4%B4%E6%95%B2%E8%AF%88%E5%8B%92%E7%B4%A2%E6%A1%88%E4%BA%8C%E5%AE%A1%E7%BB%B4%E6%8C%81%E5%8E%9F%E5%88%A4",
-          "hot": 8402908,
+          "hot": 8396539,
           "extra": {
             "video_count": 5,
             "discuss_video_count": 1,
@@ -283,44 +282,32 @@
           "rank": 12,
           "title": "美顺与长生的爱都在细节里",
           "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E7%9A%84%E7%88%B1%E9%83%BD%E5%9C%A8%E7%BB%86%E8%8A%82%E9%87%8C",
-          "hot": 7789260,
+          "hot": 7771424,
           "extra": {
+            "event_time": 1798441255,
             "label": 5,
             "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2840625",
-            "event_time": 1798441255
+            "sentence_id": "2840625"
           }
         },
         {
           "rank": 13,
           "title": "中方：强烈谴责美国打击古巴",
           "url": "https://www.douyin.com/search/%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
-          "hot": 7772623,
+          "hot": 7753783,
           "extra": {
+            "event_time": 1798455863,
             "video_count": 5,
             "discuss_video_count": 1,
-            "sentence_id": "2841335",
-            "event_time": 1798455863
+            "sentence_id": "2841335"
           }
         },
         {
           "rank": 14,
-          "title": "跨年夜跟着烟花环游世界",
-          "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%B7%9F%E7%9D%80%E7%83%9F%E8%8A%B1%E7%8E%AF%E6%B8%B8%E4%B8%96%E7%95%8C",
-          "hot": 7746925,
-          "extra": {
-            "video_count": 3,
-            "discuss_video_count": 1,
-            "sentence_id": "2841275",
-            "event_time": 1798454198
-          }
-        },
-        {
-          "rank": 15,
           "title": "一口烟火味总结这一年",
           "url": "https://www.douyin.com/search/%E4%B8%80%E5%8F%A3%E7%83%9F%E7%81%AB%E5%91%B3%E6%80%BB%E7%BB%93%E8%BF%99%E4%B8%80%E5%B9%B4",
-          "hot": 7746336,
+          "hot": 7752683,
           "extra": {
             "label": 5,
             "video_count": 3,
@@ -330,68 +317,81 @@
           }
         },
         {
-          "rank": 16,
-          "title": "跨年专属美味请趁热签收",
-          "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E4%B8%93%E5%B1%9E%E7%BE%8E%E5%91%B3%E8%AF%B7%E8%B6%81%E7%83%AD%E7%AD%BE%E6%94%B6",
-          "hot": 7745489,
+          "rank": 15,
+          "title": "晒晒我的年度妆容盘点",
+          "url": "https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A6%86%E5%AE%B9%E7%9B%98%E7%82%B9",
+          "hot": 7750795,
           "extra": {
             "label": 5,
             "video_count": 3,
             "discuss_video_count": 1,
+            "sentence_id": "2840982",
+            "event_time": 1798447723
+          }
+        },
+        {
+          "rank": 16,
+          "title": "跨年专属美味请趁热签收",
+          "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E4%B8%93%E5%B1%9E%E7%BE%8E%E5%91%B3%E8%AF%B7%E8%B6%81%E7%83%AD%E7%AD%BE%E6%94%B6",
+          "hot": 7745624,
+          "extra": {
             "sentence_id": "2840892",
-            "event_time": 1798446328
+            "event_time": 1798446328,
+            "label": 5,
+            "video_count": 3,
+            "discuss_video_count": 1
           }
         },
         {
           "rank": 17,
-          "title": "和热梗小人一起喜羊羊",
-          "url": "https://www.douyin.com/search/%E5%92%8C%E7%83%AD%E6%A2%97%E5%B0%8F%E4%BA%BA%E4%B8%80%E8%B5%B7%E5%96%9C%E7%BE%8A%E7%BE%8A",
-          "hot": 7737040,
+          "title": "这就是我的日心说",
+          "url": "https://www.douyin.com/search/%E8%BF%99%E5%B0%B1%E6%98%AF%E6%88%91%E7%9A%84%E6%97%A5%E5%BF%83%E8%AF%B4",
+          "hot": 7741681,
           "extra": {
+            "label": 9,
             "video_count": 10,
             "discuss_video_count": 1,
-            "sentence_id": "2841336",
-            "event_time": 1798455982,
-            "label": 8
+            "sentence_id": "2840157",
+            "event_time": 1798430719
           }
         },
         {
           "rank": 18,
-          "title": "自制鬼灭之刃无限城篇终章决战",
-          "url": "https://www.douyin.com/search/%E8%87%AA%E5%88%B6%E9%AC%BC%E7%81%AD%E4%B9%8B%E5%88%83%E6%97%A0%E9%99%90%E5%9F%8E%E7%AF%87%E7%BB%88%E7%AB%A0%E5%86%B3%E6%88%98",
-          "hot": 7735323,
+          "title": "和热梗小人一起喜羊羊",
+          "url": "https://www.douyin.com/search/%E5%92%8C%E7%83%AD%E6%A2%97%E5%B0%8F%E4%BA%BA%E4%B8%80%E8%B5%B7%E5%96%9C%E7%BE%8A%E7%BE%8A",
+          "hot": 7732716,
           "extra": {
-            "label": 3,
-            "video_count": 3,
-            "discuss_video_count": 1,
-            "sentence_id": "2841092",
-            "event_time": 1798449762
+            "sentence_id": "2841336",
+            "event_time": 1798455982,
+            "label": 8,
+            "video_count": 10,
+            "discuss_video_count": 1
           }
         },
         {
           "rank": 19,
-          "title": "美顺与长生抖音直播",
-          "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E6%8A%96%E9%9F%B3%E7%9B%B4%E6%92%AD",
-          "hot": 7728633,
+          "title": "自制鬼灭之刃无限城篇终章决战",
+          "url": "https://www.douyin.com/search/%E8%87%AA%E5%88%B6%E9%AC%BC%E7%81%AD%E4%B9%8B%E5%88%83%E6%97%A0%E9%99%90%E5%9F%8E%E7%AF%87%E7%BB%88%E7%AB%A0%E5%86%B3%E6%88%98",
+          "hot": 7727236,
           "extra": {
-            "discuss_video_count": 1,
-            "sentence_id": "2840909",
-            "event_time": 1798446541,
-            "label": 5,
-            "video_count": 3
+            "sentence_id": "2841092",
+            "event_time": 1798449762,
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1
           }
         },
         {
           "rank": 20,
           "title": "下周的事我们明年再聊",
           "url": "https://www.douyin.com/search/%E4%B8%8B%E5%91%A8%E7%9A%84%E4%BA%8B%E6%88%91%E4%BB%AC%E6%98%8E%E5%B9%B4%E5%86%8D%E8%81%8A",
-          "hot": 7722834,
+          "hot": 7723887,
           "extra": {
+            "label": 9,
+            "video_count": 10,
             "discuss_video_count": 1,
             "sentence_id": "2841528",
-            "event_time": 1798462068,
-            "label": 9,
-            "video_count": 10
+            "event_time": 1798462068
           }
         }
       ]
@@ -400,8 +400,8 @@
       "platform": "xiaohongshu",
       "name": "小红书",
       "ok": true,
-      "fetched_at": "2026-12-29T04:24:26.010733157+08:00",
-      "elapsed_ms": 594,
+      "fetched_at": "2026-12-29T05:24:36.299980289+08:00",
+      "elapsed_ms": 305,
       "items": [
         {
           "rank": 1,
