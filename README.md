@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-28 09:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-28 10:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -33,11 +33,11 @@
 3. [山东魏桥2026乒超男团夺冠](https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E9%AD%8F%E6%A1%A52026%E4%B9%92%E8%B6%85%E7%94%B7%E5%9B%A2%E5%A4%BA%E5%86%A0) — 1169.8万
 4. [我国AI词元调用量半年再翻倍](https://www.douyin.com/search/%E6%88%91%E5%9B%BDAI%E8%AF%8D%E5%85%83%E8%B0%83%E7%94%A8%E9%87%8F%E5%8D%8A%E5%B9%B4%E5%86%8D%E7%BF%BB%E5%80%8D) — 1162.3万
 5. [江西省委原常委任珠峰被查](https://www.douyin.com/search/%E6%B1%9F%E8%A5%BF%E7%9C%81%E5%A7%94%E5%8E%9F%E5%B8%B8%E5%A7%94%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5) — 1157.4万
-6. [拉什福德破门助曼联全取三分](https://www.douyin.com/search/%E6%8B%89%E4%BB%80%E7%A6%8F%E5%BE%B7%E7%A0%B4%E9%97%A8%E5%8A%A9%E6%9B%BC%E8%81%94%E5%85%A8%E5%8F%96%E4%B8%89%E5%88%86) — 1138.5万
-7. [交换一个被真心打动的时刻](https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E4%B8%80%E4%B8%AA%E8%A2%AB%E7%9C%9F%E5%BF%83%E6%89%93%E5%8A%A8%E7%9A%84%E6%97%B6%E5%88%BB) — 1110.2万
-8. [和平精英刺激杯决赛](https://www.douyin.com/search/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%88%BA%E6%BF%80%E6%9D%AF%E5%86%B3%E8%B5%9B) — 1078.4万
-9. [弗拉格41分率独行侠逆转太阳](https://www.douyin.com/search/%E5%BC%97%E6%8B%89%E6%A0%BC41%E5%88%86%E7%8E%87%E7%8B%AC%E8%A1%8C%E4%BE%A0%E9%80%86%E8%BD%AC%E5%A4%AA%E9%98%B3) — 1042.8万
-10. [青稚获刺激杯FMVP](https://www.douyin.com/search/%E9%9D%92%E7%A8%9A%E8%8E%B7%E5%88%BA%E6%BF%80%E6%9D%AFFMVP) — 946.8万
+6. [三个关键字看中国之“进”](https://www.douyin.com/search/%E4%B8%89%E4%B8%AA%E5%85%B3%E9%94%AE%E5%AD%97%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%B9%8B%E2%80%9C%E8%BF%9B%E2%80%9D) — 1141万
+7. [交换一个被真心打动的时刻](https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E4%B8%80%E4%B8%AA%E8%A2%AB%E7%9C%9F%E5%BF%83%E6%89%93%E5%8A%A8%E7%9A%84%E6%97%B6%E5%88%BB) — 1138.9万
+8. [拉什福德破门助曼联全取三分](https://www.douyin.com/search/%E6%8B%89%E4%BB%80%E7%A6%8F%E5%BE%B7%E7%A0%B4%E9%97%A8%E5%8A%A9%E6%9B%BC%E8%81%94%E5%85%A8%E5%8F%96%E4%B8%89%E5%88%86) — 1138.5万
+9. [和平精英刺激杯决赛](https://www.douyin.com/search/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%88%BA%E6%BF%80%E6%9D%AF%E5%86%B3%E8%B5%9B) — 1078.4万
+10. [弗拉格41分率独行侠逆转太阳](https://www.douyin.com/search/%E5%BC%97%E6%8B%89%E6%A0%BC41%E5%88%86%E7%8E%87%E7%8B%AC%E8%A1%8C%E4%BE%A0%E9%80%86%E8%BD%AC%E5%A4%AA%E9%98%B3) — 1042.8万
 
 ### 小红书
 
