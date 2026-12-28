@@ -11,11 +11,11 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-28 13:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-28 14:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [女教师遭多名男生围堵画面曝光](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E6%95%99%E5%B8%88%E9%81%AD%E5%A4%9A%E5%90%8D%E7%94%B7%E7%94%9F%E5%9B%B4%E5%A0%B5%E7%94%BB%E9%9D%A2%E6%9B%9D%E5%85%89%23) — 315.5万 · 新
+1. [女教师遭多名男生围堵画面曝光](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E6%95%99%E5%B8%88%E9%81%AD%E5%A4%9A%E5%90%8D%E7%94%B7%E7%94%9F%E5%9B%B4%E5%A0%B5%E7%94%BB%E9%9D%A2%E6%9B%9D%E5%85%89%23) — 515.7万 · 新
 2. [特朗普拒签芯片管制法案](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%23) — 176.2万 · 新
 3. [男子为讨吉利在新房放烟花女儿气炸](https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E4%B8%BA%E8%AE%A8%E5%90%89%E5%88%A9%E5%9C%A8%E6%96%B0%E6%88%BF%E6%94%BE%E7%83%9F%E8%8A%B1%E5%A5%B3%E5%84%BF%E6%B0%94%E7%82%B8%23) — 169.1万 · 新
 4. [王者喜羊羊联动原班人马](https://s.weibo.com/weibo?q=%E7%8E%8B%E8%80%85%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%81%94%E5%8A%A8%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC) — 152.5万 · 新
@@ -23,8 +23,8 @@
 6. [冬季户外运动释放文旅消费新活力](https://s.weibo.com/weibo?q=%23%E5%86%AC%E5%AD%A3%E6%88%B7%E5%A4%96%E8%BF%90%E5%8A%A8%E9%87%8A%E6%94%BE%E6%96%87%E6%97%85%E6%B6%88%E8%B4%B9%E6%96%B0%E6%B4%BB%E5%8A%9B%23) — 142.5万 · 新
 7. [陕西34岁高中教师坠亡](https://s.weibo.com/weibo?q=%23%E9%99%95%E8%A5%BF34%E5%B2%81%E9%AB%98%E4%B8%AD%E6%95%99%E5%B8%88%E5%9D%A0%E4%BA%A1%23) — 137.6万 · 新
 8. [DeepSeek研究员自曝将失业](https://s.weibo.com/weibo?q=DeepSeek%E7%A0%94%E7%A9%B6%E5%91%98%E8%87%AA%E6%9B%9D%E5%B0%86%E5%A4%B1%E4%B8%9A) — 132.3万 · 新
-9. [诚C发文](https://s.weibo.com/weibo?q=%23%E8%AF%9AC%E5%8F%91%E6%96%87%23) — 111.6万
-10. [中国空间站有位在轨两年的老员工](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E6%9C%89%E4%BD%8D%E5%9C%A8%E8%BD%A8%E4%B8%A4%E5%B9%B4%E7%9A%84%E8%80%81%E5%91%98%E5%B7%A5%23) — 105.9万
+9. [34岁教师坠亡高中曾涉生命健康纠纷](https://s.weibo.com/weibo?q=%2334%E5%B2%81%E6%95%99%E5%B8%88%E5%9D%A0%E4%BA%A1%E9%AB%98%E4%B8%AD%E6%9B%BE%E6%B6%89%E7%94%9F%E5%91%BD%E5%81%A5%E5%BA%B7%E7%BA%A0%E7%BA%B7%23) — 128万 · 热
+10. [诚C发文](https://s.weibo.com/weibo?q=%23%E8%AF%9AC%E5%8F%91%E6%96%87%23) — 111.6万
 
 ### 抖音
 
