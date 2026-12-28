@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-28",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-28T17:24:24.772147417+08:00",
+  "updated_at": "2026-12-28T18:24:21.817743592+08:00",
   "boards": [
     {
       "platform": "weibo",
@@ -55,8 +55,8 @@
           "tag": "新",
           "best_rank": 1,
           "first_seen": "2026-12-28T15:24:21.993094812+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 4
         },
         {
           "title": "特朗普拒签芯片管制法案",
@@ -115,8 +115,8 @@
           "tag": "新",
           "best_rank": 2,
           "first_seen": "2026-12-28T15:24:21.993094812+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 4
         },
         {
           "title": "陕西34岁高中教师坠亡",
@@ -213,8 +213,8 @@
           "tag": "新",
           "best_rank": 3,
           "first_seen": "2026-12-28T15:24:21.993094812+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 4
         },
         {
           "title": "千万别穿珊瑚绒睡衣做饭了",
@@ -390,8 +390,8 @@
           "tag": "新",
           "best_rank": 11,
           "first_seen": "2026-12-28T12:24:23.589305812+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 6
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 7
         },
         {
           "title": "羊了个羊成被执行人",
@@ -548,8 +548,8 @@
           "tag": "新",
           "best_rank": 4,
           "first_seen": "2026-12-28T16:24:22.477651327+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 3
         },
         {
           "title": "大疆竞业纠纷取证手段被认定正当",
@@ -646,8 +646,8 @@
           "tag": "新",
           "best_rank": 5,
           "first_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 2
         },
         {
           "title": "紫色大丽花价值观",
@@ -696,8 +696,8 @@
           "tag": "新",
           "best_rank": 11,
           "first_seen": "2026-12-28T15:24:21.993094812+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 4
         },
         {
           "title": "王楚然18岁对比28岁",
@@ -749,6 +749,55 @@
           "appearances": 1
         },
         {
+          "title": "遭霸凌的女教师需要的到底是什么",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%81%AD%E9%9C%B8%E5%87%8C%E7%9A%84%E5%A5%B3%E6%95%99%E5%B8%88%E9%9C%80%E8%A6%81%E7%9A%84%E5%88%B0%E5%BA%95%E6%98%AF%E4%BB%80%E4%B9%88%23",
+          "hot": 345732,
+          "tag": "新",
+          "best_rank": 5,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "鲁比奥就美国袭击古巴发声",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%B2%81%E6%AF%94%E5%A5%A5%E5%B0%B1%E7%BE%8E%E5%9B%BD%E8%A2%AD%E5%87%BB%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%A3%B0%23",
+          "hot": 345574,
+          "tag": "新",
+          "best_rank": 6,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "米村拌饭涉罚站员工门店被差评",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E6%9D%91%E6%8B%8C%E9%A5%AD%E6%B6%89%E7%BD%9A%E7%AB%99%E5%91%98%E5%B7%A5%E9%97%A8%E5%BA%97%E8%A2%AB%E5%B7%AE%E8%AF%84%23",
+          "hot": 344075,
+          "best_rank": 7,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "美顺与长生",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F",
+          "hot": 340634,
+          "tag": "沸",
+          "best_rank": 8,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "郑合惠子回应被任宥纶说狡猾",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E5%9B%9E%E5%BA%94%E8%A2%AB%E4%BB%BB%E5%AE%A5%E7%BA%B6%E8%AF%B4%E7%8B%A1%E7%8C%BE%23",
+          "hot": 325238,
+          "tag": "新",
+          "best_rank": 10,
+          "first_seen": "2026-12-28T17:24:23.487324052+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 2
+        },
+        {
           "title": "文王被指辱女",
           "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E7%8E%8B%E8%A2%AB%E6%8C%87%E8%BE%B1%E5%A5%B3%23",
           "hot": 321344,
@@ -778,6 +827,16 @@
           "appearances": 1
         },
         {
+          "title": "文王美颜掉了",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E7%8E%8B%E7%BE%8E%E9%A2%9C%E6%8E%89%E4%BA%86%23",
+          "hot": 311689,
+          "tag": "新",
+          "best_rank": 11,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
           "title": "警方通报漫展伤人事件",
           "url": "https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E6%BC%AB%E5%B1%95%E4%BC%A4%E4%BA%BA%E4%BA%8B%E4%BB%B6%23",
           "hot": 310287,
@@ -804,6 +863,26 @@
           "best_rank": 9,
           "first_seen": "2026-12-28T10:24:33.469185695+08:00",
           "last_seen": "2026-12-28T10:24:33.469185695+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "刘浩存被提问哭了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E8%A2%AB%E6%8F%90%E9%97%AE%E5%93%AD%E4%BA%86%23",
+          "hot": 295874,
+          "tag": "新",
+          "best_rank": 13,
+          "first_seen": "2026-12-28T17:24:23.487324052+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "古巴哈瓦那港军事设施遭袭后现场",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%93%88%E7%93%A6%E9%82%A3%E6%B8%AF%E5%86%9B%E4%BA%8B%E8%AE%BE%E6%96%BD%E9%81%AD%E8%A2%AD%E5%90%8E%E7%8E%B0%E5%9C%BA%23",
+          "hot": 293821,
+          "tag": "新",
+          "best_rank": 14,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
           "appearances": 1
         },
         {
@@ -887,6 +966,16 @@
           "appearances": 1
         },
         {
+          "title": "井柏然嘴角都要压不住了",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%95%E6%9F%8F%E7%84%B6%E5%98%B4%E8%A7%92%E9%83%BD%E8%A6%81%E5%8E%8B%E4%B8%8D%E4%BD%8F%E4%BA%86%23",
+          "hot": 277897,
+          "tag": "新",
+          "best_rank": 15,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
           "title": "井柏然韩国人气",
           "url": "https://s.weibo.com/weibo?q=%23%E4%BA%95%E6%9F%8F%E7%84%B6%E9%9F%A9%E5%9B%BD%E4%BA%BA%E6%B0%94%23",
           "hot": 277187,
@@ -956,6 +1045,16 @@
           "appearances": 1
         },
         {
+          "title": "不打HPV疫苗不让入团",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8D%E6%89%93HPV%E7%96%AB%E8%8B%97%E4%B8%8D%E8%AE%A9%E5%85%A5%E5%9B%A2",
+          "hot": 261034,
+          "tag": "新",
+          "best_rank": 16,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
           "title": "网传上海陆家嘴外卖被管制",
           "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E4%BC%A0%E4%B8%8A%E6%B5%B7%E9%99%86%E5%AE%B6%E5%98%B4%E5%A4%96%E5%8D%96%E8%A2%AB%E7%AE%A1%E5%88%B6",
           "hot": 260988,
@@ -986,6 +1085,16 @@
           "appearances": 1
         },
         {
+          "title": "微博之夜白小纯断层领先青稚",
+          "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E4%B9%8B%E5%A4%9C%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%96%AD%E5%B1%82%E9%A2%86%E5%85%88%E9%9D%92%E7%A8%9A",
+          "hot": 258664,
+          "tag": "新",
+          "best_rank": 17,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
           "title": "紫色大丽花辛丽花被骗后搞事业",
           "url": "https://s.weibo.com/weibo?q=%23%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1%E8%BE%9B%E4%B8%BD%E8%8A%B1%E8%A2%AB%E9%AA%97%E5%90%8E%E6%90%9E%E4%BA%8B%E4%B8%9A%23",
           "hot": 257461,
@@ -1005,13 +1114,13 @@
           "appearances": 2
         },
         {
-          "title": "刘浩存被提问哭了",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E8%A2%AB%E6%8F%90%E9%97%AE%E5%93%AD%E4%BA%86%23",
-          "hot": 246005,
+          "title": "古巴副外长发声",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%89%AF%E5%A4%96%E9%95%BF%E5%8F%91%E5%A3%B0%23",
+          "hot": 245387,
           "tag": "新",
-          "best_rank": 15,
-          "first_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
+          "best_rank": 19,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
           "appearances": 1
         },
         {
@@ -1024,13 +1133,12 @@
           "appearances": 1
         },
         {
-          "title": "郑合惠子回应被任宥纶说狡猾",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E5%9B%9E%E5%BA%94%E8%A2%AB%E4%BB%BB%E5%AE%A5%E7%BA%B6%E8%AF%B4%E7%8B%A1%E7%8C%BE%23",
-          "hot": 195736,
-          "tag": "新",
-          "best_rank": 19,
-          "first_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
+          "title": "DeepSeek工程师称要转业",
+          "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%A7%B0%E8%A6%81%E8%BD%AC%E4%B8%9A",
+          "hot": 236072,
+          "best_rank": 20,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
           "appearances": 1
         },
         {
@@ -1177,8 +1285,8 @@
           "hot": 12234423,
           "best_rank": 1,
           "first_seen": "2026-12-28T16:24:22.477651327+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 3
         },
         {
           "title": "一口烟火味总结这一年",
@@ -1186,8 +1294,8 @@
           "hot": 12104030,
           "best_rank": 2,
           "first_seen": "2026-12-28T16:24:22.477651327+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 3
         },
         {
           "title": "特朗普称已对古巴发动精确打击",
@@ -1231,8 +1339,8 @@
           "hot": 11806813,
           "best_rank": 3,
           "first_seen": "2026-12-28T16:24:22.477651327+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 3
         },
         {
           "title": "三个关键字看中国之“进”",
@@ -1251,6 +1359,15 @@
           "first_seen": "2026-12-28T13:24:18.803389979+08:00",
           "last_seen": "2026-12-28T17:24:23.487324052+08:00",
           "appearances": 5
+        },
+        {
+          "title": "哈瓦那清晨宁静未拉响防空警报",
+          "url": "https://www.douyin.com/search/%E5%93%88%E7%93%A6%E9%82%A3%E6%B8%85%E6%99%A8%E5%AE%81%E9%9D%99%E6%9C%AA%E6%8B%89%E5%93%8D%E9%98%B2%E7%A9%BA%E8%AD%A6%E6%8A%A5",
+          "hot": 11744098,
+          "best_rank": 2,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
         },
         {
           "title": "山东魏桥2026乒超男团夺冠",
@@ -1298,6 +1415,15 @@
           "appearances": 8
         },
         {
+          "title": "美国为何挑古巴下手",
+          "url": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%8C%91%E5%8F%A4%E5%B7%B4%E4%B8%8B%E6%89%8B",
+          "hot": 10846530,
+          "best_rank": 4,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
           "title": "和平精英刺激杯决赛",
           "url": "https://www.douyin.com/search/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%88%BA%E6%BF%80%E6%9D%AF%E5%86%B3%E8%B5%9B",
           "hot": 10784353,
@@ -1312,8 +1438,8 @@
           "hot": 10713330,
           "best_rank": 4,
           "first_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 2
         },
         {
           "title": "萨伊契奇赢得塞尔维亚总统选举",
@@ -1348,8 +1474,17 @@
           "hot": 10249082,
           "best_rank": 5,
           "first_seen": "2026-12-28T16:24:22.477651327+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 3
+        },
+        {
+          "title": "2026年度问答",
+          "url": "https://www.douyin.com/search/2026%E5%B9%B4%E5%BA%A6%E9%97%AE%E7%AD%94",
+          "hot": 10079131,
+          "best_rank": 5,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
         },
         {
           "title": "青稚获刺激杯FMVP",
@@ -1357,8 +1492,8 @@
           "hot": 9467973,
           "best_rank": 8,
           "first_seen": "2026-12-28T08:24:26.995904955+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 10
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 11
         },
         {
           "title": "火影阳之力鸣人图标CG首曝",
@@ -1564,8 +1699,8 @@
           "hot": 8695165,
           "best_rank": 8,
           "first_seen": "2026-12-28T15:24:21.993094812+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 4
         },
         {
           "title": "又被武家坡硬控了",
@@ -1622,6 +1757,15 @@
           "appearances": 5
         },
         {
+          "title": "美国对古巴打击由F35战机执行",
+          "url": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%89%93%E5%87%BB%E7%94%B1F35%E6%88%98%E6%9C%BA%E6%89%A7%E8%A1%8C",
+          "hot": 8242967,
+          "best_rank": 8,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
           "title": "我就这样萌萌地迎接2027",
           "url": "https://www.douyin.com/search/%E6%88%91%E5%B0%B1%E8%BF%99%E6%A0%B7%E8%90%8C%E8%90%8C%E5%9C%B0%E8%BF%8E%E6%8E%A52027",
           "hot": 8200220,
@@ -1645,8 +1789,8 @@
           "hot": 8032163,
           "best_rank": 19,
           "first_seen": "2026-12-28T12:24:23.589305812+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 6
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 7
         },
         {
           "title": "原来被爱着的人才敢重新出发",
@@ -1667,6 +1811,15 @@
           "appearances": 1
         },
         {
+          "title": "记者现场直击古巴局势",
+          "url": "https://www.douyin.com/search/%E8%AE%B0%E8%80%85%E7%8E%B0%E5%9C%BA%E7%9B%B4%E5%87%BB%E5%8F%A4%E5%B7%B4%E5%B1%80%E5%8A%BF",
+          "hot": 7775579,
+          "best_rank": 9,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 1
+        },
+        {
           "title": "蚊子单杀显卡是什么梗",
           "url": "https://www.douyin.com/search/%E8%9A%8A%E5%AD%90%E5%8D%95%E6%9D%80%E6%98%BE%E5%8D%A1%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97",
           "hot": 7774279,
@@ -1681,8 +1834,8 @@
           "hot": 7743978,
           "best_rank": 13,
           "first_seen": "2026-12-28T16:24:22.477651327+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 3
         },
         {
           "title": "美顺与长生的爱都在细节里",
@@ -1690,8 +1843,8 @@
           "hot": 7729338,
           "best_rank": 12,
           "first_seen": "2026-12-28T16:24:22.477651327+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 3
         },
         {
           "title": "这就是我的日心说",
@@ -1699,8 +1852,8 @@
           "hot": 7713002,
           "best_rank": 16,
           "first_seen": "2026-12-28T16:24:22.477651327+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 3
         },
         {
           "title": "晒出你写的年终总结",
@@ -1708,7 +1861,16 @@
           "hot": 7707528,
           "best_rank": 15,
           "first_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "张杰跨年演唱会抖音直播官宣",
+          "url": "https://www.douyin.com/search/%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E6%8A%96%E9%9F%B3%E7%9B%B4%E6%92%AD%E5%AE%98%E5%AE%A3",
+          "hot": 7705169,
+          "best_rank": 14,
+          "first_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
           "appearances": 1
         },
         {
@@ -1717,17 +1879,17 @@
           "hot": 7700000,
           "best_rank": 16,
           "first_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 2
         },
         {
           "title": "煎蛋才是真正的听力考试",
           "url": "https://www.douyin.com/search/%E7%85%8E%E8%9B%8B%E6%89%8D%E6%98%AF%E7%9C%9F%E6%AD%A3%E7%9A%84%E5%90%AC%E5%8A%9B%E8%80%83%E8%AF%95",
-          "hot": 7688907,
-          "best_rank": 19,
+          "hot": 7695744,
+          "best_rank": 17,
           "first_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "last_seen": "2026-12-28T17:24:23.487324052+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-28T18:24:20.171769992+08:00",
+          "appearances": 2
         }
       ]
     },
