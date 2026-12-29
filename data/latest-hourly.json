@@ -1,148 +1,148 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T16:00:28.391802036+08:00",
+  "generated_at": "2026-12-29T17:24:16.407390297+08:00",
   "timezone": "Asia/Shanghai",
   "boards": [
     {
       "platform": "weibo",
       "name": "微博",
       "ok": true,
-      "fetched_at": "2026-12-29T16:00:29.564887387+08:00",
-      "elapsed_ms": 1173,
+      "fetched_at": "2026-12-29T17:24:17.653013288+08:00",
+      "elapsed_ms": 1245,
       "items": [
         {
           "rank": 1,
-          "title": "鸿茅药酒案当事人谭秦东医生去世",
-          "url": "https://s.weibo.com/weibo?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E6%A1%88%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%E5%8E%BB%E4%B8%96",
-          "hot": 3403664,
+          "title": "警方回应网传南大碎尸案告破",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BD%91%E4%BC%A0%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E5%91%8A%E7%A0%B4%23",
+          "hot": 3852632,
           "tag": "新"
         },
         {
           "rank": 2,
           "title": "2027春晚分会场发布",
           "url": "https://s.weibo.com/weibo?q=%232027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%8F%91%E5%B8%83%23",
-          "hot": 1274424,
-          "tag": "新"
+          "hot": 1194888,
+          "tag": "热"
         },
         {
           "rank": 3,
           "title": "多措并举做实民生保障",
           "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E6%8E%AA%E5%B9%B6%E4%B8%BE%E5%81%9A%E5%AE%9E%E6%B0%91%E7%94%9F%E4%BF%9D%E9%9A%9C%23",
-          "hot": 896264,
-          "tag": "新"
+          "hot": 919412
         },
         {
           "rank": 4,
-          "title": "DeepSeek崩了",
-          "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%B4%A9%E4%BA%86",
-          "hot": 456457,
+          "title": "南大碎尸案代理律师发声",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E4%BB%A3%E7%90%86%E5%BE%8B%E5%B8%88%E5%8F%91%E5%A3%B0%23",
+          "hot": 612976,
           "tag": "新"
         },
         {
           "rank": 5,
-          "title": "李飞扫脸权限冻结",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%A3%9E%E6%89%AB%E8%84%B8%E6%9D%83%E9%99%90%E5%86%BB%E7%BB%93%23",
-          "hot": 426192,
-          "tag": "综艺"
+          "title": "鸿茅药酒事件后谭秦东找工作碰壁",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%BA%8B%E4%BB%B6%E5%90%8E%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%89%BE%E5%B7%A5%E4%BD%9C%E7%A2%B0%E5%A3%81%23",
+          "hot": 518254,
+          "tag": "新"
         },
         {
           "rank": 6,
-          "title": "现在就出发",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
-          "hot": 416415,
-          "tag": "综艺"
+          "title": "白小纯听到青稚名字巨反应",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%90%AC%E5%88%B0%E9%9D%92%E7%A8%9A%E5%90%8D%E5%AD%97%E5%B7%A8%E5%8F%8D%E5%BA%94%23",
+          "hot": 515459,
+          "tag": "新"
         },
         {
           "rank": 7,
-          "title": "谭秦东因突发心脏骤停去世",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%9B%A0%E7%AA%81%E5%8F%91%E5%BF%83%E8%84%8F%E9%AA%A4%E5%81%9C%E5%8E%BB%E4%B8%96%23",
-          "hot": 401812,
+          "title": "东方卫视调侃肖战",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B0%83%E4%BE%83%E8%82%96%E6%88%98%23",
+          "hot": 514543,
           "tag": "新"
         },
         {
           "rank": 8,
-          "title": "米村拌饭情况说明",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E6%9D%91%E6%8B%8C%E9%A5%AD%E6%83%85%E5%86%B5%E8%AF%B4%E6%98%8E%23",
-          "hot": 297906
+          "title": "DeepSeek崩了",
+          "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%B4%A9%E4%BA%86",
+          "hot": 510016
         },
         {
           "rank": 9,
-          "title": "部分地区结婚发钱对女方年龄限制",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1%E5%AF%B9%E5%A5%B3%E6%96%B9%E5%B9%B4%E9%BE%84%E9%99%90%E5%88%B6%23",
-          "hot": 297343
-        },
-        {
-          "rank": 10,
-          "title": "摩尔线程创始人称中美AI算力1比7",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E5%88%9B%E5%A7%8B%E4%BA%BA%E7%A7%B0%E4%B8%AD%E7%BE%8EAI%E7%AE%97%E5%8A%9B1%E6%AF%947%23",
-          "hot": 296915,
+          "title": "谭秦东曾存钱排队等换肾",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%9B%BE%E5%AD%98%E9%92%B1%E6%8E%92%E9%98%9F%E7%AD%89%E6%8D%A2%E8%82%BE%23",
+          "hot": 506893,
           "tag": "新"
         },
         {
+          "rank": 10,
+          "title": "一图看懂美国为何打击古巴",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%9B%BE%E7%9C%8B%E6%87%82%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23",
+          "hot": 502359
+        },
+        {
           "rank": 11,
-          "title": "南大碎尸案",
-          "url": "https://s.weibo.com/weibo?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
-          "hot": 296698,
+          "title": "青稚上场白小纯换下",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%8A%E5%9C%BA%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%8D%A2%E4%B8%8B%23",
+          "hot": 499082,
           "tag": "新"
         },
         {
           "rank": 12,
-          "title": "高鑫家庭条件真的尔豪本豪",
-          "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E9%91%AB%E5%AE%B6%E5%BA%AD%E6%9D%A1%E4%BB%B6%E7%9C%9F%E7%9A%84%E5%B0%94%E8%B1%AA%E6%9C%AC%E8%B1%AA",
-          "hot": 295707,
-          "tag": "热"
+          "title": "南大碎尸案",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
+          "hot": 13288741,
+          "tag": "爆"
         },
         {
           "rank": 13,
-          "title": "周柏豪",
-          "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%9F%8F%E8%B1%AA",
-          "hot": 295425
-        },
-        {
-          "rank": 14,
-          "title": "张馨予自曝患松子口综合症",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%A6%A8%E4%BA%88%E8%87%AA%E6%9B%9D%E6%82%A3%E6%9D%BE%E5%AD%90%E5%8F%A3%E7%BB%BC%E5%90%88%E7%97%87%23",
-          "hot": 294310,
-          "tag": "热"
-        },
-        {
-          "rank": 15,
-          "title": "孙怡 吴宜泽",
-          "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E6%80%A1+%E5%90%B4%E5%AE%9C%E6%B3%BD",
-          "hot": 293649,
+          "title": "罗翔发谭秦东医生去世说无语凝噎",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BD%97%E7%BF%94%E5%8F%91%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%E5%8E%BB%E4%B8%96%E8%AF%B4%E6%97%A0%E8%AF%AD%E5%87%9D%E5%99%8E%23",
+          "hot": 493783,
           "tag": "新"
         },
         {
+          "rank": 14,
+          "title": "南大碎尸案为何难破",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E4%B8%BA%E4%BD%95%E9%9A%BE%E7%A0%B4",
+          "hot": 489813,
+          "tag": "新"
+        },
+        {
+          "rank": 15,
+          "title": "米村拌饭情况说明",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E6%9D%91%E6%8B%8C%E9%A5%AD%E6%83%85%E5%86%B5%E8%AF%B4%E6%98%8E%23",
+          "hot": 487687
+        },
+        {
           "rank": 16,
-          "title": "邻居给打豆浆的我写了篇论文",
-          "url": "https://s.weibo.com/weibo?q=%E9%82%BB%E5%B1%85%E7%BB%99%E6%89%93%E8%B1%86%E6%B5%86%E7%9A%84%E6%88%91%E5%86%99%E4%BA%86%E7%AF%87%E8%AE%BA%E6%96%87",
-          "hot": 293257
+          "title": "张馨予自曝患松子口综合症",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%A6%A8%E4%BA%88%E8%87%AA%E6%9B%9D%E6%82%A3%E6%9D%BE%E5%AD%90%E5%8F%A3%E7%BB%BC%E5%90%88%E7%97%87%23",
+          "hot": 485765,
+          "tag": "热"
         },
         {
           "rank": 17,
-          "title": "古巴吸取委内瑞拉伊朗教训",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%90%B8%E5%8F%96%E5%A7%94%E5%86%85%E7%91%9E%E6%8B%89%E4%BC%8A%E6%9C%97%E6%95%99%E8%AE%AD%23",
-          "hot": 292400
+          "title": "现在就出发",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
+          "hot": 367537,
+          "tag": "综艺"
         },
         {
           "rank": 18,
-          "title": "曝广电新规管制非歌手演唱会",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%B9%BF%E7%94%B5%E6%96%B0%E8%A7%84%E7%AE%A1%E5%88%B6%E9%9D%9E%E6%AD%8C%E6%89%8B%E6%BC%94%E5%94%B1%E4%BC%9A%23",
-          "hot": 292291,
-          "tag": "演出"
+          "title": "邻居给打豆浆的我写了篇论文",
+          "url": "https://s.weibo.com/weibo?q=%E9%82%BB%E5%B1%85%E7%BB%99%E6%89%93%E8%B1%86%E6%B5%86%E7%9A%84%E6%88%91%E5%86%99%E4%BA%86%E7%AF%87%E8%AE%BA%E6%96%87",
+          "hot": 365728
         },
         {
           "rank": 19,
-          "title": "谭秦东才47岁",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%89%8D47%E5%B2%81%23",
-          "hot": 291242,
+          "title": "官方回应男生教室饮酒被批后轻生",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E7%94%B7%E7%94%9F%E6%95%99%E5%AE%A4%E9%A5%AE%E9%85%92%E8%A2%AB%E6%89%B9%E5%90%8E%E8%BD%BB%E7%94%9F%23",
+          "hot": 287090,
           "tag": "新"
         },
         {
           "rank": 20,
-          "title": "一图看懂美国为何打击古巴",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%9B%BE%E7%9C%8B%E6%87%82%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23",
-          "hot": 286345,
+          "title": "老婆出差高鑫吃了三天番茄酱",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%80%81%E5%A9%86%E5%87%BA%E5%B7%AE%E9%AB%98%E9%91%AB%E5%90%83%E4%BA%86%E4%B8%89%E5%A4%A9%E7%95%AA%E8%8C%84%E9%85%B1%23",
+          "hot": 242944,
           "tag": "新"
         }
       ]
@@ -151,78 +151,52 @@
       "platform": "douyin",
       "name": "抖音",
       "ok": true,
-      "fetched_at": "2026-12-29T16:00:29.631880983+08:00",
-      "elapsed_ms": 1239,
+      "fetched_at": "2026-12-29T17:24:17.812130814+08:00",
+      "elapsed_ms": 1404,
       "items": [
         {
           "rank": 1,
           "title": "晒晒我的年度妆容盘点",
           "url": "https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A6%86%E5%AE%B9%E7%9B%98%E7%82%B9",
-          "hot": 12108176,
+          "hot": 12108481,
           "extra": {
-            "sentence_id": "2840982",
-            "event_time": 1798447723,
             "label": 5,
-            "video_count": 6,
-            "discuss_video_count": 1
+            "video_count": 7,
+            "discuss_video_count": 1,
+            "sentence_id": "2840982",
+            "event_time": 1798447723
           }
         },
         {
           "rank": 2,
-          "title": "一口烟火味总结这一年",
-          "url": "https://www.douyin.com/search/%E4%B8%80%E5%8F%A3%E7%83%9F%E7%81%AB%E5%91%B3%E6%80%BB%E7%BB%93%E8%BF%99%E4%B8%80%E5%B9%B4",
-          "hot": 12074587,
+          "title": "跨年夜跟着烟花环游世界",
+          "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%B7%9F%E7%9D%80%E7%83%9F%E8%8A%B1%E7%8E%AF%E6%B8%B8%E4%B8%96%E7%95%8C",
+          "hot": 11956218,
           "extra": {
-            "event_time": 1798440264,
-            "label": 5,
-            "video_count": 3,
+            "label": 3,
+            "video_count": 4,
             "discuss_video_count": 1,
-            "sentence_id": "2840579"
+            "sentence_id": "2841275",
+            "event_time": 1798454198
           }
         },
         {
           "rank": 3,
           "title": "回顾2026中国航天高燃瞬间",
           "url": "https://www.douyin.com/search/%E5%9B%9E%E9%A1%BE2026%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%A4%A9%E9%AB%98%E7%87%83%E7%9E%AC%E9%97%B4",
-          "hot": 12012729,
+          "hot": 11945111,
           "extra": {
+            "video_count": 1,
             "discuss_video_count": 1,
             "sentence_id": "2843147",
-            "event_time": 1798527167,
-            "label": 1,
-            "video_count": 1
+            "event_time": 1798527167
           }
         },
         {
           "rank": 4,
-          "title": "跨年夜跟着烟花环游世界",
-          "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%B7%9F%E7%9D%80%E7%83%9F%E8%8A%B1%E7%8E%AF%E6%B8%B8%E4%B8%96%E7%95%8C",
-          "hot": 11770335,
-          "extra": {
-            "discuss_video_count": 1,
-            "sentence_id": "2841275",
-            "event_time": 1798454198,
-            "label": 3,
-            "video_count": 4
-          }
-        },
-        {
-          "rank": 5,
-          "title": "凯尔特人战胜骑士豪取12连胜",
-          "url": "https://www.douyin.com/search/%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA%E6%88%98%E8%83%9C%E9%AA%91%E5%A3%AB%E8%B1%AA%E5%8F%9612%E8%BF%9E%E8%83%9C",
-          "hot": 10613418,
-          "extra": {
-            "discuss_video_count": 1,
-            "sentence_id": "2842724",
-            "event_time": 1798517462,
-            "video_count": 4
-          }
-        },
-        {
-          "rank": 6,
           "title": "47岁大叔把砍柴拍成武侠片",
           "url": "https://www.douyin.com/search/47%E5%B2%81%E5%A4%A7%E5%8F%94%E6%8A%8A%E7%A0%8D%E6%9F%B4%E6%8B%8D%E6%88%90%E6%AD%A6%E4%BE%A0%E7%89%87",
-          "hot": 10533955,
+          "hot": 11751893,
           "extra": {
             "discuss_video_count": 1,
             "sentence_id": "2841425",
@@ -232,35 +206,10 @@
           }
         },
         {
-          "rank": 7,
-          "title": "鸿茅药酒案当事人谭秦东去世",
-          "url": "https://www.douyin.com/search/%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E6%A1%88%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8E%BB%E4%B8%96",
-          "hot": 9136842,
-          "extra": {
-            "label": 17,
-            "video_count": 8,
-            "discuss_video_count": 1,
-            "sentence_id": "2843095",
-            "event_time": 1798526459
-          }
-        },
-        {
-          "rank": 8,
-          "title": "C罗呼吁各国领袖停止战争",
-          "url": "https://www.douyin.com/search/C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89",
-          "hot": 9111122,
-          "extra": {
-            "video_count": 5,
-            "discuss_video_count": 1,
-            "sentence_id": "2842116",
-            "event_time": 1798505197
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 5,
           "title": "晒出你写的年终总结",
           "url": "https://www.douyin.com/search/%E6%99%92%E5%87%BA%E4%BD%A0%E5%86%99%E7%9A%84%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93",
-          "hot": 9103004,
+          "hot": 11021822,
           "extra": {
             "sentence_id": "2840936",
             "event_time": 1798446865,
@@ -270,36 +219,48 @@
           }
         },
         {
-          "rank": 10,
-          "title": "董宇辉的跨年仪式感是回到西安",
-          "url": "https://www.douyin.com/search/%E8%91%A3%E5%AE%87%E8%BE%89%E7%9A%84%E8%B7%A8%E5%B9%B4%E4%BB%AA%E5%BC%8F%E6%84%9F%E6%98%AF%E5%9B%9E%E5%88%B0%E8%A5%BF%E5%AE%89",
-          "hot": 8580210,
+          "rank": 6,
+          "title": "一口烟火味总结这一年",
+          "url": "https://www.douyin.com/search/%E4%B8%80%E5%8F%A3%E7%83%9F%E7%81%AB%E5%91%B3%E6%80%BB%E7%BB%93%E8%BF%99%E4%B8%80%E5%B9%B4",
+          "hot": 10569546,
           "extra": {
-            "video_count": 4,
+            "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2841411",
-            "event_time": 1798457528,
-            "label": 8
+            "sentence_id": "2840579",
+            "event_time": 1798440264,
+            "label": 5
           }
         },
         {
-          "rank": 11,
-          "title": "2027春晚分会场官宣",
-          "url": "https://www.douyin.com/search/2027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%AE%98%E5%AE%A3",
-          "hot": 8565251,
+          "rank": 7,
+          "title": "总结一下我的年度旅游穿搭",
+          "url": "https://www.douyin.com/search/%E6%80%BB%E7%BB%93%E4%B8%80%E4%B8%8B%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%97%85%E6%B8%B8%E7%A9%BF%E6%90%AD",
+          "hot": 9325097,
           "extra": {
-            "label": 1,
-            "video_count": 10,
+            "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2843220",
-            "event_time": 1798528411
+            "sentence_id": "2840480",
+            "event_time": 1798437806
           }
         },
         {
-          "rank": 12,
+          "rank": 8,
+          "title": "Coke杯阿白夺冠",
+          "url": "https://www.douyin.com/search/Coke%E6%9D%AF%E9%98%BF%E7%99%BD%E5%A4%BA%E5%86%A0",
+          "hot": 9152610,
+          "extra": {
+            "label": 3,
+            "video_count": 7,
+            "discuss_video_count": 1,
+            "sentence_id": "2841766",
+            "event_time": 1798471044
+          }
+        },
+        {
+          "rank": 9,
           "title": "跨年专属美味请趁热签收",
           "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E4%B8%93%E5%B1%9E%E7%BE%8E%E5%91%B3%E8%AF%B7%E8%B6%81%E7%83%AD%E7%AD%BE%E6%94%B6",
-          "hot": 8530004,
+          "hot": 9032438,
           "extra": {
             "label": 5,
             "video_count": 3,
@@ -309,103 +270,143 @@
           }
         },
         {
-          "rank": 13,
-          "title": "Coke杯阿白夺冠",
-          "url": "https://www.douyin.com/search/Coke%E6%9D%AF%E9%98%BF%E7%99%BD%E5%A4%BA%E5%86%A0",
-          "hot": 8128449,
+          "rank": 10,
+          "title": "董宇辉的跨年仪式感是回到西安",
+          "url": "https://www.douyin.com/search/%E8%91%A3%E5%AE%87%E8%BE%89%E7%9A%84%E8%B7%A8%E5%B9%B4%E4%BB%AA%E5%BC%8F%E6%84%9F%E6%98%AF%E5%9B%9E%E5%88%B0%E8%A5%BF%E5%AE%89",
+          "hot": 8843042,
           "extra": {
-            "event_time": 1798471044,
-            "video_count": 7,
-            "discuss_video_count": 1,
-            "sentence_id": "2841766"
-          }
-        },
-        {
-          "rank": 14,
-          "title": "铁头敲诈勒索案二审维持原判",
-          "url": "https://www.douyin.com/search/%E9%93%81%E5%A4%B4%E6%95%B2%E8%AF%88%E5%8B%92%E7%B4%A2%E6%A1%88%E4%BA%8C%E5%AE%A1%E7%BB%B4%E6%8C%81%E5%8E%9F%E5%88%A4",
-          "hot": 7819417,
-          "extra": {
-            "video_count": 5,
-            "discuss_video_count": 1,
-            "sentence_id": "2840974",
-            "event_time": 1798447513
-          }
-        },
-        {
-          "rank": 15,
-          "title": "和热梗小人一起喜羊羊",
-          "url": "https://www.douyin.com/search/%E5%92%8C%E7%83%AD%E6%A2%97%E5%B0%8F%E4%BA%BA%E4%B8%80%E8%B5%B7%E5%96%9C%E7%BE%8A%E7%BE%8A",
-          "hot": 7814991,
-          "extra": {
-            "event_time": 1798455982,
             "label": 8,
-            "video_count": 10,
+            "video_count": 4,
             "discuss_video_count": 1,
-            "sentence_id": "2841336"
+            "sentence_id": "2841411",
+            "event_time": 1798457528
           }
         },
         {
-          "rank": 16,
-          "title": "中方：强烈谴责美国打击古巴",
-          "url": "https://www.douyin.com/search/%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
-          "hot": 7814316,
+          "rank": 11,
+          "title": "2027春晚分会场官宣",
+          "url": "https://www.douyin.com/search/2027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%AE%98%E5%AE%A3",
+          "hot": 8737048,
           "extra": {
             "discuss_video_count": 1,
-            "sentence_id": "2841335",
-            "event_time": 1798455863,
-            "video_count": 5
-          }
-        },
-        {
-          "rank": 17,
-          "title": "美顺与长生观后感来了",
-          "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E8%A7%82%E5%90%8E%E6%84%9F%E6%9D%A5%E4%BA%86",
-          "hot": 7811218,
-          "extra": {
-            "discuss_video_count": 1,
-            "sentence_id": "2842151",
-            "event_time": 1798506375,
-            "video_count": 3
-          }
-        },
-        {
-          "rank": 18,
-          "title": "做我的猫转场挑战",
-          "url": "https://www.douyin.com/search/%E5%81%9A%E6%88%91%E7%9A%84%E7%8C%AB%E8%BD%AC%E5%9C%BA%E6%8C%91%E6%88%98",
-          "hot": 7809182,
-          "extra": {
-            "label": 9,
-            "video_count": 10,
-            "discuss_video_count": 1,
-            "sentence_id": "2842462",
-            "event_time": 1798511856
-          }
-        },
-        {
-          "rank": 19,
-          "title": "下周的事我们明年再聊",
-          "url": "https://www.douyin.com/search/%E4%B8%8B%E5%91%A8%E7%9A%84%E4%BA%8B%E6%88%91%E4%BB%AC%E6%98%8E%E5%B9%B4%E5%86%8D%E8%81%8A",
-          "hot": 7793182,
-          "extra": {
-            "discuss_video_count": 1,
-            "sentence_id": "2841528",
-            "event_time": 1798462068,
-            "label": 9,
+            "sentence_id": "2843220",
+            "event_time": 1798528411,
+            "label": 1,
             "video_count": 10
           }
         },
         {
-          "rank": 20,
-          "title": "美顺与长生全员方言安利各有风味",
-          "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E5%85%A8%E5%91%98%E6%96%B9%E8%A8%80%E5%AE%89%E5%88%A9%E5%90%84%E6%9C%89%E9%A3%8E%E5%91%B3",
-          "hot": 7793013,
+          "rank": 12,
+          "title": "电子版捏捏乐",
+          "url": "https://www.douyin.com/search/%E7%94%B5%E5%AD%90%E7%89%88%E6%8D%8F%E6%8D%8F%E4%B9%90",
+          "hot": 8725174,
+          "extra": {
+            "sentence_id": "2840455",
+            "event_time": 1798436896,
+            "label": 3,
+            "video_count": 3,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 13,
+          "title": "C罗呼吁各国领袖停止战争",
+          "url": "https://www.douyin.com/search/C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89",
+          "hot": 8580172,
+          "extra": {
+            "video_count": 7,
+            "discuss_video_count": 1,
+            "sentence_id": "2842116",
+            "event_time": 1798505197
+          }
+        },
+        {
+          "rank": 14,
+          "title": "和莱波特瑞主理人勇闯诺贝尔奖",
+          "url": "https://www.douyin.com/search/%E5%92%8C%E8%8E%B1%E6%B3%A2%E7%89%B9%E7%91%9E%E4%B8%BB%E7%90%86%E4%BA%BA%E5%8B%87%E9%97%AF%E8%AF%BA%E8%B4%9D%E5%B0%94%E5%A5%96",
+          "hot": 7989420,
           "extra": {
             "label": 8,
             "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2841843",
-            "event_time": 1798499334
+            "sentence_id": "2841516",
+            "event_time": 1798461200
+          }
+        },
+        {
+          "rank": 15,
+          "title": "做我的猫转场挑战",
+          "url": "https://www.douyin.com/search/%E5%81%9A%E6%88%91%E7%9A%84%E7%8C%AB%E8%BD%AC%E5%9C%BA%E6%8C%91%E6%88%98",
+          "hot": 7804109,
+          "extra": {
+            "sentence_id": "2842462",
+            "event_time": 1798511856,
+            "label": 9,
+            "video_count": 10,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 16,
+          "title": "美顺与长生观后感来了",
+          "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E8%A7%82%E5%90%8E%E6%84%9F%E6%9D%A5%E4%BA%86",
+          "hot": 7796364,
+          "extra": {
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2842151",
+            "event_time": 1798506375
+          }
+        },
+        {
+          "rank": 17,
+          "title": "下周的事我们明年再聊",
+          "url": "https://www.douyin.com/search/%E4%B8%8B%E5%91%A8%E7%9A%84%E4%BA%8B%E6%88%91%E4%BB%AC%E6%98%8E%E5%B9%B4%E5%86%8D%E8%81%8A",
+          "hot": 7793065,
+          "extra": {
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2841528",
+            "event_time": 1798462068,
+            "label": 9
+          }
+        },
+        {
+          "rank": 18,
+          "title": "古巴：将对美国予以军事回应",
+          "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%AF%B9%E7%BE%8E%E5%9B%BD%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94",
+          "hot": 7791754,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2841419",
+            "event_time": 1798457891,
+            "video_count": 10
+          }
+        },
+        {
+          "rank": 19,
+          "title": "美顺与长生全员方言安利各有风味",
+          "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E5%85%A8%E5%91%98%E6%96%B9%E8%A8%80%E5%AE%89%E5%88%A9%E5%90%84%E6%9C%89%E9%A3%8E%E5%91%B3",
+          "hot": 7780653,
+          "extra": {
+            "event_time": 1798499334,
+            "label": 8,
+            "video_count": 3,
+            "discuss_video_count": 1,
+            "sentence_id": "2841843"
+          }
+        },
+        {
+          "rank": 20,
+          "title": "和热梗小人一起喜羊羊",
+          "url": "https://www.douyin.com/search/%E5%92%8C%E7%83%AD%E6%A2%97%E5%B0%8F%E4%BA%BA%E4%B8%80%E8%B5%B7%E5%96%9C%E7%BE%8A%E7%BE%8A",
+          "hot": 7773655,
+          "extra": {
+            "label": 8,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2841336",
+            "event_time": 1798455982
           }
         }
       ]
@@ -414,8 +415,8 @@
       "platform": "xiaohongshu",
       "name": "小红书",
       "ok": false,
-      "fetched_at": "2026-12-29T16:00:28.824484168+08:00",
-      "elapsed_ms": 432,
+      "fetched_at": "2026-12-29T17:24:18.142617372+08:00",
+      "elapsed_ms": 1735,
       "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
       "items": []
     }
