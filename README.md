@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-29 07:00**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-29 08:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [美国打击古巴](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23) — 96.4万 · 沸
-2. [特朗普把台湾放进括号里](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E8%BF%9B%E6%8B%AC%E5%8F%B7%E9%87%8C%23) — 69.6万
-3. [山姆499元羊毛大衣被抢断货](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23) — 62.6万 · 新
-4. [我国经济交出亮眼成绩单](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%BA%A4%E5%87%BA%E4%BA%AE%E7%9C%BC%E6%88%90%E7%BB%A9%E5%8D%95%23) — 57万
-5. [古巴与美国断交](https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4%23) — 47.4万
-6. [美国对古巴敌对政策根源](https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%95%8C%E5%AF%B9%E6%94%BF%E7%AD%96%E6%A0%B9%E6%BA%90) — 44.4万 · 新
-7. [曝后会友期2原班人马](https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F2%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC%23) — 37.7万 · 热
-8. [宋雨琦竟然和关晓彤看起来差不多高](https://s.weibo.com/weibo?q=%23%E5%AE%8B%E9%9B%A8%E7%90%A6%E7%AB%9F%E7%84%B6%E5%92%8C%E5%85%B3%E6%99%93%E5%BD%A4%E7%9C%8B%E8%B5%B7%E6%9D%A5%E5%B7%AE%E4%B8%8D%E5%A4%9A%E9%AB%98%23) — 37.5万 · 热
-9. [傅园慧衣柜里全是同款衣服](https://s.weibo.com/weibo?q=%23%E5%82%85%E5%9B%AD%E6%85%A7%E8%A1%A3%E6%9F%9C%E9%87%8C%E5%85%A8%E6%98%AF%E5%90%8C%E6%AC%BE%E8%A1%A3%E6%9C%8D%23) — 37.4万
-10. [你好种地少年道歉](https://s.weibo.com/weibo?q=%23%E4%BD%A0%E5%A5%BD%E7%A7%8D%E5%9C%B0%E5%B0%91%E5%B9%B4%E9%81%93%E6%AD%89%23) — 37.4万 · 综艺
+1. [山姆499元羊毛大衣被抢断货](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23) — 117.8万 · 新
+2. [美国打击古巴](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23) — 96.4万 · 沸
+3. [油车降多少你才会弃电选油](https://s.weibo.com/weibo?q=%E6%B2%B9%E8%BD%A6%E9%99%8D%E5%A4%9A%E5%B0%91%E4%BD%A0%E6%89%8D%E4%BC%9A%E5%BC%83%E7%94%B5%E9%80%89%E6%B2%B9) — 86.7万
+4. [特朗普把台湾放进括号里](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E8%BF%9B%E6%8B%AC%E5%8F%B7%E9%87%8C%23) — 69.6万
+5. [我国黑土地体检指标不断转优](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E9%BB%91%E5%9C%9F%E5%9C%B0%E4%BD%93%E6%A3%80%E6%8C%87%E6%A0%87%E4%B8%8D%E6%96%AD%E8%BD%AC%E4%BC%98%23) — 66.6万
+6. [普京确认俄导弹飞入芬兰](https://s.weibo.com/weibo?q=%23%E6%99%AE%E4%BA%AC%E7%A1%AE%E8%AE%A4%E4%BF%84%E5%AF%BC%E5%BC%B9%E9%A3%9E%E5%85%A5%E8%8A%AC%E5%85%B0%23) — 66.1万 · 新
+7. [我国经济交出亮眼成绩单](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%BA%A4%E5%87%BA%E4%BA%AE%E7%9C%BC%E6%88%90%E7%BB%A9%E5%8D%95%23) — 57万
+8. [古巴与美国断交](https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4%23) — 47.4万
+9. [C罗呼吁各国领袖停止战争](https://s.weibo.com/weibo?q=%23C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89%23) — 46.8万 · 新
+10. [美国对古巴敌对政策根源](https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%95%8C%E5%AF%B9%E6%94%BF%E7%AD%96%E6%A0%B9%E6%BA%90) — 44.4万 · 新
 
 ### 抖音
 
 1. [古巴：将对美国予以军事回应](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%AF%B9%E7%BE%8E%E5%9B%BD%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94) — 1205.1万
-2. [美国打击古巴](https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4) — 1168.6万
-3. [古巴宣布与美国断交](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4) — 1145.9万
+2. [美国打击古巴](https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4) — 1170.7万
+3. [古巴宣布与美国断交](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4) — 1159.2万
 4. [中国制造进阶记](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E8%BF%9B%E9%98%B6%E8%AE%B0) — 1140.6万
 5. [详解美国对古巴动手的背后](https://www.douyin.com/search/%E8%AF%A6%E8%A7%A3%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E7%9A%84%E8%83%8C%E5%90%8E) — 1137万
 6. [晒晒我的年度妆容盘点](https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A6%86%E5%AE%B9%E7%9B%98%E7%82%B9) — 1111.2万
-7. [跨年夜跟着烟花环游世界](https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%B7%9F%E7%9D%80%E7%83%9F%E8%8A%B1%E7%8E%AF%E6%B8%B8%E4%B8%96%E7%95%8C) — 1025.9万
-8. [古巴谴责美军袭击](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%86%9B%E8%A2%AD%E5%87%BB) — 948.8万
-9. [普京称与特朗普存在化学反应](https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%A7%B0%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%AD%98%E5%9C%A8%E5%8C%96%E5%AD%A6%E5%8F%8D%E5%BA%94) — 931.8万
-10. [铁头敲诈勒索案二审维持原判](https://www.douyin.com/search/%E9%93%81%E5%A4%B4%E6%95%B2%E8%AF%88%E5%8B%92%E7%B4%A2%E6%A1%88%E4%BA%8C%E5%AE%A1%E7%BB%B4%E6%8C%81%E5%8E%9F%E5%88%A4) — 917.4万
+7. [跨年夜跟着烟花环游世界](https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%B7%9F%E7%9D%80%E7%83%9F%E8%8A%B1%E7%8E%AF%E6%B8%B8%E4%B8%96%E7%95%8C) — 1044.7万
+8. [一口烟火味总结这一年](https://www.douyin.com/search/%E4%B8%80%E5%8F%A3%E7%83%9F%E7%81%AB%E5%91%B3%E6%80%BB%E7%BB%93%E8%BF%99%E4%B8%80%E5%B9%B4) — 1017.7万
+9. [古巴谴责美军袭击](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%86%9B%E8%A2%AD%E5%87%BB) — 948.8万
+10. [普京称与特朗普存在化学反应](https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%A7%B0%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%AD%98%E5%9C%A8%E5%8C%96%E5%AD%A6%E5%8F%8D%E5%BA%94) — 931.8万
 
 ### 小红书
 
