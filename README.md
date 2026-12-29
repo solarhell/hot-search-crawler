@@ -11,29 +11,29 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-30 06:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-30 07:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [国补](https://s.weibo.com/weibo?q=%E5%9B%BD%E8%A1%A5) — 115.7万 · 热
-2. [长白头发可能是身体在保护你](https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%99%BD%E5%A4%B4%E5%8F%91%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E4%BF%9D%E6%8A%A4%E4%BD%A0%23) — 74.5万
-3. [稳岗扩容提质行动持续推进](https://s.weibo.com/weibo?q=%23%E7%A8%B3%E5%B2%97%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8%E8%A1%8C%E5%8A%A8%E6%8C%81%E7%BB%AD%E6%8E%A8%E8%BF%9B%23) — 63.6万
-4. [王天辰郭晓婷吻戏激烈](https://s.weibo.com/weibo?q=%E7%8E%8B%E5%A4%A9%E8%BE%B0%E9%83%AD%E6%99%93%E5%A9%B7%E5%90%BB%E6%88%8F%E6%BF%80%E7%83%88) — 59.8万 · 新
-5. [内娱拍不出的上位感AI短剧给了](https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86%23) — 51.2万 · 热
-6. [刘浩存黄轩就是教科书版的大大方方](https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E9%BB%84%E8%BD%A9%E5%B0%B1%E6%98%AF%E6%95%99%E7%A7%91%E4%B9%A6%E7%89%88%E7%9A%84%E5%A4%A7%E5%A4%A7%E6%96%B9%E6%96%B9%23) — 34.2万 · 剧集
-7. [嗯哼男版霍思燕](https://s.weibo.com/weibo?q=%23%E5%97%AF%E5%93%BC%E7%94%B7%E7%89%88%E9%9C%8D%E6%80%9D%E7%87%95%23) — 34.2万 · 热
-8. [文王回应整容](https://s.weibo.com/weibo?q=%23%E6%96%87%E7%8E%8B%E5%9B%9E%E5%BA%94%E6%95%B4%E5%AE%B9%23) — 34.1万
-9. [发现AI的浓度越来越高了](https://s.weibo.com/weibo?q=%E5%8F%91%E7%8E%B0AI%E7%9A%84%E6%B5%93%E5%BA%A6%E8%B6%8A%E6%9D%A5%E8%B6%8A%E9%AB%98%E4%BA%86) — 34.1万
-10. [腾势Z三款价格公布](https://s.weibo.com/weibo?q=%E8%85%BE%E5%8A%BFZ%E4%B8%89%E6%AC%BE%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83) — 34.1万 · 新
+2. [浓眉勇士](https://s.weibo.com/weibo?q=%23%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB%23) — 100.7万 · 新
+3. [长白头发可能是身体在保护你](https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%99%BD%E5%A4%B4%E5%8F%91%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E4%BF%9D%E6%8A%A4%E4%BD%A0%23) — 74.5万
+4. [稳岗扩容提质行动持续推进](https://s.weibo.com/weibo?q=%23%E7%A8%B3%E5%B2%97%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8%E8%A1%8C%E5%8A%A8%E6%8C%81%E7%BB%AD%E6%8E%A8%E8%BF%9B%23) — 63.6万
+5. [内娱拍不出的上位感AI短剧给了](https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86%23) — 62.9万 · 热
+6. [王天辰郭晓婷吻戏激烈](https://s.weibo.com/weibo?q=%E7%8E%8B%E5%A4%A9%E8%BE%B0%E9%83%AD%E6%99%93%E5%A9%B7%E5%90%BB%E6%88%8F%E6%BF%80%E7%83%88) — 59.8万 · 新
+7. [一组数据感知中国经济发展活力](https://s.weibo.com/weibo?q=%23%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B%23) — 50.2万
+8. [刘浩存黄轩就是教科书版的大大方方](https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E9%BB%84%E8%BD%A9%E5%B0%B1%E6%98%AF%E6%95%99%E7%A7%91%E4%B9%A6%E7%89%88%E7%9A%84%E5%A4%A7%E5%A4%A7%E6%96%B9%E6%96%B9%23) — 34.2万 · 剧集
+9. [嗯哼男版霍思燕](https://s.weibo.com/weibo?q=%23%E5%97%AF%E5%93%BC%E7%94%B7%E7%89%88%E9%9C%8D%E6%80%9D%E7%87%95%23) — 34.2万 · 热
+10. [文王回应整容](https://s.weibo.com/weibo?q=%23%E6%96%87%E7%8E%8B%E5%9B%9E%E5%BA%94%E6%95%B4%E5%AE%B9%23) — 34.1万
 
 ### 抖音
 
 1. [副部级“老虎”倪强被判死缓](https://www.douyin.com/search/%E5%89%AF%E9%83%A8%E7%BA%A7%E2%80%9C%E8%80%81%E8%99%8E%E2%80%9D%E5%80%AA%E5%BC%BA%E8%A2%AB%E5%88%A4%E6%AD%BB%E7%BC%93) — 1210.2万
 2. [普京确认俄导弹误入芬兰](https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%A1%AE%E8%AE%A4%E4%BF%84%E5%AF%BC%E5%BC%B9%E8%AF%AF%E5%85%A5%E8%8A%AC%E5%85%B0) — 1210.2万
 3. [小蛋糕才是糕手跨年硬通货](https://www.douyin.com/search/%E5%B0%8F%E8%9B%8B%E7%B3%95%E6%89%8D%E6%98%AF%E7%B3%95%E6%89%8B%E8%B7%A8%E5%B9%B4%E7%A1%AC%E9%80%9A%E8%B4%A7) — 1189万
-4. [节前消费市场热起来了](https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86) — 1162.7万
-5. [浙BA台州94:81宁海](https://www.douyin.com/search/%E6%B5%99BA%E5%8F%B0%E5%B7%9E94:81%E5%AE%81%E6%B5%B7) — 1160.8万
-6. [黄金涨破3600美元](https://www.douyin.com/search/%E9%BB%84%E9%87%91%E6%B6%A8%E7%A0%B43600%E7%BE%8E%E5%85%83) — 1140.1万
+4. [节前消费市场热起来了](https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86) — 1170.9万
+5. [黄金涨破3600美元](https://www.douyin.com/search/%E9%BB%84%E9%87%91%E6%B6%A8%E7%A0%B43600%E7%BE%8E%E5%85%83) — 1161.3万
+6. [浙BA台州94:81宁海](https://www.douyin.com/search/%E6%B5%99BA%E5%8F%B0%E5%B7%9E94:81%E5%AE%81%E6%B5%B7) — 1160.8万
 7. [年末将至请健康请幸福请顺利](https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E5%B0%86%E8%87%B3%E8%AF%B7%E5%81%A5%E5%BA%B7%E8%AF%B7%E5%B9%B8%E7%A6%8F%E8%AF%B7%E9%A1%BA%E5%88%A9) — 1090.8万
 8. [2026不扫兴2027更尽兴](https://www.douyin.com/search/2026%E4%B8%8D%E6%89%AB%E5%85%B42027%E6%9B%B4%E5%B0%BD%E5%85%B4) — 1079.1万
 9. [明年哪些消费能享受国补](https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E5%93%AA%E4%BA%9B%E6%B6%88%E8%B4%B9%E8%83%BD%E4%BA%AB%E5%8F%97%E5%9B%BD%E8%A1%A5) — 1066.9万
