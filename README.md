@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-29 17:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-29 18:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -24,7 +24,7 @@
 7. [2027春晚分会场发布](https://s.weibo.com/weibo?q=%232027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%8F%91%E5%B8%83%23) — 127.4万 · 新
 8. [多地宣布结婚发钱了](https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1%E4%BA%86%23) — 118.7万 · 热
 9. [山姆499元羊毛大衣被抢断货](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23) — 117.8万 · 新
-10. [美国打击古巴](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23) — 96.4万 · 沸
+10. [白小纯听到青稚名字巨反应](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%90%AC%E5%88%B0%E9%9D%92%E7%A8%9A%E5%90%8D%E5%AD%97%E5%B7%A8%E5%8F%8D%E5%BA%94%23) — 109.6万 · 新
 
 ### 抖音
 
@@ -34,7 +34,7 @@
 4. [C罗呼吁各国领袖停止战争](https://www.douyin.com/search/C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89) — 1211.1万
 5. [一口烟火味总结这一年](https://www.douyin.com/search/%E4%B8%80%E5%8F%A3%E7%83%9F%E7%81%AB%E5%91%B3%E6%80%BB%E7%BB%93%E8%BF%99%E4%B8%80%E5%B9%B4) — 1207.5万
 6. [古巴：将对美国予以军事回应](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%AF%B9%E7%BE%8E%E5%9B%BD%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94) — 1205.1万
-7. [回顾2026中国航天高燃瞬间](https://www.douyin.com/search/%E5%9B%9E%E9%A1%BE2026%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%A4%A9%E9%AB%98%E7%87%83%E7%9E%AC%E9%97%B4) — 1201.3万
+7. [回顾2026中国航天高燃瞬间](https://www.douyin.com/search/%E5%9B%9E%E9%A1%BE2026%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%A4%A9%E9%AB%98%E7%87%83%E7%9E%AC%E9%97%B4) — 1202.6万
 8. [古巴宣布与美国断交](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4) — 1196.1万
 9. [47岁大叔把砍柴拍成武侠片](https://www.douyin.com/search/47%E5%B2%81%E5%A4%A7%E5%8F%94%E6%8A%8A%E7%A0%8D%E6%9F%B4%E6%8B%8D%E6%88%90%E6%AD%A6%E4%BE%A0%E7%89%87) — 1175.2万
 10. [120秒听见中国向上的力量](https://www.douyin.com/search/120%E7%A7%92%E5%90%AC%E8%A7%81%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E5%8A%9B%E9%87%8F) — 1172.9万
