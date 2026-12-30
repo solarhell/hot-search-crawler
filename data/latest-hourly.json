@@ -1,147 +1,150 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T10:15:38.926680169+08:00",
+  "generated_at": "2026-12-30T11:24:18.733369916+08:00",
   "timezone": "Asia/Shanghai",
   "boards": [
     {
       "platform": "weibo",
       "name": "微博",
       "ok": true,
-      "fetched_at": "2026-12-30T10:15:40.131309941+08:00",
-      "elapsed_ms": 1204,
+      "fetched_at": "2026-12-30T11:24:19.756390765+08:00",
+      "elapsed_ms": 1022,
       "items": [
         {
           "rank": 1,
-          "title": "长生被儿子嫌弃是傻子",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%94%9F%E8%A2%AB%E5%84%BF%E5%AD%90%E5%AB%8C%E5%BC%83%E6%98%AF%E5%82%BB%E5%AD%90%23",
-          "hot": 1094965,
-          "tag": "热"
+          "title": "中美日韩APP下载量排名变化",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E7%BE%8E%E6%97%A5%E9%9F%A9APP%E4%B8%8B%E8%BD%BD%E9%87%8F%E6%8E%92%E5%90%8D%E5%8F%98%E5%8C%96",
+          "hot": 1563297,
+          "tag": "新"
         },
         {
           "rank": 2,
           "title": "追梦结束14年勇士生涯",
           "url": "https://s.weibo.com/weibo?q=%23%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF%23",
-          "hot": 795620,
-          "tag": "新"
+          "hot": 893356
         },
         {
           "rank": 3,
-          "title": "一组数据感知中国经济发展活力",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B%23",
-          "hot": 795599
+          "title": "惠民红利激活年末消费市场",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%83%A0%E6%B0%91%E7%BA%A2%E5%88%A9%E6%BF%80%E6%B4%BB%E5%B9%B4%E6%9C%AB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%23",
+          "hot": 690874,
+          "tag": "新"
         },
         {
           "rank": 4,
-          "title": "后会友期回门宴开始录制",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%9B%9E%E9%97%A8%E5%AE%B4%E5%BC%80%E5%A7%8B%E5%BD%95%E5%88%B6%23",
-          "hot": 795080,
-          "tag": "综艺"
+          "title": "张萌说感谢许飞那天没和自己计较",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%AF%B4%E6%84%9F%E8%B0%A2%E8%AE%B8%E9%A3%9E%E9%82%A3%E5%A4%A9%E6%B2%A1%E5%92%8C%E8%87%AA%E5%B7%B1%E8%AE%A1%E8%BE%83%23",
+          "hot": 550071,
+          "tag": "新"
         },
         {
           "rank": 5,
-          "title": "文科生从月薪6k到年包35万",
-          "url": "https://s.weibo.com/weibo?q=%E6%96%87%E7%A7%91%E7%94%9F%E4%BB%8E%E6%9C%88%E8%96%AA6k%E5%88%B0%E5%B9%B4%E5%8C%8535%E4%B8%87",
-          "hot": 794750
+          "title": "NBA大夸杨瀚森篮下统治力",
+          "url": "https://s.weibo.com/weibo?q=%23NBA%E5%A4%A7%E5%A4%B8%E6%9D%A8%E7%80%9A%E6%A3%AE%E7%AF%AE%E4%B8%8B%E7%BB%9F%E6%B2%BB%E5%8A%9B%23",
+          "hot": 348401,
+          "tag": "新"
         },
         {
           "rank": 6,
-          "title": "内娱拍不出的上位感AI短剧给了",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86%23",
-          "hot": 794589,
-          "tag": "剧集"
+          "title": "美顺与长生 恐怖片",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F+%E6%81%90%E6%80%96%E7%89%87",
+          "hot": 324038,
+          "tag": "新"
         },
         {
           "rank": 7,
-          "title": "浓眉勇士",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB%23",
-          "hot": 794163
+          "title": "后会友期回门宴开始录制",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%9B%9E%E9%97%A8%E5%AE%B4%E5%BC%80%E5%A7%8B%E5%BD%95%E5%88%B6%23",
+          "hot": 300503,
+          "tag": "综艺"
         },
         {
           "rank": 8,
-          "title": "杨瀚森 G联赛",
-          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%80%9A%E6%A3%AE+G%E8%81%94%E8%B5%9B",
-          "hot": 794098,
-          "tag": "新"
+          "title": "美图秀秀借35000还42000",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80%E5%80%9F35000%E8%BF%9842000",
+          "hot": 290040
         },
         {
           "rank": 9,
-          "title": "SK艾特浪花辞树",
-          "url": "https://s.weibo.com/weibo?q=SK%E8%89%BE%E7%89%B9%E6%B5%AA%E8%8A%B1%E8%BE%9E%E6%A0%91",
-          "hot": 793709,
-          "tag": "新"
+          "title": "追梦格林 买断",
+          "url": "https://s.weibo.com/weibo?q=%E8%BF%BD%E6%A2%A6%E6%A0%BC%E6%9E%97+%E4%B9%B0%E6%96%AD",
+          "hot": 289883
         },
         {
           "rank": 10,
-          "title": "格林明年或重返勇士",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%A0%BC%E6%9E%97%E6%98%8E%E5%B9%B4%E6%88%96%E9%87%8D%E8%BF%94%E5%8B%87%E5%A3%AB%23",
-          "hot": 793461
+          "title": "女子欠赌债找71岁智力残疾老人当老伴",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E6%AC%A0%E8%B5%8C%E5%80%BA%E6%89%BE71%E5%B2%81%E6%99%BA%E5%8A%9B%E6%AE%8B%E7%96%BE%E8%80%81%E4%BA%BA%E5%BD%93%E8%80%81%E4%BC%B4%23",
+          "hot": 288838,
+          "tag": "新"
         },
         {
           "rank": 11,
           "title": "演员袁某某被判赔补拍损失2489万",
           "url": "https://s.weibo.com/weibo?q=%23%E6%BC%94%E5%91%98%E8%A2%81%E6%9F%90%E6%9F%90%E8%A2%AB%E5%88%A4%E8%B5%94%E8%A1%A5%E6%8B%8D%E6%8D%9F%E5%A4%B12489%E4%B8%87%23",
-          "hot": 792996,
+          "hot": 288307,
           "tag": "热"
         },
         {
           "rank": 12,
-          "title": "贾冰 优级午餐肉",
-          "url": "https://s.weibo.com/weibo?q=%E8%B4%BE%E5%86%B0+%E4%BC%98%E7%BA%A7%E5%8D%88%E9%A4%90%E8%82%89",
-          "hot": 792994,
-          "tag": "新"
+          "title": "CBX将不再是EXO成员",
+          "url": "https://s.weibo.com/weibo?q=%23CBX%E5%B0%86%E4%B8%8D%E5%86%8D%E6%98%AFEXO%E6%88%90%E5%91%98%23",
+          "hot": 287362,
+          "tag": "热"
         },
         {
           "rank": 13,
-          "title": "CBX将不再是EXO成员",
-          "url": "https://s.weibo.com/weibo?q=%23CBX%E5%B0%86%E4%B8%8D%E5%86%8D%E6%98%AFEXO%E6%88%90%E5%91%98%23",
-          "hot": 792475,
-          "tag": "新"
+          "title": "四大癫公",
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E5%A4%A7%E7%99%AB%E5%85%AC",
+          "hot": 286829,
+          "tag": "热"
         },
         {
           "rank": 14,
-          "title": "17岁女孩汤泉馆过夜遭陌生男爬床",
-          "url": "https://s.weibo.com/weibo?q=%2317%E5%B2%81%E5%A5%B3%E5%AD%A9%E6%B1%A4%E6%B3%89%E9%A6%86%E8%BF%87%E5%A4%9C%E9%81%AD%E9%99%8C%E7%94%9F%E7%94%B7%E7%88%AC%E5%BA%8A%23",
-          "hot": 792400,
+          "title": "KPL2027春季赛首发名单",
+          "url": "https://s.weibo.com/weibo?q=%23KPL2027%E6%98%A5%E5%AD%A3%E8%B5%9B%E9%A6%96%E5%8F%91%E5%90%8D%E5%8D%95%23",
+          "hot": 285899,
           "tag": "新"
         },
         {
           "rank": 15,
-          "title": "谭秦东入职两天因舆情被辞退",
-          "url": "https://s.weibo.com/weibo?q=%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%85%A5%E8%81%8C%E4%B8%A4%E5%A4%A9%E5%9B%A0%E8%88%86%E6%83%85%E8%A2%AB%E8%BE%9E%E9%80%80",
-          "hot": 791976
+          "title": "A股",
+          "url": "https://s.weibo.com/weibo?q=A%E8%82%A1",
+          "hot": 285004,
+          "tag": "新"
         },
         {
           "rank": 16,
-          "title": "四大癫公",
-          "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E5%A4%A7%E7%99%AB%E5%85%AC",
-          "hot": 791827,
-          "tag": "热"
+          "title": "黄多多黄少艾走机场像走秀",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9A%E9%BB%84%E5%B0%91%E8%89%BE%E8%B5%B0%E6%9C%BA%E5%9C%BA%E5%83%8F%E8%B5%B0%E7%A7%80%23",
+          "hot": 284109,
+          "tag": "新"
         },
         {
           "rank": 17,
           "title": "金晨路人缘",
           "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E8%B7%AF%E4%BA%BA%E7%BC%98",
-          "hot": 785378,
+          "hot": 283802,
           "tag": "热"
         },
         {
           "rank": 18,
-          "title": "鸿茅药酒两次组织大V参观",
-          "url": "https://s.weibo.com/weibo?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%B8%A4%E6%AC%A1%E7%BB%84%E7%BB%87%E5%A4%A7V%E5%8F%82%E8%A7%82",
-          "hot": 693051
-        },
-        {
-          "rank": 19,
-          "title": "梅朗雄说美国袭击古巴毫无道理",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%A2%85%E6%9C%97%E9%9B%84%E8%AF%B4%E7%BE%8E%E5%9B%BD%E8%A2%AD%E5%87%BB%E5%8F%A4%E5%B7%B4%E6%AF%AB%E6%97%A0%E9%81%93%E7%90%86%23",
-          "hot": 680074,
+          "title": "黄金",
+          "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E9%87%91",
+          "hot": 282953,
           "tag": "新"
         },
         {
+          "rank": 19,
+          "title": "内娱拍不出的上位感AI短剧给了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86%23",
+          "hot": 282185,
+          "tag": "剧集"
+        },
+        {
           "rank": 20,
-          "title": "Gemini代码被盗",
-          "url": "https://s.weibo.com/weibo?q=%23Gemini%E4%BB%A3%E7%A0%81%E8%A2%AB%E7%9B%97%23",
-          "hot": 675414,
+          "title": "安理会四常反对美打击古巴",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%89%E7%90%86%E4%BC%9A%E5%9B%9B%E5%B8%B8%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23",
+          "hot": 281220,
           "tag": "新"
         }
       ]
@@ -150,64 +153,66 @@
       "platform": "douyin",
       "name": "抖音",
       "ok": true,
-      "fetched_at": "2026-12-30T10:15:40.720692227+08:00",
-      "elapsed_ms": 1793,
+      "fetched_at": "2026-12-30T11:24:20.317883215+08:00",
+      "elapsed_ms": 1584,
       "items": [
         {
           "rank": 1,
-          "title": "浓眉加盟勇士",
-          "url": "https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB",
-          "hot": 12049520,
+          "title": "追梦结束14年勇士生涯",
+          "url": "https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF",
+          "hot": 12056685,
           "extra": {
-            "video_count": 12,
+            "event_time": 1798590466,
+            "label": 1,
+            "video_count": 4,
             "discuss_video_count": 1,
-            "sentence_id": "2844498",
-            "event_time": 1798585003
+            "sentence_id": "2844693"
           }
         },
         {
           "rank": 2,
-          "title": "追梦结束14年勇士生涯",
-          "url": "https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF",
-          "hot": 11201571,
+          "title": "浓眉加盟勇士",
+          "url": "https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB",
+          "hot": 11403978,
           "extra": {
-            "label": 1,
-            "video_count": 1,
+            "video_count": 15,
             "discuss_video_count": 1,
-            "sentence_id": "2844693",
-            "event_time": 1798590466
+            "sentence_id": "2844498",
+            "event_time": 1798585003,
+            "label": 3
           }
         },
         {
           "rank": 3,
-          "title": "节前消费市场热起来了",
-          "url": "https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86",
-          "hot": 11178802,
+          "title": "明年哪些消费能享“国补”",
+          "url": "https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E5%93%AA%E4%BA%9B%E6%B6%88%E8%B4%B9%E8%83%BD%E4%BA%AB%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D",
+          "hot": 11214418,
           "extra": {
-            "video_count": 1,
+            "label": 3,
+            "video_count": 7,
             "discuss_video_count": 1,
-            "sentence_id": "2844159",
-            "event_time": 1798546954
+            "sentence_id": "2844333",
+            "event_time": 1798553632
           }
         },
         {
           "rank": 4,
-          "title": "年末将至请健康请幸福请顺利",
-          "url": "https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E5%B0%86%E8%87%B3%E8%AF%B7%E5%81%A5%E5%BA%B7%E8%AF%B7%E5%B9%B8%E7%A6%8F%E8%AF%B7%E9%A1%BA%E5%88%A9",
-          "hot": 11080589,
+          "title": "古巴驻华大使感谢中方支持",
+          "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E6%84%9F%E8%B0%A2%E4%B8%AD%E6%96%B9%E6%94%AF%E6%8C%81",
+          "hot": 11202033,
           "extra": {
+            "label": 1,
+            "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2843933",
-            "event_time": 1798541923,
-            "label": 3,
-            "video_count": 3
+            "sentence_id": "2844863",
+            "event_time": 1798595151
           }
         },
         {
           "rank": 5,
           "title": "小蛋糕才是糕手跨年硬通货",
           "url": "https://www.douyin.com/search/%E5%B0%8F%E8%9B%8B%E7%B3%95%E6%89%8D%E6%98%AF%E7%B3%95%E6%89%8B%E8%B7%A8%E5%B9%B4%E7%A1%AC%E9%80%9A%E8%B4%A7",
-          "hot": 10491491,
+          "hot": 10612415,
           "extra": {
             "label": 8,
             "video_count": 3,
@@ -218,74 +223,74 @@
         },
         {
           "rank": 6,
-          "title": "2026不扫兴2027更尽兴",
-          "url": "https://www.douyin.com/search/2026%E4%B8%8D%E6%89%AB%E5%85%B42027%E6%9B%B4%E5%B0%BD%E5%85%B4",
-          "hot": 10390417,
+          "title": "年末将至请健康请幸福请顺利",
+          "url": "https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E5%B0%86%E8%87%B3%E8%AF%B7%E5%81%A5%E5%BA%B7%E8%AF%B7%E5%B9%B8%E7%A6%8F%E8%AF%B7%E9%A1%BA%E5%88%A9",
+          "hot": 10507621,
           "extra": {
-            "event_time": 1798513328,
+            "sentence_id": "2843933",
+            "event_time": 1798541923,
             "label": 3,
-            "video_count": 4,
-            "discuss_video_count": 1,
-            "sentence_id": "2842530"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "AI诗人演唱会你听过吗",
-          "url": "https://www.douyin.com/search/AI%E8%AF%97%E4%BA%BA%E6%BC%94%E5%94%B1%E4%BC%9A%E4%BD%A0%E5%90%AC%E8%BF%87%E5%90%97",
-          "hot": 9050052,
-          "extra": {
-            "discuss_video_count": 1,
-            "sentence_id": "2842720",
-            "event_time": 1798517380,
-            "label": 3,
-            "video_count": 1
-          }
-        },
-        {
-          "rank": 8,
-          "title": "运动员年度总结时间到",
-          "url": "https://www.douyin.com/search/%E8%BF%90%E5%8A%A8%E5%91%98%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E6%97%B6%E9%97%B4%E5%88%B0",
-          "hot": 8773332,
-          "extra": {
-            "label": 17,
-            "video_count": 5,
-            "discuss_video_count": 1,
-            "sentence_id": "2843765",
-            "event_time": 1798538073
-          }
-        },
-        {
-          "rank": 9,
-          "title": "广西交规原来有这么多惩罚方式",
-          "url": "https://www.douyin.com/search/%E5%B9%BF%E8%A5%BF%E4%BA%A4%E8%A7%84%E5%8E%9F%E6%9D%A5%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E6%83%A9%E7%BD%9A%E6%96%B9%E5%BC%8F",
-          "hot": 8763178,
-          "extra": {
-            "sentence_id": "2843937",
-            "event_time": 1798542027,
-            "label": 3,
-            "video_count": 2,
+            "video_count": 3,
             "discuss_video_count": 1
           }
         },
         {
-          "rank": 10,
-          "title": "总结一下我的年度旅游穿搭",
-          "url": "https://www.douyin.com/search/%E6%80%BB%E7%BB%93%E4%B8%80%E4%B8%8B%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%97%85%E6%B8%B8%E7%A9%BF%E6%90%AD",
-          "hot": 8389735,
+          "rank": 7,
+          "title": "2026不扫兴2027更尽兴",
+          "url": "https://www.douyin.com/search/2026%E4%B8%8D%E6%89%AB%E5%85%B42027%E6%9B%B4%E5%B0%BD%E5%85%B4",
+          "hot": 9391791,
           "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2842530",
+            "event_time": 1798513328,
+            "video_count": 4
+          }
+        },
+        {
+          "rank": 8,
+          "title": "AI诗人演唱会你听过吗",
+          "url": "https://www.douyin.com/search/AI%E8%AF%97%E4%BA%BA%E6%BC%94%E5%94%B1%E4%BC%9A%E4%BD%A0%E5%90%AC%E8%BF%87%E5%90%97",
+          "hot": 9254187,
+          "extra": {
+            "label": 3,
+            "video_count": 1,
+            "discuss_video_count": 1,
+            "sentence_id": "2842720",
+            "event_time": 1798517380
+          }
+        },
+        {
+          "rank": 9,
+          "title": "淡人专属的韩系松弛感穿搭",
+          "url": "https://www.douyin.com/search/%E6%B7%A1%E4%BA%BA%E4%B8%93%E5%B1%9E%E7%9A%84%E9%9F%A9%E7%B3%BB%E6%9D%BE%E5%BC%9B%E6%84%9F%E7%A9%BF%E6%90%AD",
+          "hot": 9087063,
+          "extra": {
+            "event_time": 1798507871,
             "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2840480",
-            "event_time": 1798437806
+            "sentence_id": "2842252"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "大使看中国山海共赴约",
+          "url": "https://www.douyin.com/search/%E5%A4%A7%E4%BD%BF%E7%9C%8B%E4%B8%AD%E5%9B%BD%E5%B1%B1%E6%B5%B7%E5%85%B1%E8%B5%B4%E7%BA%A6",
+          "hot": 8952472,
+          "extra": {
+            "label": 1,
+            "video_count": 5,
+            "discuss_video_count": 1,
+            "sentence_id": "2845017",
+            "event_time": 1798597368
           }
         },
         {
           "rank": 11,
           "title": "2027春晚分会场官宣",
           "url": "https://www.douyin.com/search/2027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%AE%98%E5%AE%A3",
-          "hot": 7819406,
+          "hot": 8833681,
           "extra": {
+            "label": 3,
             "video_count": 14,
             "discuss_video_count": 1,
             "sentence_id": "2843220",
@@ -294,21 +299,35 @@
         },
         {
           "rank": 12,
-          "title": "人类是由大辣椒进化而来的",
-          "url": "https://www.douyin.com/search/%E4%BA%BA%E7%B1%BB%E6%98%AF%E7%94%B1%E5%A4%A7%E8%BE%A3%E6%A4%92%E8%BF%9B%E5%8C%96%E8%80%8C%E6%9D%A5%E7%9A%84",
-          "hot": 7777296,
+          "title": "运动员年度总结时间到",
+          "url": "https://www.douyin.com/search/%E8%BF%90%E5%8A%A8%E5%91%98%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E6%97%B6%E9%97%B4%E5%88%B0",
+          "hot": 8454900,
           "extra": {
+            "event_time": 1798538073,
+            "label": 17,
+            "video_count": 5,
             "discuss_video_count": 1,
-            "sentence_id": "2842572",
-            "event_time": 1798514268,
-            "video_count": 3
+            "sentence_id": "2843765"
           }
         },
         {
           "rank": 13,
+          "title": "愤怒的小鸟游戏上线",
+          "url": "https://www.douyin.com/search/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F%E6%B8%B8%E6%88%8F%E4%B8%8A%E7%BA%BF",
+          "hot": 7802617,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2844983",
+            "event_time": 1798597041,
+            "label": 1,
+            "video_count": 5
+          }
+        },
+        {
+          "rank": 14,
           "title": "看美顺与长生流幸福的泪",
           "url": "https://www.douyin.com/search/%E7%9C%8B%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E6%B5%81%E5%B9%B8%E7%A6%8F%E7%9A%84%E6%B3%AA",
-          "hot": 7747038,
+          "hot": 7771368,
           "extra": {
             "label": 5,
             "video_count": 3,
@@ -318,10 +337,61 @@
           }
         },
         {
-          "rank": 14,
+          "rank": 15,
+          "title": "做我的猫转场挑战",
+          "url": "https://www.douyin.com/search/%E5%81%9A%E6%88%91%E7%9A%84%E7%8C%AB%E8%BD%AC%E5%9C%BA%E6%8C%91%E6%88%98",
+          "hot": 7766359,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2842462",
+            "event_time": 1798511856,
+            "label": 9,
+            "video_count": 10
+          }
+        },
+        {
+          "rank": 16,
+          "title": "我的2026再见啦",
+          "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%842026%E5%86%8D%E8%A7%81%E5%95%A6",
+          "hot": 7759039,
+          "extra": {
+            "label": 9,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2843776",
+            "event_time": 1798538354
+          }
+        },
+        {
+          "rank": 17,
+          "title": "广西交规原来有这么多惩罚方式",
+          "url": "https://www.douyin.com/search/%E5%B9%BF%E8%A5%BF%E4%BA%A4%E8%A7%84%E5%8E%9F%E6%9D%A5%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E6%83%A9%E7%BD%9A%E6%96%B9%E5%BC%8F",
+          "hot": 7749223,
+          "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2843937",
+            "event_time": 1798542027,
+            "video_count": 2
+          }
+        },
+        {
+          "rank": 18,
+          "title": "长生永远在为美顺准备惊喜",
+          "url": "https://www.douyin.com/search/%E9%95%BF%E7%94%9F%E6%B0%B8%E8%BF%9C%E5%9C%A8%E4%B8%BA%E7%BE%8E%E9%A1%BA%E5%87%86%E5%A4%87%E6%83%8A%E5%96%9C",
+          "hot": 7746108,
+          "extra": {
+            "sentence_id": "2844097",
+            "event_time": 1798546278,
+            "label": 5,
+            "video_count": 3,
+            "discuss_video_count": 1
+          }
+        },
+        {
+          "rank": 19,
           "title": "迎接更好的明天",
           "url": "https://www.douyin.com/search/%E8%BF%8E%E6%8E%A5%E6%9B%B4%E5%A5%BD%E7%9A%84%E6%98%8E%E5%A4%A9",
-          "hot": 7736601,
+          "hot": 7727666,
           "extra": {
             "label": 9,
             "video_count": 10,
@@ -331,81 +401,16 @@
           }
         },
         {
-          "rank": 15,
-          "title": "做我的猫转场挑战",
-          "url": "https://www.douyin.com/search/%E5%81%9A%E6%88%91%E7%9A%84%E7%8C%AB%E8%BD%AC%E5%9C%BA%E6%8C%91%E6%88%98",
-          "hot": 7733917,
-          "extra": {
-            "label": 9,
-            "video_count": 10,
-            "discuss_video_count": 1,
-            "sentence_id": "2842462",
-            "event_time": 1798511856
-          }
-        },
-        {
-          "rank": 16,
-          "title": "美顺和婆婆好暖心的相处",
-          "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E5%92%8C%E5%A9%86%E5%A9%86%E5%A5%BD%E6%9A%96%E5%BF%83%E7%9A%84%E7%9B%B8%E5%A4%84",
-          "hot": 7730945,
-          "extra": {
-            "sentence_id": "2843706",
-            "event_time": 1798537127,
-            "label": 5,
-            "video_count": 3,
-            "discuss_video_count": 1
-          }
-        },
-        {
-          "rank": 17,
-          "title": "长生永远在为美顺准备惊喜",
-          "url": "https://www.douyin.com/search/%E9%95%BF%E7%94%9F%E6%B0%B8%E8%BF%9C%E5%9C%A8%E4%B8%BA%E7%BE%8E%E9%A1%BA%E5%87%86%E5%A4%87%E6%83%8A%E5%96%9C",
-          "hot": 7718004,
-          "extra": {
-            "label": 5,
-            "video_count": 3,
-            "discuss_video_count": 1,
-            "sentence_id": "2844097",
-            "event_time": 1798546278
-          }
-        },
-        {
-          "rank": 18,
+          "rank": 20,
           "title": "展博 我也有勇气跳过很多东西了",
           "url": "https://www.douyin.com/search/%E5%B1%95%E5%8D%9A%20%E6%88%91%E4%B9%9F%E6%9C%89%E5%8B%87%E6%B0%94%E8%B7%B3%E8%BF%87%E5%BE%88%E5%A4%9A%E4%B8%9C%E8%A5%BF%E4%BA%86",
-          "hot": 7710718,
+          "hot": 7723696,
           "extra": {
             "label": 9,
             "video_count": 7,
             "discuss_video_count": 1,
             "sentence_id": "2843362",
             "event_time": 1798530760
-          }
-        },
-        {
-          "rank": 19,
-          "title": "下周的事我们明年再聊",
-          "url": "https://www.douyin.com/search/%E4%B8%8B%E5%91%A8%E7%9A%84%E4%BA%8B%E6%88%91%E4%BB%AC%E6%98%8E%E5%B9%B4%E5%86%8D%E8%81%8A",
-          "hot": 7709930,
-          "extra": {
-            "label": 9,
-            "video_count": 10,
-            "discuss_video_count": 1,
-            "sentence_id": "2841528",
-            "event_time": 1798462068
-          }
-        },
-        {
-          "rank": 20,
-          "title": "我的2026再见啦",
-          "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%842026%E5%86%8D%E8%A7%81%E5%95%A6",
-          "hot": 7708114,
-          "extra": {
-            "label": 9,
-            "video_count": 10,
-            "discuss_video_count": 1,
-            "sentence_id": "2843776",
-            "event_time": 1798538354
           }
         }
       ]
@@ -414,8 +419,8 @@
       "platform": "xiaohongshu",
       "name": "小红书",
       "ok": true,
-      "fetched_at": "2026-12-30T10:15:39.523275662+08:00",
-      "elapsed_ms": 596,
+      "fetched_at": "2026-12-30T11:24:19.174534449+08:00",
+      "elapsed_ms": 441,
       "items": [
         {
           "rank": 1,
