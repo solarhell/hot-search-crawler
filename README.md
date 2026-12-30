@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-30 22:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-30 23:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -31,13 +31,13 @@
 1. [浓眉加盟勇士](https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB) — 1215.3万
 2. [副部级“老虎”倪强被判死缓](https://www.douyin.com/search/%E5%89%AF%E9%83%A8%E7%BA%A7%E2%80%9C%E8%80%81%E8%99%8E%E2%80%9D%E5%80%AA%E5%BC%BA%E8%A2%AB%E5%88%A4%E6%AD%BB%E7%BC%93) — 1210.2万
 3. [普京确认俄导弹误入芬兰](https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%A1%AE%E8%AE%A4%E4%BF%84%E5%AF%BC%E5%BC%B9%E8%AF%AF%E5%85%A5%E8%8A%AC%E5%85%B0) — 1210.2万
-4. [追梦结束14年勇士生涯](https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF) — 1205.7万
-5. [小蛋糕才是糕手跨年硬通货](https://www.douyin.com/search/%E5%B0%8F%E8%9B%8B%E7%B3%95%E6%89%8D%E6%98%AF%E7%B3%95%E6%89%8B%E8%B7%A8%E5%B9%B4%E7%A1%AC%E9%80%9A%E8%B4%A7) — 1189万
-6. [节前消费市场热起来了](https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86) — 1170.9万
-7. [黄金涨破3600美元](https://www.douyin.com/search/%E9%BB%84%E9%87%91%E6%B6%A8%E7%A0%B43600%E7%BE%8E%E5%85%83) — 1161.3万
-8. [浙BA台州94:81宁海](https://www.douyin.com/search/%E6%B5%99BA%E5%8F%B0%E5%B7%9E94:81%E5%AE%81%E6%B5%B7) — 1160.8万
-9. [明年哪些消费能享“国补”](https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E5%93%AA%E4%BA%9B%E6%B6%88%E8%B4%B9%E8%83%BD%E4%BA%AB%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D) — 1152.7万
-10. [过年气氛组炒货已就位](https://www.douyin.com/search/%E8%BF%87%E5%B9%B4%E6%B0%94%E6%B0%9B%E7%BB%84%E7%82%92%E8%B4%A7%E5%B7%B2%E5%B0%B1%E4%BD%8D) — 1134.2万
+4. [总台央视跨年晚会来了](https://www.douyin.com/search/%E6%80%BB%E5%8F%B0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%9D%A5%E4%BA%86) — 1207.7万
+5. [追梦结束14年勇士生涯](https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF) — 1205.7万
+6. [小蛋糕才是糕手跨年硬通货](https://www.douyin.com/search/%E5%B0%8F%E8%9B%8B%E7%B3%95%E6%89%8D%E6%98%AF%E7%B3%95%E6%89%8B%E8%B7%A8%E5%B9%B4%E7%A1%AC%E9%80%9A%E8%B4%A7) — 1189万
+7. [节前消费市场热起来了](https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86) — 1170.9万
+8. [黄金涨破3600美元](https://www.douyin.com/search/%E9%BB%84%E9%87%91%E6%B6%A8%E7%A0%B43600%E7%BE%8E%E5%85%83) — 1161.3万
+9. [浙BA台州94:81宁海](https://www.douyin.com/search/%E6%B5%99BA%E5%8F%B0%E5%B7%9E94:81%E5%AE%81%E6%B5%B7) — 1160.8万
+10. [明年哪些消费能享“国补”](https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E5%93%AA%E4%BA%9B%E6%B6%88%E8%B4%B9%E8%83%BD%E4%BA%AB%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D) — 1152.7万
 
 ### 小红书
 
