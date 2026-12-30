@@ -11,17 +11,17 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-30 16:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-30 17:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [中美日韩APP下载量排名变化](https://s.weibo.com/weibo?q=%E4%B8%AD%E7%BE%8E%E6%97%A5%E9%9F%A9APP%E4%B8%8B%E8%BD%BD%E9%87%8F%E6%8E%92%E5%90%8D%E5%8F%98%E5%8C%96) — 238万 · 新
 2. [多国提醒民众备现金](https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91%23) — 174.9万 · 新
 3. [央视跨年阵容官宣](https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3) — 160.8万 · 新
-4. [浓眉勇士](https://s.weibo.com/weibo?q=%23%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB%23) — 117.1万 · 新
-5. [国补](https://s.weibo.com/weibo?q=%E5%9B%BD%E8%A1%A5) — 115.7万 · 热
-6. [17岁女孩汤泉馆过夜遭陌生男爬床](https://s.weibo.com/weibo?q=%2317%E5%B2%81%E5%A5%B3%E5%AD%A9%E6%B1%A4%E6%B3%89%E9%A6%86%E8%BF%87%E5%A4%9C%E9%81%AD%E9%99%8C%E7%94%9F%E7%94%B7%E7%88%AC%E5%BA%8A%23) — 115.5万 · 新
-7. [白虎宫百万吞咽功能受损](https://s.weibo.com/weibo?q=%23%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E5%90%9E%E5%92%BD%E5%8A%9F%E8%83%BD%E5%8F%97%E6%8D%9F%23) — 113.4万 · 新
+4. [白虎宫百万吞咽功能受损](https://s.weibo.com/weibo?q=%23%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E5%90%9E%E5%92%BD%E5%8A%9F%E8%83%BD%E5%8F%97%E6%8D%9F%23) — 139.3万 · 新
+5. [浓眉勇士](https://s.weibo.com/weibo?q=%23%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB%23) — 117.1万 · 新
+6. [国补](https://s.weibo.com/weibo?q=%E5%9B%BD%E8%A1%A5) — 115.7万 · 热
+7. [17岁女孩汤泉馆过夜遭陌生男爬床](https://s.weibo.com/weibo?q=%2317%E5%B2%81%E5%A5%B3%E5%AD%A9%E6%B1%A4%E6%B3%89%E9%A6%86%E8%BF%87%E5%A4%9C%E9%81%AD%E9%99%8C%E7%94%9F%E7%94%B7%E7%88%AC%E5%BA%8A%23) — 115.5万 · 新
 8. [长生被儿子嫌弃是傻子](https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%94%9F%E8%A2%AB%E5%84%BF%E5%AD%90%E5%AB%8C%E5%BC%83%E6%98%AF%E5%82%BB%E5%AD%90%23) — 109.5万 · 新
 9. [美顺与长生](https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F) — 102.1万 · 新
 10. [china热词照见开放中国](https://s.weibo.com/weibo?q=%23china%E7%83%AD%E8%AF%8D%E7%85%A7%E8%A7%81%E5%BC%80%E6%94%BE%E4%B8%AD%E5%9B%BD%23) — 101.4万 · 新
@@ -37,7 +37,7 @@
 7. [黄金涨破3600美元](https://www.douyin.com/search/%E9%BB%84%E9%87%91%E6%B6%A8%E7%A0%B43600%E7%BE%8E%E5%85%83) — 1161.3万
 8. [浙BA台州94:81宁海](https://www.douyin.com/search/%E6%B5%99BA%E5%8F%B0%E5%B7%9E94:81%E5%AE%81%E6%B5%B7) — 1160.8万
 9. [明年哪些消费能享“国补”](https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E5%93%AA%E4%BA%9B%E6%B6%88%E8%B4%B9%E8%83%BD%E4%BA%AB%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D) — 1152.7万
-10. [古巴驻华大使感谢中方支持](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E6%84%9F%E8%B0%A2%E4%B8%AD%E6%96%B9%E6%94%AF%E6%8C%81) — 1130.4万
+10. [过年气氛组炒货已就位](https://www.douyin.com/search/%E8%BF%87%E5%B9%B4%E6%B0%94%E6%B0%9B%E7%BB%84%E7%82%92%E8%B4%A7%E5%B7%B2%E5%B0%B1%E4%BD%8D) — 1134.2万
 
 ### 小红书
 
