@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-31 19:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-31 20:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [跨年节目单](https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95) — 269.6万 · 新
-2. [吴宜泽成为世界第一后的采访](https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E4%B8%BA%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E5%90%8E%E7%9A%84%E9%87%87%E8%AE%BF%23) — 215.1万 · 新
-3. [2027新年贺词](https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23) — 198.6万 · 热
-4. [策划小米SU7对撞测试博主获刑](https://s.weibo.com/weibo?q=%23%E7%AD%96%E5%88%92%E5%B0%8F%E7%B1%B3SU7%E5%AF%B9%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E8%8E%B7%E5%88%91%23) — 144.7万 · 新
-5. [车主喊话李斌回应十年前承诺](https://s.weibo.com/weibo?q=%23%E8%BD%A6%E4%B8%BB%E5%96%8A%E8%AF%9D%E6%9D%8E%E6%96%8C%E5%9B%9E%E5%BA%94%E5%8D%81%E5%B9%B4%E5%89%8D%E6%89%BF%E8%AF%BA%23) — 114.9万 · 新
-6. [吴宜泽目前世界排名第一](https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E7%9B%AE%E5%89%8D%E4%B8%96%E7%95%8C%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80%23) — 113.5万 · 热
-7. [圣枪哥回归天霸](https://s.weibo.com/weibo?q=%E5%9C%A3%E6%9E%AA%E5%93%A5%E5%9B%9E%E5%BD%92%E5%A4%A9%E9%9C%B8) — 107.4万 · 新
-8. [这种后背痛不是肩周炎是心梗](https://s.weibo.com/weibo?q=%23%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97%23) — 106.7万 · 新
-9. [现在就出发](https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91) — 94.2万 · 热
-10. [跨年文案](https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88) — 93.2万 · 新
+1. [2027新年贺词](https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23) — 314.2万 · 热
+2. [湖南卫视跨年演唱会](https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A) — 279.3万 · 新
+3. [跨年节目单](https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95) — 269.6万 · 新
+4. [带上2026的底气奔向2027](https://s.weibo.com/weibo?q=%23%E5%B8%A6%E4%B8%8A2026%E7%9A%84%E5%BA%95%E6%B0%94%E5%A5%94%E5%90%912027%23) — 234万
+5. [祝大家三阳开泰四时呈祥](https://s.weibo.com/weibo?q=%23%E7%A5%9D%E5%A4%A7%E5%AE%B6%E4%B8%89%E9%98%B3%E5%BC%80%E6%B3%B0%E5%9B%9B%E6%97%B6%E5%91%88%E7%A5%A5%23) — 219.6万 · 新
+6. [央视跨晚节目单堪比春晚](https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E6%99%9A%E8%8A%82%E7%9B%AE%E5%8D%95%E5%A0%AA%E6%AF%94%E6%98%A5%E6%99%9A%23) — 219.1万 · 新
+7. [吴宜泽成为世界第一后的采访](https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E4%B8%BA%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E5%90%8E%E7%9A%84%E9%87%87%E8%AE%BF%23) — 215.1万 · 新
+8. [跨年文案](https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88) — 161.4万 · 新
+9. [江苏卫视跨年](https://s.weibo.com/weibo?q=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4) — 159.3万 · 新
+10. [策划小米SU7对撞测试博主获刑](https://s.weibo.com/weibo?q=%23%E7%AD%96%E5%88%92%E5%B0%8F%E7%B1%B3SU7%E5%AF%B9%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E8%8E%B7%E5%88%91%23) — 144.7万 · 新
 
 ### 抖音
 
-1. [总台央视跨年晚会来了](https://www.douyin.com/search/%E6%80%BB%E5%8F%B0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%9D%A5%E4%BA%86) — 1209.3万
-2. [习近平向大家致以美好的祝福](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%91%E5%A4%A7%E5%AE%B6%E8%87%B4%E4%BB%A5%E7%BE%8E%E5%A5%BD%E7%9A%84%E7%A5%9D%E7%A6%8F) — 1208.5万
-3. [2027全国两会召开时间](https://www.douyin.com/search/2027%E5%85%A8%E5%9B%BD%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E6%97%B6%E9%97%B4) — 1192.6万
-4. [幸福需要大家一起创造和守护](https://www.douyin.com/search/%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4) — 1176.6万
-5. [节前消费市场热起来了](https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86) — 1175.4万
-6. [2026年最后一天](https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9) — 1152.6万
-7. [明年“国补”继续](https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E7%BB%A7%E7%BB%AD) — 1143.9万
-8. [利物浦5:2逆转维拉](https://www.douyin.com/search/%E5%88%A9%E7%89%A9%E6%B5%A65:2%E9%80%86%E8%BD%AC%E7%BB%B4%E6%8B%89) — 1140.1万
-9. [俄美商定1月举行乌克兰问题谈判](https://www.douyin.com/search/%E4%BF%84%E7%BE%8E%E5%95%86%E5%AE%9A1%E6%9C%88%E4%B8%BE%E8%A1%8C%E4%B9%8C%E5%85%8B%E5%85%B0%E9%97%AE%E9%A2%98%E8%B0%88%E5%88%A4) — 1134.2万
-10. [中方在安理会上驳斥美方造谣抹黑](https://www.douyin.com/search/%E4%B8%AD%E6%96%B9%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E4%B8%8A%E9%A9%B3%E6%96%A5%E7%BE%8E%E6%96%B9%E9%80%A0%E8%B0%A3%E6%8A%B9%E9%BB%91) — 1133万
+1. [查收习近平主席的新年祝福](https://www.douyin.com/search/%E6%9F%A5%E6%94%B6%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F) — 1240.4万
+2. [习近平：努力建设世界一流军队](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%EF%BC%9A%E5%8A%AA%E5%8A%9B%E5%BB%BA%E8%AE%BE%E4%B8%96%E7%95%8C%E4%B8%80%E6%B5%81%E5%86%9B%E9%98%9F) — 1211.2万
+3. [总台央视跨年晚会来了](https://www.douyin.com/search/%E6%80%BB%E5%8F%B0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%9D%A5%E4%BA%86) — 1209.3万
+4. [习近平向大家致以美好的祝福](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%91%E5%A4%A7%E5%AE%B6%E8%87%B4%E4%BB%A5%E7%BE%8E%E5%A5%BD%E7%9A%84%E7%A5%9D%E7%A6%8F) — 1208.5万
+5. [节前消费市场热起来了](https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86) — 1196.2万
+6. [2027全国两会召开时间](https://www.douyin.com/search/2027%E5%85%A8%E5%9B%BD%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E6%97%B6%E9%97%B4) — 1192.6万
+7. [新年贺词的暖心话](https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E7%9A%84%E6%9A%96%E5%BF%83%E8%AF%9D) — 1184.9万
+8. [幸福需要大家一起创造和守护](https://www.douyin.com/search/%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4) — 1176.6万
+9. [2026年最后一天](https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9) — 1152.6万
+10. [明年“国补”继续](https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E7%BB%A7%E7%BB%AD) — 1143.9万
 
 ### 小红书
 
