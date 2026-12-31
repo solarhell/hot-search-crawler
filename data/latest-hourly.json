@@ -1,149 +1,146 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T20:24:16.578369926+08:00",
+  "generated_at": "2026-12-31T21:24:21.721424238+08:00",
   "timezone": "Asia/Shanghai",
   "boards": [
     {
       "platform": "weibo",
       "name": "微博",
       "ok": true,
-      "fetched_at": "2026-12-31T20:24:17.80126849+08:00",
-      "elapsed_ms": 1222,
+      "fetched_at": "2026-12-31T21:24:22.6177546+08:00",
+      "elapsed_ms": 896,
       "items": [
         {
           "rank": 1,
           "title": "2027新年贺词",
           "url": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23",
-          "hot": 3142002,
-          "tag": "热"
+          "hot": 1499143
         },
         {
           "rank": 2,
           "title": "湖南卫视跨年演唱会",
           "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "hot": 2792833,
-          "tag": "新"
-        },
-        {
-          "rank": 3,
-          "title": "带上2026的底气奔向2027",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E4%B8%8A2026%E7%9A%84%E5%BA%95%E6%B0%94%E5%A5%94%E5%90%912027%23",
-          "hot": 2339704
-        },
-        {
-          "rank": 4,
-          "title": "祝大家三阳开泰四时呈祥",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9D%E5%A4%A7%E5%AE%B6%E4%B8%89%E9%98%B3%E5%BC%80%E6%B3%B0%E5%9B%9B%E6%97%B6%E5%91%88%E7%A5%A5%23",
-          "hot": 2195641,
-          "tag": "新"
-        },
-        {
-          "rank": 5,
-          "title": "央视跨晚节目单堪比春晚",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E6%99%9A%E8%8A%82%E7%9B%AE%E5%8D%95%E5%A0%AA%E6%AF%94%E6%98%A5%E6%99%9A%23",
-          "hot": 2191227,
+          "hot": 1336788,
           "tag": "热"
         },
         {
-          "rank": 6,
+          "rank": 3,
+          "title": "带着热爱和期许奔赴2027",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E5%A5%94%E8%B5%B42027%23",
+          "hot": 1182046,
+          "tag": "新"
+        },
+        {
+          "rank": 4,
           "title": "跨年节目单",
           "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95",
-          "hot": 1752310,
+          "hot": 1028565,
           "tag": "沸"
         },
         {
+          "rank": 5,
+          "title": "湖南跨年开场 赢很大",
+          "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E8%B7%A8%E5%B9%B4%E5%BC%80%E5%9C%BA+%E8%B5%A2%E5%BE%88%E5%A4%A7",
+          "hot": 797543,
+          "tag": "新"
+        },
+        {
+          "rank": 6,
+          "title": "新年贺词全文",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87%23",
+          "hot": 582162
+        },
+        {
           "rank": 7,
-          "title": "跨年文案",
-          "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88",
-          "hot": 1613575
+          "title": "许飞今天好漂亮啊",
+          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E4%BB%8A%E5%A4%A9%E5%A5%BD%E6%BC%82%E4%BA%AE%E5%95%8A",
+          "hot": 579925,
+          "tag": "新"
         },
         {
           "rank": 8,
-          "title": "江苏卫视跨年",
-          "url": "https://s.weibo.com/weibo?q=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4",
-          "hot": 1592898,
-          "tag": "新"
+          "title": "跨年文案",
+          "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88",
+          "hot": 577187
         },
         {
           "rank": 9,
-          "title": "新年贺词全文",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87%23",
-          "hot": 1357016,
-          "tag": "新"
+          "title": "新闻联播",
+          "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E9%97%BB%E8%81%94%E6%92%AD",
+          "hot": 571503
         },
         {
           "rank": 10,
-          "title": "王腾称明年手机价格难以想象",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%85%BE%E7%A7%B0%E6%98%8E%E5%B9%B4%E6%89%8B%E6%9C%BA%E4%BB%B7%E6%A0%BC%E9%9A%BE%E4%BB%A5%E6%83%B3%E8%B1%A1%23",
-          "hot": 1354328,
-          "tag": "新"
+          "title": "希望更多台湾同胞参与祖国统一大业",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B8%8C%E6%9C%9B%E6%9B%B4%E5%A4%9A%E5%8F%B0%E6%B9%BE%E5%90%8C%E8%83%9E%E5%8F%82%E4%B8%8E%E7%A5%96%E5%9B%BD%E7%BB%9F%E4%B8%80%E5%A4%A7%E4%B8%9A%23",
+          "hot": 570317
         },
         {
           "rank": 11,
-          "title": "王俊凯飞碟从天而降",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%BF%8A%E5%87%AF%E9%A3%9E%E7%A2%9F%E4%BB%8E%E5%A4%A9%E8%80%8C%E9%99%8D",
-          "hot": 1351873,
-          "tag": "新"
+          "title": "邓超疯了",
+          "url": "https://s.weibo.com/weibo?q=%E9%82%93%E8%B6%85%E7%96%AF%E4%BA%86",
+          "hot": 10627690,
+          "tag": "爆"
         },
         {
           "rank": 12,
-          "title": "湖南跨年开场 赢很大",
-          "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E8%B7%A8%E5%B9%B4%E5%BC%80%E5%9C%BA+%E8%B5%A2%E5%BE%88%E5%A4%A7",
-          "hot": 1240526,
+          "title": "王俊凯飞碟从天而降",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%BF%8A%E5%87%AF%E9%A3%9E%E7%A2%9F%E4%BB%8E%E5%A4%A9%E8%80%8C%E9%99%8D",
+          "hot": 560466,
           "tag": "新"
         },
         {
           "rank": 13,
-          "title": "东方卫视跨年",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4",
-          "hot": 1135904,
+          "title": "马天宇牵着白小纯 老父亲送儿子出嫁",
+          "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%89%B5%E7%9D%80%E7%99%BD%E5%B0%8F%E7%BA%AF+%E8%80%81%E7%88%B6%E4%BA%B2%E9%80%81%E5%84%BF%E5%AD%90%E5%87%BA%E5%AB%81",
+          "hot": 557311,
           "tag": "新"
         },
         {
           "rank": 14,
-          "title": "明星红包",
-          "url": "https://s.weibo.com/weibo?q=%E6%98%8E%E6%98%9F%E7%BA%A2%E5%8C%85",
-          "hot": 1066771,
-          "tag": "热"
+          "title": "许飞厉娜同台 气氛微妙",
+          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%90%8C%E5%8F%B0+%E6%B0%94%E6%B0%9B%E5%BE%AE%E5%A6%99",
+          "hot": 554479,
+          "tag": "新"
         },
         {
           "rank": 15,
-          "title": "特朗普禁止中国汽车进入美国市场",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA%23",
-          "hot": 939443
+          "title": "祝大家三阳开泰四时呈祥",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9D%E5%A4%A7%E5%AE%B6%E4%B8%89%E9%98%B3%E5%BC%80%E6%B3%B0%E5%9B%9B%E6%97%B6%E5%91%88%E7%A5%A5%23",
+          "hot": 550747
         },
         {
           "rank": 16,
-          "title": "B站跨年晚会",
-          "url": "https://s.weibo.com/weibo?q=B%E7%AB%99%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A",
-          "hot": 829310,
+          "title": "青稚 孩子第一次假唱没经验",
+          "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A+%E5%AD%A9%E5%AD%90%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%81%87%E5%94%B1%E6%B2%A1%E7%BB%8F%E9%AA%8C",
+          "hot": 547710,
           "tag": "新"
         },
         {
           "rank": 17,
-          "title": "苏醒文案",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%8B%8F%E9%86%92%E6%96%87%E6%A1%88%23",
-          "hot": 729970,
+          "title": "浪姐好美 唱好难听",
+          "url": "https://s.weibo.com/weibo?q=%E6%B5%AA%E5%A7%90%E5%A5%BD%E7%BE%8E+%E5%94%B1%E5%A5%BD%E9%9A%BE%E5%90%AC",
+          "hot": 541600,
           "tag": "新"
         },
         {
           "rank": 18,
-          "title": "我国关键核心技术接连突破",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E5%85%B3%E9%94%AE%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF%E6%8E%A5%E8%BF%9E%E7%AA%81%E7%A0%B4%23",
-          "hot": 685450,
-          "tag": "新"
+          "title": "特朗普禁止中国汽车进入美国市场",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA%23",
+          "hot": 538327
         },
         {
           "rank": 19,
-          "title": "Claude帮退33397元机票",
-          "url": "https://s.weibo.com/weibo?q=Claude%E5%B8%AE%E9%80%8033397%E5%85%83%E6%9C%BA%E7%A5%A8",
-          "hot": 671725
+          "title": "厉娜好争气",
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%A5%BD%E4%BA%89%E6%B0%94",
+          "hot": 535958,
+          "tag": "新"
         },
         {
           "rank": 20,
-          "title": "41岁男子回应要当外公了",
-          "url": "https://s.weibo.com/weibo?q=%2341%E5%B2%81%E7%94%B7%E5%AD%90%E5%9B%9E%E5%BA%94%E8%A6%81%E5%BD%93%E5%A4%96%E5%85%AC%E4%BA%86%23",
-          "hot": 662680
+          "title": "Claude帮退33397元机票",
+          "url": "https://s.weibo.com/weibo?q=Claude%E5%B8%AE%E9%80%8033397%E5%85%83%E6%9C%BA%E7%A5%A8",
+          "hot": 528597
         }
       ]
     },
@@ -151,26 +148,26 @@
       "platform": "douyin",
       "name": "抖音",
       "ok": true,
-      "fetched_at": "2026-12-31T20:24:18.070257374+08:00",
-      "elapsed_ms": 1491,
+      "fetched_at": "2026-12-31T21:24:23.117407566+08:00",
+      "elapsed_ms": 1395,
       "items": [
         {
           "rank": 1,
           "title": "查收习近平主席的新年祝福",
           "url": "https://www.douyin.com/search/%E6%9F%A5%E6%94%B6%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F",
-          "hot": 12403930,
+          "hot": 12292365,
           "extra": {
-            "video_count": 2,
             "discuss_video_count": 1,
             "sentence_id": "2849668",
-            "event_time": 1798715264
+            "event_time": 1798715264,
+            "video_count": 2
           }
         },
         {
           "rank": 2,
           "title": "习近平：努力建设世界一流军队",
           "url": "https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%EF%BC%9A%E5%8A%AA%E5%8A%9B%E5%BB%BA%E8%AE%BE%E4%B8%96%E7%95%8C%E4%B8%80%E6%B5%81%E5%86%9B%E9%98%9F",
-          "hot": 12111723,
+          "hot": 12109374,
           "extra": {
             "video_count": 1,
             "discuss_video_count": 1,
@@ -180,34 +177,21 @@
         },
         {
           "rank": 3,
-          "title": "节前消费市场热起来了",
-          "url": "https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86",
-          "hot": 11961611,
+          "title": "带着热爱和期许一起奔赴2027",
+          "url": "https://www.douyin.com/search/%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027",
+          "hot": 12108674,
           "extra": {
-            "label": 3,
             "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2848771",
-            "event_time": 1798699837
+            "sentence_id": "2849937",
+            "event_time": 1798720734
           }
         },
         {
           "rank": 4,
-          "title": "新年贺词的暖心话",
-          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E7%9A%84%E6%9A%96%E5%BF%83%E8%AF%9D",
-          "hot": 11849395,
-          "extra": {
-            "sentence_id": "2849753",
-            "event_time": 1798716276,
-            "video_count": 2,
-            "discuss_video_count": 1
-          }
-        },
-        {
-          "rank": 5,
           "title": "2027全国两会召开时间",
           "url": "https://www.douyin.com/search/2027%E5%85%A8%E5%9B%BD%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E6%97%B6%E9%97%B4",
-          "hot": 10913355,
+          "hot": 11612143,
           "extra": {
             "label": 3,
             "video_count": 6,
@@ -217,112 +201,125 @@
           }
         },
         {
+          "rank": 5,
+          "title": "2026年最后一天",
+          "url": "https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9",
+          "hot": 10923084,
+          "extra": {
+            "event_time": 1798646520,
+            "label": 3,
+            "video_count": 8,
+            "discuss_video_count": 1,
+            "sentence_id": "2847170"
+          }
+        },
+        {
           "rank": 6,
           "title": "2027新年贺词金句",
           "url": "https://www.douyin.com/search/2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5",
-          "hot": 10746891,
+          "hot": 10896435,
           "extra": {
+            "event_time": 1798717374,
             "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2849820",
-            "event_time": 1798717374
+            "sentence_id": "2849820"
           }
         },
         {
           "rank": 7,
-          "title": "幸福需要大家一起创造和守护",
-          "url": "https://www.douyin.com/search/%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4",
-          "hot": 9577001,
+          "title": "新年贺词的暖心话",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E7%9A%84%E6%9A%96%E5%BF%83%E8%AF%9D",
+          "hot": 9567405,
           "extra": {
-            "video_count": 1,
-            "discuss_video_count": 1,
-            "sentence_id": "2849694",
-            "event_time": 1798715570
+            "sentence_id": "2849753",
+            "event_time": 1798716276,
+            "video_count": 2,
+            "discuss_video_count": 1
           }
         },
         {
           "rank": 8,
-          "title": "五星出东方利中国",
-          "url": "https://www.douyin.com/search/%E4%BA%94%E6%98%9F%E5%87%BA%E4%B8%9C%E6%96%B9%E5%88%A9%E4%B8%AD%E5%9B%BD",
-          "hot": 9557468,
+          "title": "新年贺词为啥元旦前夕发",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E4%B8%BA%E5%95%A5%E5%85%83%E6%97%A6%E5%89%8D%E5%A4%95%E5%8F%91",
+          "hot": 9497907,
           "extra": {
-            "sentence_id": "2849667",
-            "event_time": 1798715259,
-            "label": 1,
+            "sentence_id": "2849617",
+            "event_time": 1798714466,
             "video_count": 1,
             "discuss_video_count": 1
           }
         },
         {
           "rank": 9,
-          "title": "新年贺词为啥元旦前夕发",
-          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E4%B8%BA%E5%95%A5%E5%85%83%E6%97%A6%E5%89%8D%E5%A4%95%E5%8F%91",
-          "hot": 9455416,
+          "title": "我的2026年终总结",
+          "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%842026%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93",
+          "hot": 9457086,
           "extra": {
-            "video_count": 1,
+            "video_count": 8,
             "discuss_video_count": 1,
-            "sentence_id": "2849617",
-            "event_time": 1798714466
+            "sentence_id": "2848313",
+            "event_time": 1798690593
           }
         },
         {
           "rank": 10,
-          "title": "用十二颗葡萄打开各地跨年美食",
-          "url": "https://www.douyin.com/search/%E7%94%A8%E5%8D%81%E4%BA%8C%E9%A2%97%E8%91%A1%E8%90%84%E6%89%93%E5%BC%80%E5%90%84%E5%9C%B0%E8%B7%A8%E5%B9%B4%E7%BE%8E%E9%A3%9F",
-          "hot": 9393352,
+          "title": "浙江卫视跨年演唱会",
+          "url": "https://www.douyin.com/search/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hot": 9385943,
           "extra": {
-            "label": 3,
+            "event_time": 1798716733,
+            "label": 1,
             "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2847289",
-            "event_time": 1798672189
+            "sentence_id": "2849776"
           }
         },
         {
           "rank": 11,
           "title": "大家一起喜洋洋手势舞",
           "url": "https://www.douyin.com/search/%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%96%9C%E6%B4%8B%E6%B4%8B%E6%89%8B%E5%8A%BF%E8%88%9E",
-          "hot": 9388883,
+          "hot": 9379853,
           "extra": {
+            "discuss_video_count": 1,
+            "sentence_id": "2844631",
             "event_time": 1798589222,
             "label": 9,
-            "video_count": 6,
-            "discuss_video_count": 1,
-            "sentence_id": "2844631"
+            "video_count": 6
           }
         },
         {
           "rank": 12,
-          "title": "我就这样走向2027",
-          "url": "https://www.douyin.com/search/%E6%88%91%E5%B0%B1%E8%BF%99%E6%A0%B7%E8%B5%B0%E5%90%912027",
-          "hot": 9353455,
+          "title": "用十二颗葡萄打开各地跨年美食",
+          "url": "https://www.douyin.com/search/%E7%94%A8%E5%8D%81%E4%BA%8C%E9%A2%97%E8%91%A1%E8%90%84%E6%89%93%E5%BC%80%E5%90%84%E5%9C%B0%E8%B7%A8%E5%B9%B4%E7%BE%8E%E9%A3%9F",
+          "hot": 9274536,
           "extra": {
+            "sentence_id": "2847289",
+            "event_time": 1798672189,
             "label": 3,
             "video_count": 3,
-            "discuss_video_count": 1,
-            "sentence_id": "2845707",
-            "event_time": 1798611626
+            "discuss_video_count": 1
           }
         },
         {
           "rank": 13,
-          "title": "张杰跨年演唱会直播",
-          "url": "https://www.douyin.com/search/%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E7%9B%B4%E6%92%AD",
-          "hot": 9185742,
+          "title": "元旦高速不免费",
+          "url": "https://www.douyin.com/search/%E5%85%83%E6%97%A6%E9%AB%98%E9%80%9F%E4%B8%8D%E5%85%8D%E8%B4%B9",
+          "hot": 9269098,
           "extra": {
-            "label": 8,
             "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2848416",
-            "event_time": 1798692360
+            "sentence_id": "2847870",
+            "event_time": 1798682761,
+            "label": 3
           }
         },
         {
           "rank": 14,
           "title": "江苏卫视跨年演唱会",
           "url": "https://www.douyin.com/search/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "hot": 9169259,
+          "hot": 9249062,
           "extra": {
+            "label": 3,
             "video_count": 3,
             "discuss_video_count": 1,
             "sentence_id": "2848986",
@@ -331,76 +328,77 @@
         },
         {
           "rank": 15,
-          "title": "2026年度回忆录",
-          "url": "https://www.douyin.com/search/2026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86%E5%BD%95",
-          "hot": 9141187,
+          "title": "2027四川卫视国风跨年夜",
+          "url": "https://www.douyin.com/search/2027%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E5%9B%BD%E9%A3%8E%E8%B7%A8%E5%B9%B4%E5%A4%9C",
+          "hot": 9144958,
           "extra": {
-            "label": 9,
-            "video_count": 10,
+            "event_time": 1798700252,
+            "video_count": 3,
             "discuss_video_count": 1,
-            "sentence_id": "2846523",
-            "event_time": 1798625063
+            "sentence_id": "2848793"
           }
         },
         {
           "rank": 16,
-          "title": "元旦高速不免费",
-          "url": "https://www.douyin.com/search/%E5%85%83%E6%97%A6%E9%AB%98%E9%80%9F%E4%B8%8D%E5%85%8D%E8%B4%B9",
-          "hot": 9119754,
+          "title": "2026这本书读到了结尾",
+          "url": "https://www.douyin.com/search/2026%E8%BF%99%E6%9C%AC%E4%B9%A6%E8%AF%BB%E5%88%B0%E4%BA%86%E7%BB%93%E5%B0%BE",
+          "hot": 9106646,
           "extra": {
-            "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2847870",
-            "event_time": 1798682761
+            "sentence_id": "2848199",
+            "event_time": 1798687835,
+            "video_count": 10
           }
         },
         {
           "rank": 17,
-          "title": "2027四川卫视国风跨年夜",
-          "url": "https://www.douyin.com/search/2027%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E5%9B%BD%E9%A3%8E%E8%B7%A8%E5%B9%B4%E5%A4%9C",
-          "hot": 9086321,
+          "title": "用BoomClap迎接2027",
+          "url": "https://www.douyin.com/search/%E7%94%A8BoomClap%E8%BF%8E%E6%8E%A52027",
+          "hot": 9105570,
           "extra": {
-            "sentence_id": "2848793",
-            "event_time": 1798700252,
-            "video_count": 3,
-            "discuss_video_count": 1
+            "label": 9,
+            "video_count": 10,
+            "discuss_video_count": 1,
+            "sentence_id": "2847168",
+            "event_time": 1798644368
           }
         },
         {
           "rank": 18,
-          "title": "2026年最后一天",
-          "url": "https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9",
-          "hot": 8898825,
+          "title": "一栗小莎子谈患癌后心路变化",
+          "url": "https://www.douyin.com/search/%E4%B8%80%E6%A0%97%E5%B0%8F%E8%8E%8E%E5%AD%90%E8%B0%88%E6%82%A3%E7%99%8C%E5%90%8E%E5%BF%83%E8%B7%AF%E5%8F%98%E5%8C%96",
+          "hot": 9090361,
           "extra": {
-            "event_time": 1798646520,
-            "video_count": 8,
+            "video_count": 6,
             "discuss_video_count": 1,
-            "sentence_id": "2847170"
+            "sentence_id": "2849044",
+            "event_time": 1798704481
           }
         },
         {
           "rank": 19,
-          "title": "一栗小莎子谈患癌后心路变化",
-          "url": "https://www.douyin.com/search/%E4%B8%80%E6%A0%97%E5%B0%8F%E8%8E%8E%E5%AD%90%E8%B0%88%E6%82%A3%E7%99%8C%E5%90%8E%E5%BF%83%E8%B7%AF%E5%8F%98%E5%8C%96",
-          "hot": 8859024,
+          "title": "李荣浩广州演唱会",
+          "url": "https://www.douyin.com/search/%E6%9D%8E%E8%8D%A3%E6%B5%A9%E5%B9%BF%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hot": 9069052,
           "extra": {
-            "event_time": 1798704481,
+            "event_time": 1798712972,
             "label": 1,
-            "video_count": 6,
+            "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2849044"
+            "sentence_id": "2849579"
           }
         },
         {
           "rank": 20,
-          "title": "我的2026年终总结",
-          "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%842026%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93",
-          "hot": 8822408,
+          "title": "张杰跨年演唱会直播",
+          "url": "https://www.douyin.com/search/%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E7%9B%B4%E6%92%AD",
+          "hot": 8978517,
           "extra": {
-            "video_count": 8,
+            "event_time": 1798692360,
+            "label": 8,
+            "video_count": 1,
             "discuss_video_count": 1,
-            "sentence_id": "2848313",
-            "event_time": 1798690593
+            "sentence_id": "2848416"
           }
         }
       ]
@@ -409,8 +407,8 @@
       "platform": "xiaohongshu",
       "name": "小红书",
       "ok": false,
-      "fetched_at": "2026-12-31T20:24:17.165994497+08:00",
-      "elapsed_ms": 587,
+      "fetched_at": "2026-12-31T21:24:22.211197869+08:00",
+      "elapsed_ms": 489,
       "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
       "items": []
     }
