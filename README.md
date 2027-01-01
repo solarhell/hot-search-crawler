@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2027-01-01 10:10**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2027-01-01 11:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -24,7 +24,7 @@
 7. [湖南卫视30年母带](https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%8630%E5%B9%B4%E6%AF%8D%E5%B8%A6) — 138.2万 · 晚会
 8. [马天宇晒后会友期合照](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E6%99%92%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%90%88%E7%85%A7%23) — 137.2万 · 新
 9. [新年红包](https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E7%BA%A2%E5%8C%85) — 104.2万 · 新
-10. [跨年演唱会各卫视收视率](https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87%23) — 99.2万 · 新
+10. [跨年演唱会各卫视收视率](https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87%23) — 102.8万 · 新
 
 ### 抖音
 
