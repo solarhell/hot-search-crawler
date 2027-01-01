@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2027-01-01 23:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2027-01-02 00:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [新年快乐](https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90) — 1449.3万 · 爆
-2. [肖战ending美成啥样了](https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98ending%E7%BE%8E%E6%88%90%E5%95%A5%E6%A0%B7%E4%BA%86) — 948.4万 · 爆
-3. [鞠婧祎公主切 少女暴君](https://s.weibo.com/weibo?q=%E9%9E%A0%E5%A9%A7%E7%A5%8E%E5%85%AC%E4%B8%BB%E5%88%87+%E5%B0%91%E5%A5%B3%E6%9A%B4%E5%90%9B) — 717.8万 · 爆
-4. [2027新年贺词](https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23) — 222.8万
-5. [2027新年贺词金句](https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%23) — 167.2万
-6. [2027壁纸](https://s.weibo.com/weibo?q=2027%E5%A3%81%E7%BA%B8) — 147.8万 · 新
-7. [湖南卫视30年母带](https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%8630%E5%B9%B4%E6%AF%8D%E5%B8%A6) — 138.2万 · 晚会
-8. [马天宇晒后会友期合照](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E6%99%92%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%90%88%E7%85%A7%23) — 137.2万 · 新
-9. [新年红包](https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E7%BA%A2%E5%8C%85) — 104.2万 · 新
-10. [跨年演唱会各卫视收视率](https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87%23) — 102.8万 · 新
+1. [3.5亿台iPhone或面临威胁](https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23) — 91.2万
+2. [129万抗癌针纳入医保后患者自付10万](https://s.weibo.com/weibo?q=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87%23) — 67.3万
+3. [2027万事可期](https://s.weibo.com/weibo?q=%232027%E4%B8%87%E4%BA%8B%E5%8F%AF%E6%9C%9F%23) — 67.2万
+4. [贾玲隔两三天才回刘德华微信](https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E9%9A%94%E4%B8%A4%E4%B8%89%E5%A4%A9%E6%89%8D%E5%9B%9E%E5%88%98%E5%BE%B7%E5%8D%8E%E5%BE%AE%E4%BF%A1%23) — 67.2万 · 新
+5. [复仇者联盟5泄露](https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E6%B3%84%E9%9C%B2) — 67.1万 · 电影
+6. [皮卡晨50万年薪入职新景区](https://s.weibo.com/weibo?q=%23%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA%23) — 67万 · 新
+7. [大爷爆米花机崩咖啡豆崩上瘾](https://s.weibo.com/weibo?q=%23%E5%A4%A7%E7%88%B7%E7%88%86%E7%B1%B3%E8%8A%B1%E6%9C%BA%E5%B4%A9%E5%92%96%E5%95%A1%E8%B1%86%E5%B4%A9%E4%B8%8A%E7%98%BE%23) — 66.8万 · 新
+8. [哈利波特剧版](https://s.weibo.com/weibo?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%89%A7%E7%89%88) — 66.7万 · 剧集
+9. [明日乐园](https://s.weibo.com/weibo?q=%E6%98%8E%E6%97%A5%E4%B9%90%E5%9B%AD) — 66.6万 · 剧集
+10. [蔡磊7年全年无休拼出20年工作量](https://s.weibo.com/weibo?q=%23%E8%94%A1%E7%A3%8A7%E5%B9%B4%E5%85%A8%E5%B9%B4%E6%97%A0%E4%BC%91%E6%8B%BC%E5%87%BA20%E5%B9%B4%E5%B7%A5%E4%BD%9C%E9%87%8F%23) — 66.5万 · 新
 
 ### 抖音
 
-1. [查收习近平主席的新年祝福](https://www.douyin.com/search/%E6%9F%A5%E6%94%B6%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F) — 1200.2万
-2. [2026硬核成绩单](https://www.douyin.com/search/2026%E7%A1%AC%E6%A0%B8%E6%88%90%E7%BB%A9%E5%8D%95) — 1183.6万
-3. [军人家属证正式启用](https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8) — 1179.6万
-4. [习近平：努力建设世界一流军队](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%EF%BC%9A%E5%8A%AA%E5%8A%9B%E5%BB%BA%E8%AE%BE%E4%B8%96%E7%95%8C%E4%B8%80%E6%B5%81%E5%86%9B%E9%98%9F) — 1168.3万
-5. [足迹2026](https://www.douyin.com/search/%E8%B6%B3%E8%BF%B92026) — 1146.9万
-6. [山东高速收获CBA新年首胜](https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E9%AB%98%E9%80%9F%E6%94%B6%E8%8E%B7CBA%E6%96%B0%E5%B9%B4%E9%A6%96%E8%83%9C) — 1121.2万
-7. [羊年当然要做小羊美甲](https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E5%BD%93%E7%84%B6%E8%A6%81%E5%81%9A%E5%B0%8F%E7%BE%8A%E7%BE%8E%E7%94%B2) — 1114.5万
-8. [辞旧迎新的最美画卷](https://www.douyin.com/search/%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7) — 1111.2万
-9. [2027年的第一条祝福](https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F) — 1108万
-10. [幸福需要大家一起创造和守护](https://www.douyin.com/search/%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4) — 1107.9万
+1. [军人家属证正式启用](https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8) — 1204.3万
+2. [北京首钢95:78上海久事](https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A295:78%E4%B8%8A%E6%B5%B7%E4%B9%85%E4%BA%8B) — 1198.8万
+3. [足迹2026](https://www.douyin.com/search/%E8%B6%B3%E8%BF%B92026) — 1197.7万
+4. [羊年当然要做小羊美甲](https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E5%BD%93%E7%84%B6%E8%A6%81%E5%81%9A%E5%B0%8F%E7%BE%8A%E7%BE%8E%E7%94%B2) — 1143.4万
+5. [山东高速收获CBA新年首胜](https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E9%AB%98%E9%80%9F%E6%94%B6%E8%8E%B7CBA%E6%96%B0%E5%B9%B4%E9%A6%96%E8%83%9C) — 1074.8万
+6. [2027年的第一条祝福](https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F) — 1072.8万
+7. [恭喜你刷到我2027第一条抖音](https://www.douyin.com/search/%E6%81%AD%E5%96%9C%E4%BD%A0%E5%88%B7%E5%88%B0%E6%88%912027%E7%AC%AC%E4%B8%80%E6%9D%A1%E6%8A%96%E9%9F%B3) — 955.4万
+8. [2027向好吃的方向发展](https://www.douyin.com/search/2027%E5%90%91%E5%A5%BD%E5%90%83%E7%9A%84%E6%96%B9%E5%90%91%E5%8F%91%E5%B1%95) — 943.4万
+9. [写给你的新年信](https://www.douyin.com/search/%E5%86%99%E7%BB%99%E4%BD%A0%E7%9A%84%E6%96%B0%E5%B9%B4%E4%BF%A1) — 942.4万
+10. [2027年元旦祝福语](https://www.douyin.com/search/2027%E5%B9%B4%E5%85%83%E6%97%A6%E7%A5%9D%E7%A6%8F%E8%AF%AD) — 937.9万
 
 ### 小红书
 
@@ -52,7 +52,7 @@
 9. [原来古诗词里的河南真的存在](https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8) — 727.8万 · 热
 10. [蒸出了奶香爆米花馒头](https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4) — 716.2万 · 热
 
-[完整快照](data/latest-hourly.json) · [今日归档](archives/2027-01-01.md)
+[完整快照](data/latest-hourly.json) · [今日归档](archives/2027-01-02.md)
 <!-- END HOTSEARCH -->
 
 ## 特性
