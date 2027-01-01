@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2027-01-01 15:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2027-01-01 16:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -31,13 +31,13 @@
 1. [查收习近平主席的新年祝福](https://www.douyin.com/search/%E6%9F%A5%E6%94%B6%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F) — 1200.2万
 2. [习近平：努力建设世界一流军队](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%EF%BC%9A%E5%8A%AA%E5%8A%9B%E5%BB%BA%E8%AE%BE%E4%B8%96%E7%95%8C%E4%B8%80%E6%B5%81%E5%86%9B%E9%98%9F) — 1168.3万
 3. [2026硬核成绩单](https://www.douyin.com/search/2026%E7%A1%AC%E6%A0%B8%E6%88%90%E7%BB%A9%E5%8D%95) — 1127.5万
-4. [辞旧迎新的最美画卷](https://www.douyin.com/search/%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7) — 1110.9万
+4. [辞旧迎新的最美画卷](https://www.douyin.com/search/%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7) — 1111.2万
 5. [2027年的第一条祝福](https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F) — 1108万
 6. [幸福需要大家一起创造和守护](https://www.douyin.com/search/%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4) — 1107.9万
-7. [带着热爱和期许一起奔赴2027](https://www.douyin.com/search/%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027) — 1101.1万
-8. [想看看你的跨年IP](https://www.douyin.com/search/%E6%83%B3%E7%9C%8B%E7%9C%8B%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4IP) — 1094.6万
-9. [写给你的新年信](https://www.douyin.com/search/%E5%86%99%E7%BB%99%E4%BD%A0%E7%9A%84%E6%96%B0%E5%B9%B4%E4%BF%A1) — 1041.7万
-10. [2027新年贺词金句](https://www.douyin.com/search/2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5) — 1039.9万
+7. [军人家属证正式启用](https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8) — 1107.7万
+8. [带着热爱和期许一起奔赴2027](https://www.douyin.com/search/%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027) — 1101.1万
+9. [想看看你的跨年IP](https://www.douyin.com/search/%E6%83%B3%E7%9C%8B%E7%9C%8B%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4IP) — 1094.6万
+10. [2027新年贺词金句](https://www.douyin.com/search/2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5) — 1043.2万
 
 ### 小红书
 
