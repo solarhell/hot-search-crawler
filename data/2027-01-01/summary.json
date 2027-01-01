@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2027-01-01",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2027-01-01T14:24:14.900191498+08:00",
+  "updated_at": "2027-01-01T15:24:37.912499466+08:00",
   "boards": [
     {
       "platform": "weibo",
@@ -44,8 +44,8 @@
           "hot": 2227675,
           "best_rank": 1,
           "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 15
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 16
         },
         {
           "title": "2027新年贺词金句",
@@ -113,8 +113,8 @@
           "tag": "新",
           "best_rank": 2,
           "first_seen": "2027-01-01T13:24:13.686952456+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 2
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 3
         },
         {
           "title": "跨年文案",
@@ -310,6 +310,16 @@
           "appearances": 1
         },
         {
+          "title": "带着热爱和期许一起奔赴2027年",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027%E5%B9%B4%23",
+          "hot": 573105,
+          "tag": "新",
+          "best_rank": 3,
+          "first_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 1
+        },
+        {
           "title": "湖南卫视倒数",
           "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E5%80%92%E6%95%B0",
           "hot": 485390,
@@ -318,6 +328,16 @@
           "first_seen": "2027-01-01T08:24:15.045709225+08:00",
           "last_seen": "2027-01-01T10:10:43.970606775+08:00",
           "appearances": 3
+        },
+        {
+          "title": "现在就出发",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
+          "hot": 445964,
+          "tag": "新",
+          "best_rank": 4,
+          "first_seen": "2027-01-01T14:24:13.591132765+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 2
         },
         {
           "title": "肖战让镜头",
@@ -489,16 +509,6 @@
           "appearances": 2
         },
         {
-          "title": "现在就出发",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
-          "hot": 368466,
-          "tag": "新",
-          "best_rank": 4,
-          "first_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 1
-        },
-        {
           "title": "九江舰官宣舷号111",
           "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E6%B1%9F%E8%88%B0%E5%AE%98%E5%AE%A3%E8%88%B7%E5%8F%B7111%23",
           "hot": 366781,
@@ -525,8 +535,8 @@
           "tag": "新",
           "best_rank": 11,
           "first_seen": "2027-01-01T11:24:35.754463612+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 4
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 5
         },
         {
           "title": "张雨霏晒男友背影照",
@@ -612,8 +622,8 @@
           "hot": 324516,
           "best_rank": 10,
           "first_seen": "2027-01-01T12:24:17.281482083+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 3
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 4
         },
         {
           "title": "邓超 新浪微博啥意思嘛",
@@ -622,8 +632,8 @@
           "tag": "新",
           "best_rank": 6,
           "first_seen": "2027-01-01T13:24:13.686952456+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 2
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 3
         },
         {
           "title": "麦当劳刮刮乐",
@@ -672,8 +682,8 @@
           "tag": "新",
           "best_rank": 5,
           "first_seen": "2027-01-01T13:24:13.686952456+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 2
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 3
         },
         {
           "title": "申留真出车祸",
@@ -682,8 +692,8 @@
           "tag": "新",
           "best_rank": 12,
           "first_seen": "2027-01-01T12:24:17.281482083+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 3
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 4
         },
         {
           "title": "马天宇面对白小纯青稚都没空内耗了",
@@ -722,8 +732,8 @@
           "tag": "新",
           "best_rank": 17,
           "first_seen": "2027-01-01T13:24:13.686952456+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 2
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 3
         },
         {
           "title": "小米汽车连续两年交付超40万",
@@ -752,8 +762,8 @@
           "tag": "新",
           "best_rank": 6,
           "first_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 1
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 2
         },
         {
           "title": "丁程鑫跑了三家花店找一束满天星",
@@ -762,7 +772,27 @@
           "tag": "新",
           "best_rank": 7,
           "first_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "一诺给暖阳送皮肤",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%AF%BA%E7%BB%99%E6%9A%96%E9%98%B3%E9%80%81%E7%9A%AE%E8%82%A4",
+          "hot": 248532,
+          "tag": "新",
+          "best_rank": 5,
+          "first_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "手机国补退出多家厂商降价",
+          "url": "https://s.weibo.com/weibo?q=%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%A4%9A%E5%AE%B6%E5%8E%82%E5%95%86%E9%99%8D%E4%BB%B7",
+          "hot": 247165,
+          "tag": "新",
+          "best_rank": 7,
+          "first_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
           "appearances": 1
         },
         {
@@ -786,14 +816,24 @@
           "appearances": 1
         },
         {
+          "title": "肖战羞羞答答勾勾搭搭",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E7%BE%9E%E7%BE%9E%E7%AD%94%E7%AD%94%E5%8B%BE%E5%8B%BE%E6%90%AD%E6%90%AD%23",
+          "hot": 240282,
+          "tag": "新",
+          "best_rank": 12,
+          "first_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 1
+        },
+        {
           "title": "张萌马天宇 和好",
           "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E9%A9%AC%E5%A4%A9%E5%AE%87+%E5%92%8C%E5%A5%BD",
-          "hot": 238124,
+          "hot": 238973,
           "tag": "新",
-          "best_rank": 15,
+          "best_rank": 13,
           "first_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 1
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 2
         },
         {
           "title": "吴宜泽父亲称人就有点不太舒服",
@@ -802,7 +842,17 @@
           "tag": "新",
           "best_rank": 16,
           "first_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "白小纯和平精英梦男",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E6%A2%A6%E7%94%B7%23",
+          "hot": 235349,
+          "tag": "新",
+          "best_rank": 15,
+          "first_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
           "appearances": 1
         },
         {
@@ -810,10 +860,10 @@
           "url": "https://s.weibo.com/weibo?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9",
           "hot": 235046,
           "tag": "新",
-          "best_rank": 19,
+          "best_rank": 18,
           "first_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 1
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 2
         },
         {
           "title": "潘张欣新年发文",
@@ -823,6 +873,16 @@
           "best_rank": 20,
           "first_seen": "2027-01-01T14:24:13.591132765+08:00",
           "last_seen": "2027-01-01T14:24:13.591132765+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "长春大冬会火炬今日传递",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E6%98%A5%E5%A4%A7%E5%86%AC%E4%BC%9A%E7%81%AB%E7%82%AC%E4%BB%8A%E6%97%A5%E4%BC%A0%E9%80%92%23",
+          "hot": 222660,
+          "tag": "新",
+          "best_rank": 20,
+          "first_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
           "appearances": 1
         },
         {
@@ -896,8 +956,8 @@
           "hot": 12001896,
           "best_rank": 1,
           "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 15
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 16
         },
         {
           "title": "习近平：努力建设世界一流军队",
@@ -911,11 +971,29 @@
         {
           "title": "2026硬核成绩单",
           "url": "https://www.douyin.com/search/2026%E7%A1%AC%E6%A0%B8%E6%88%90%E7%BB%A9%E5%8D%95",
-          "hot": 11111826,
+          "hot": 11274756,
           "best_rank": 2,
           "first_seen": "2027-01-01T09:24:18.397300697+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 6
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 7
+        },
+        {
+          "title": "辞旧迎新的最美画卷",
+          "url": "https://www.douyin.com/search/%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7",
+          "hot": 11108990,
+          "best_rank": 3,
+          "first_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "2027年的第一条祝福",
+          "url": "https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F",
+          "hot": 11079844,
+          "best_rank": 4,
+          "first_seen": "2027-01-01T08:24:15.045709225+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 8
         },
         {
           "title": "幸福需要大家一起创造和守护",
@@ -936,31 +1014,31 @@
           "appearances": 10
         },
         {
-          "title": "2027年的第一条祝福",
-          "url": "https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F",
-          "hot": 10990430,
-          "best_rank": 4,
-          "first_seen": "2027-01-01T08:24:15.045709225+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 7
-        },
-        {
           "title": "想看看你的跨年IP",
           "url": "https://www.douyin.com/search/%E6%83%B3%E7%9C%8B%E7%9C%8B%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4IP",
           "hot": 10945513,
           "best_rank": 4,
           "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 15
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 16
         },
         {
           "title": "写给你的新年信",
           "url": "https://www.douyin.com/search/%E5%86%99%E7%BB%99%E4%BD%A0%E7%9A%84%E6%96%B0%E5%B9%B4%E4%BF%A1",
-          "hot": 10400106,
+          "hot": 10417447,
           "best_rank": 5,
           "first_seen": "2027-01-01T13:24:13.686952456+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 2
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 3
+        },
+        {
+          "title": "2027新年贺词金句",
+          "url": "https://www.douyin.com/search/2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5",
+          "hot": 10398782,
+          "best_rank": 6,
+          "first_seen": "2027-01-01T00:24:21.566231402+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 11
         },
         {
           "title": "2027年第一场升旗仪式",
@@ -968,8 +1046,8 @@
           "hot": 10387887,
           "best_rank": 5,
           "first_seen": "2027-01-01T09:24:18.397300697+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 6
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 7
         },
         {
           "title": "好好生活的你就很了不起",
@@ -977,17 +1055,8 @@
           "hot": 10348692,
           "best_rank": 5,
           "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 15
-        },
-        {
-          "title": "2027新年贺词金句",
-          "url": "https://www.douyin.com/search/2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5",
-          "hot": 10312292,
-          "best_rank": 6,
-          "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T09:24:18.397300697+08:00",
-          "appearances": 10
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 16
         },
         {
           "title": "北京永乐大钟敲响108声迎新年",
@@ -1008,6 +1077,33 @@
           "appearances": 2
         },
         {
+          "title": "我的法庭观察日记",
+          "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E6%B3%95%E5%BA%AD%E8%A7%82%E5%AF%9F%E6%97%A5%E8%AE%B0",
+          "hot": 9280225,
+          "best_rank": 7,
+          "first_seen": "2027-01-01T14:24:13.591132765+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "常念乡音无改 最是故乡月明",
+          "url": "https://www.douyin.com/search/%E5%B8%B8%E5%BF%B5%E4%B9%A1%E9%9F%B3%E6%97%A0%E6%94%B9%20%E6%9C%80%E6%98%AF%E6%95%85%E4%B9%A1%E6%9C%88%E6%98%8E",
+          "hot": 9233555,
+          "best_rank": 10,
+          "first_seen": "2027-01-01T09:24:18.397300697+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 7
+        },
+        {
+          "title": "新年启新程 开篇先清朗",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B%20%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97",
+          "hot": 9223764,
+          "best_rank": 11,
+          "first_seen": "2027-01-01T08:24:15.045709225+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 8
+        },
+        {
           "title": "新年贺词的暖心话",
           "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E7%9A%84%E6%9A%96%E5%BF%83%E8%AF%9D",
           "hot": 9216755,
@@ -1017,13 +1113,13 @@
           "appearances": 9
         },
         {
-          "title": "我的法庭观察日记",
-          "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E6%B3%95%E5%BA%AD%E8%A7%82%E5%AF%9F%E6%97%A5%E8%AE%B0",
-          "hot": 9208688,
-          "best_rank": 7,
-          "first_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 1
+          "title": "2027年元旦祝福语",
+          "url": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%83%E6%97%A6%E7%A5%9D%E7%A6%8F%E8%AF%AD",
+          "hot": 9212525,
+          "best_rank": 12,
+          "first_seen": "2027-01-01T09:24:18.397300697+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 7
         },
         {
           "title": "这是辞旧迎新的最美画卷",
@@ -1035,22 +1131,31 @@
           "appearances": 6
         },
         {
-          "title": "常念乡音无改 最是故乡月明",
-          "url": "https://www.douyin.com/search/%E5%B8%B8%E5%BF%B5%E4%B9%A1%E9%9F%B3%E6%97%A0%E6%94%B9%20%E6%9C%80%E6%98%AF%E6%95%85%E4%B9%A1%E6%9C%88%E6%98%8E",
-          "hot": 9160852,
-          "best_rank": 10,
-          "first_seen": "2027-01-01T09:24:18.397300697+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 6
+          "title": "浙江卫视跨年演唱会",
+          "url": "https://www.douyin.com/search/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hot": 9169904,
+          "best_rank": 11,
+          "first_seen": "2027-01-01T00:24:21.566231402+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 16
         },
         {
-          "title": "新年启新程 开篇先清朗",
-          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B%20%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97",
-          "hot": 9128373,
-          "best_rank": 11,
-          "first_seen": "2027-01-01T08:24:15.045709225+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 7
+          "title": "法院裁定恒大地产集团破产",
+          "url": "https://www.douyin.com/search/%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7",
+          "hot": 9144188,
+          "best_rank": 14,
+          "first_seen": "2027-01-01T11:24:35.754463612+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 5
+        },
+        {
+          "title": "用BoomClap迎接2027",
+          "url": "https://www.douyin.com/search/%E7%94%A8BoomClap%E8%BF%8E%E6%8E%A52027",
+          "hot": 9134043,
+          "best_rank": 9,
+          "first_seen": "2027-01-01T00:24:21.566231402+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 9
         },
         {
           "title": "新年贺词为啥元旦前夕发",
@@ -1062,31 +1167,13 @@
           "appearances": 9
         },
         {
-          "title": "2027年元旦祝福语",
-          "url": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%83%E6%97%A6%E7%A5%9D%E7%A6%8F%E8%AF%AD",
-          "hot": 9088064,
-          "best_rank": 12,
-          "first_seen": "2027-01-01T09:24:18.397300697+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 6
-        },
-        {
-          "title": "浙江卫视跨年演唱会",
-          "url": "https://www.douyin.com/search/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "hot": 9061369,
-          "best_rank": 11,
-          "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 15
-        },
-        {
-          "title": "法院裁定恒大地产集团破产",
-          "url": "https://www.douyin.com/search/%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7",
-          "hot": 9010471,
+          "title": "江苏卫视跨年演唱会",
+          "url": "https://www.douyin.com/search/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hot": 9070664,
           "best_rank": 14,
-          "first_seen": "2027-01-01T11:24:35.754463612+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 4
+          "first_seen": "2027-01-01T00:24:21.566231402+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 15
         },
         {
           "title": "古筝弹出千军万马气势",
@@ -1094,34 +1181,25 @@
           "hot": 8986431,
           "best_rank": 9,
           "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 15
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 16
         },
         {
-          "title": "江苏卫视跨年演唱会",
-          "url": "https://www.douyin.com/search/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "hot": 8942640,
-          "best_rank": 14,
+          "title": "东方跨年盛典",
+          "url": "https://www.douyin.com/search/%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E7%9B%9B%E5%85%B8",
+          "hot": 8954766,
+          "best_rank": 17,
           "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 14
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
+          "appearances": 13
         },
         {
           "title": "埃及舞和法老疼是怎样诞生的",
           "url": "https://www.douyin.com/search/%E5%9F%83%E5%8F%8A%E8%88%9E%E5%92%8C%E6%B3%95%E8%80%81%E7%96%BC%E6%98%AF%E6%80%8E%E6%A0%B7%E8%AF%9E%E7%94%9F%E7%9A%84",
-          "hot": 8837358,
+          "hot": 8857873,
           "best_rank": 14,
           "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 7
-        },
-        {
-          "title": "用BoomClap迎接2027",
-          "url": "https://www.douyin.com/search/%E7%94%A8BoomClap%E8%BF%8E%E6%8E%A52027",
-          "hot": 8737987,
-          "best_rank": 9,
-          "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
+          "last_seen": "2027-01-01T15:24:36.823328923+08:00",
           "appearances": 8
         },
         {
@@ -1132,15 +1210,6 @@
           "first_seen": "2027-01-01T13:24:13.686952456+08:00",
           "last_seen": "2027-01-01T13:24:13.686952456+08:00",
           "appearances": 1
-        },
-        {
-          "title": "东方跨年盛典",
-          "url": "https://www.douyin.com/search/%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E7%9B%9B%E5%85%B8",
-          "hot": 8559681,
-          "best_rank": 17,
-          "first_seen": "2027-01-01T00:24:21.566231402+08:00",
-          "last_seen": "2027-01-01T14:24:13.591132765+08:00",
-          "appearances": 12
         },
         {
           "title": "展示我的跨年穿搭",
