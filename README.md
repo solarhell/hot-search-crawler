@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2027-01-02 02:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2027-01-02 03:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -28,14 +28,14 @@
 
 ### 抖音
 
-1. [军人家属证正式启用](https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8) — 1204.3万
+1. [军人家属证正式启用](https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8) — 1210万
 2. [北京首钢95:78上海久事](https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A295:78%E4%B8%8A%E6%B5%B7%E4%B9%85%E4%BA%8B) — 1198.8万
 3. [足迹2026](https://www.douyin.com/search/%E8%B6%B3%E8%BF%B92026) — 1197.7万
 4. [羊年当然要做小羊美甲](https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E5%BD%93%E7%84%B6%E8%A6%81%E5%81%9A%E5%B0%8F%E7%BE%8A%E7%BE%8E%E7%94%B2) — 1182.7万
-5. [山东高速收获CBA新年首胜](https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E9%AB%98%E9%80%9F%E6%94%B6%E8%8E%B7CBA%E6%96%B0%E5%B9%B4%E9%A6%96%E8%83%9C) — 1074.8万
-6. [2027年的第一条祝福](https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F) — 1072.8万
-7. [恭喜你刷到我2027第一条抖音](https://www.douyin.com/search/%E6%81%AD%E5%96%9C%E4%BD%A0%E5%88%B7%E5%88%B0%E6%88%912027%E7%AC%AC%E4%B8%80%E6%9D%A1%E6%8A%96%E9%9F%B3) — 1071.5万
-8. [2027向好吃的方向发展](https://www.douyin.com/search/2027%E5%90%91%E5%A5%BD%E5%90%83%E7%9A%84%E6%96%B9%E5%90%91%E5%8F%91%E5%B1%95) — 953.5万
+5. [2027向好吃的方向发展](https://www.douyin.com/search/2027%E5%90%91%E5%A5%BD%E5%90%83%E7%9A%84%E6%96%B9%E5%90%91%E5%8F%91%E5%B1%95) — 1157.7万
+6. [山东高速收获CBA新年首胜](https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E9%AB%98%E9%80%9F%E6%94%B6%E8%8E%B7CBA%E6%96%B0%E5%B9%B4%E9%A6%96%E8%83%9C) — 1074.8万
+7. [2027年的第一条祝福](https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F) — 1072.8万
+8. [恭喜你刷到我2027第一条抖音](https://www.douyin.com/search/%E6%81%AD%E5%96%9C%E4%BD%A0%E5%88%B7%E5%88%B0%E6%88%912027%E7%AC%AC%E4%B8%80%E6%9D%A1%E6%8A%96%E9%9F%B3) — 1071.5万
 9. [有缘无份 这结局我认](https://www.douyin.com/search/%E6%9C%89%E7%BC%98%E6%97%A0%E4%BB%BD%20%E8%BF%99%E7%BB%93%E5%B1%80%E6%88%91%E8%AE%A4) — 944.6万
 10. [写给你的新年信](https://www.douyin.com/search/%E5%86%99%E7%BB%99%E4%BD%A0%E7%9A%84%E6%96%B0%E5%B9%B4%E4%BF%A1) — 944.4万
 
