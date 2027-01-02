@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2027-01-03 00:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2027-01-03 01:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -19,25 +19,25 @@
 2. [特朗普跨年夜把全世界都骗了](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%8A%8A%E5%85%A8%E4%B8%96%E7%95%8C%E9%83%BD%E9%AA%97%E4%BA%86%23) — 68.8万 · 新
 3. [元旦假期出行火热](https://s.weibo.com/weibo?q=%23%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F%E5%87%BA%E8%A1%8C%E7%81%AB%E7%83%AD%23) — 54.6万
 4. [伊朗晒出红布遮面的神秘大杀器](https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E6%99%92%E5%87%BA%E7%BA%A2%E5%B8%83%E9%81%AE%E9%9D%A2%E7%9A%84%E7%A5%9E%E7%A7%98%E5%A4%A7%E6%9D%80%E5%99%A8%23) — 41万
-5. [挪威公交司机拒载中国游客后续](https://s.weibo.com/weibo?q=%23%E6%8C%AA%E5%A8%81%E5%85%AC%E4%BA%A4%E5%8F%B8%E6%9C%BA%E6%8B%92%E8%BD%BD%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E5%90%8E%E7%BB%AD%23) — 30.6万
-6. [刘浩存看孟子义演无理取闹的反应](https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E7%9C%8B%E5%AD%9F%E5%AD%90%E4%B9%89%E6%BC%94%E6%97%A0%E7%90%86%E5%8F%96%E9%97%B9%E7%9A%84%E5%8F%8D%E5%BA%94%23) — 28.5万 · 新
-7. [伊朗最高领袖生死是个谜](https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%94%9F%E6%AD%BB%E6%98%AF%E4%B8%AA%E8%B0%9C%23) — 26.5万
-8. [漫展伤人当事人回忆被捅经过](https://s.weibo.com/weibo?q=%23%E6%BC%AB%E5%B1%95%E4%BC%A4%E4%BA%BA%E5%BD%93%E4%BA%8B%E4%BA%BA%E5%9B%9E%E5%BF%86%E8%A2%AB%E6%8D%85%E7%BB%8F%E8%BF%87%23) — 26.4万 · 新
-9. [10元一杯鲜榨橙汁竟是从桌下舀的](https://s.weibo.com/weibo?q=%2310%E5%85%83%E4%B8%80%E6%9D%AF%E9%B2%9C%E6%A6%A8%E6%A9%99%E6%B1%81%E7%AB%9F%E6%98%AF%E4%BB%8E%E6%A1%8C%E4%B8%8B%E8%88%80%E7%9A%84%23) — 24.2万 · 新
-10. [美顺与长生](https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F) — 24.2万 · 剧集
+5. [挪威公交司机拒载中国游客后续](https://s.weibo.com/weibo?q=%23%E6%8C%AA%E5%A8%81%E5%85%AC%E4%BA%A4%E5%8F%B8%E6%9C%BA%E6%8B%92%E8%BD%BD%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E5%90%8E%E7%BB%AD%23) — 36.3万
+6. [新场景激活元旦假日消费动能](https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%9C%BA%E6%99%AF%E6%BF%80%E6%B4%BB%E5%85%83%E6%97%A6%E5%81%87%E6%97%A5%E6%B6%88%E8%B4%B9%E5%8A%A8%E8%83%BD%23) — 34.5万
+7. [刘浩存看孟子义演无理取闹的反应](https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E7%9C%8B%E5%AD%9F%E5%AD%90%E4%B9%89%E6%BC%94%E6%97%A0%E7%90%86%E5%8F%96%E9%97%B9%E7%9A%84%E5%8F%8D%E5%BA%94%23) — 34.4万 · 新
+8. [伊朗最高领袖生死是个谜](https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%94%9F%E6%AD%BB%E6%98%AF%E4%B8%AA%E8%B0%9C%23) — 26.5万
+9. [漫展伤人当事人回忆被捅经过](https://s.weibo.com/weibo?q=%23%E6%BC%AB%E5%B1%95%E4%BC%A4%E4%BA%BA%E5%BD%93%E4%BA%8B%E4%BA%BA%E5%9B%9E%E5%BF%86%E8%A2%AB%E6%8D%85%E7%BB%8F%E8%BF%87%23) — 26.4万 · 新
+10. [孙俪回应邓超油腻](https://s.weibo.com/weibo?q=%23%E5%AD%99%E4%BF%AA%E5%9B%9E%E5%BA%94%E9%82%93%E8%B6%85%E6%B2%B9%E8%85%BB%23) — 24.6万 · 热
 
 ### 抖音
 
 1. [布莱顿4:2击败曼联](https://www.douyin.com/search/%E5%B8%83%E8%8E%B1%E9%A1%BF4:2%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94) — 1200.4万
 2. [2027去迎接应该你的更好的明天](https://www.douyin.com/search/2027%E5%8E%BB%E8%BF%8E%E6%8E%A5%E5%BA%94%E8%AF%A5%E4%BD%A0%E7%9A%84%E6%9B%B4%E5%A5%BD%E7%9A%84%E6%98%8E%E5%A4%A9) — 1181万
 3. [用新的奋斗书写新的华章](https://www.douyin.com/search/%E7%94%A8%E6%96%B0%E7%9A%84%E5%A5%8B%E6%96%97%E4%B9%A6%E5%86%99%E6%96%B0%E7%9A%84%E5%8D%8E%E7%AB%A0) — 1178万
-4. [国际原油暗盘大幅飙涨](https://www.douyin.com/search/%E5%9B%BD%E9%99%85%E5%8E%9F%E6%B2%B9%E6%9A%97%E7%9B%98%E5%A4%A7%E5%B9%85%E9%A3%99%E6%B6%A8) — 1132.7万
-5. [周小闹回应紫薯精系列何时完结](https://www.douyin.com/search/%E5%91%A8%E5%B0%8F%E9%97%B9%E5%9B%9E%E5%BA%94%E7%B4%AB%E8%96%AF%E7%B2%BE%E7%B3%BB%E5%88%97%E4%BD%95%E6%97%B6%E5%AE%8C%E7%BB%93) — 1061.5万
-6. [直击伊朗遭空袭现场](https://www.douyin.com/search/%E7%9B%B4%E5%87%BB%E4%BC%8A%E6%9C%97%E9%81%AD%E7%A9%BA%E8%A2%AD%E7%8E%B0%E5%9C%BA) — 1005.7万
-7. [ZmjjKK抖音直播首秀](https://www.douyin.com/search/ZmjjKK%E6%8A%96%E9%9F%B3%E7%9B%B4%E6%92%AD%E9%A6%96%E7%A7%80) — 882.2万
-8. [武动乾坤应欢欢为林动弹琴](https://www.douyin.com/search/%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%E5%BA%94%E6%AC%A2%E6%AC%A2%E4%B8%BA%E6%9E%97%E5%8A%A8%E5%BC%B9%E7%90%B4) — 843.4万
-9. [雪中悍刀行动画越看越上头](https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E8%B6%8A%E7%9C%8B%E8%B6%8A%E4%B8%8A%E5%A4%B4) — 783.1万
-10. [美国驻伊拉克使馆遭袭击](https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E9%A9%BB%E4%BC%8A%E6%8B%89%E5%85%8B%E4%BD%BF%E9%A6%86%E9%81%AD%E8%A2%AD%E5%87%BB) — 780万
+4. [国际原油暗盘大幅飙涨](https://www.douyin.com/search/%E5%9B%BD%E9%99%85%E5%8E%9F%E6%B2%B9%E6%9A%97%E7%9B%98%E5%A4%A7%E5%B9%85%E9%A3%99%E6%B6%A8) — 1144.7万
+5. [周小闹回应紫薯精系列何时完结](https://www.douyin.com/search/%E5%91%A8%E5%B0%8F%E9%97%B9%E5%9B%9E%E5%BA%94%E7%B4%AB%E8%96%AF%E7%B2%BE%E7%B3%BB%E5%88%97%E4%BD%95%E6%97%B6%E5%AE%8C%E7%BB%93) — 1076.7万
+6. [直击伊朗遭空袭现场](https://www.douyin.com/search/%E7%9B%B4%E5%87%BB%E4%BC%8A%E6%9C%97%E9%81%AD%E7%A9%BA%E8%A2%AD%E7%8E%B0%E5%9C%BA) — 1050.4万
+7. [ZmjjKK抖音直播首秀](https://www.douyin.com/search/ZmjjKK%E6%8A%96%E9%9F%B3%E7%9B%B4%E6%92%AD%E9%A6%96%E7%A7%80) — 906.9万
+8. [武动乾坤应欢欢为林动弹琴](https://www.douyin.com/search/%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%E5%BA%94%E6%AC%A2%E6%AC%A2%E4%B8%BA%E6%9E%97%E5%8A%A8%E5%BC%B9%E7%90%B4) — 892.4万
+9. [雪中悍刀行动画越看越上头](https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E8%B6%8A%E7%9C%8B%E8%B6%8A%E4%B8%8A%E5%A4%B4) — 846.4万
+10. [国补取消后多家手机厂商宣布降价](https://www.douyin.com/search/%E5%9B%BD%E8%A1%A5%E5%8F%96%E6%B6%88%E5%90%8E%E5%A4%9A%E5%AE%B6%E6%89%8B%E6%9C%BA%E5%8E%82%E5%95%86%E5%AE%A3%E5%B8%83%E9%99%8D%E4%BB%B7) — 842.7万
 
 ### 小红书
 
