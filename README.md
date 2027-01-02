@@ -11,15 +11,15 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2027-01-02 21:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2027-01-02 22:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [美国对伊朗发动大规模空袭](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%23) — 279.7万 · 新
 2. [穆杰塔巴](https://s.weibo.com/weibo?q=%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4) — 272.2万 · 新
 3. [以色列声称伊朗最高领袖已身亡](https://s.weibo.com/weibo?q=%23%E4%BB%A5%E8%89%B2%E5%88%97%E5%A3%B0%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E8%BA%AB%E4%BA%A1%23) — 164.3万 · 新
-4. [一夜之间伊朗发生了什么](https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%23) — 132.3万 · 新
-5. [伊朗回应最高领袖遇害传言](https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E5%9B%9E%E5%BA%94%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E9%81%87%E5%AE%B3%E4%BC%A0%E8%A8%80%23) — 128.3万 · 新
+4. [伊朗回应最高领袖遇害传言](https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E5%9B%9E%E5%BA%94%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E9%81%87%E5%AE%B3%E4%BC%A0%E8%A8%80%23) — 161.7万 · 新
+5. [一夜之间伊朗发生了什么](https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%23) — 132.3万 · 新
 6. [伊朗将进行毁灭性回击](https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%AF%81%E7%81%AD%E6%80%A7%E5%9B%9E%E5%87%BB%23) — 128.3万 · 新
 7. [中东媒体称伊朗最高领袖身亡](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E4%B8%9C%E5%AA%92%E4%BD%93%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E8%BA%AB%E4%BA%A1%23) — 121.9万 · 新
 8. [韩国人在海底捞0元吃番茄锅](https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E4%BA%BA%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E0%E5%85%83%E5%90%83%E7%95%AA%E8%8C%84%E9%94%85%23) — 116.7万 · 新
