@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2027-01-02 14:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2027-01-02 15:12**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -19,9 +19,9 @@
 2. [穆杰塔巴](https://s.weibo.com/weibo?q=%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4) — 272.2万 · 新
 3. [以色列声称伊朗最高领袖已身亡](https://s.weibo.com/weibo?q=%23%E4%BB%A5%E8%89%B2%E5%88%97%E5%A3%B0%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E8%BA%AB%E4%BA%A1%23) — 164.3万 · 新
 4. [一夜之间伊朗发生了什么](https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%23) — 132.3万 · 新
-5. [特朗普发表声明](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E%23) — 106.5万 · 新
-6. [利雅得胜利0比1利雅得新月](https://s.weibo.com/weibo?q=%E5%88%A9%E9%9B%85%E5%BE%97%E8%83%9C%E5%88%A90%E6%AF%941%E5%88%A9%E9%9B%85%E5%BE%97%E6%96%B0%E6%9C%88) — 101万 · 新
-7. [韩国人在海底捞0元吃番茄锅](https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E4%BA%BA%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E0%E5%85%83%E5%90%83%E7%95%AA%E8%8C%84%E9%94%85%23) — 99.9万 · 新
+5. [韩国人在海底捞0元吃番茄锅](https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E4%BA%BA%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E0%E5%85%83%E5%90%83%E7%95%AA%E8%8C%84%E9%94%85%23) — 116.7万 · 新
+6. [特朗普发表声明](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E%23) — 106.5万 · 新
+7. [利雅得胜利0比1利雅得新月](https://s.weibo.com/weibo?q=%E5%88%A9%E9%9B%85%E5%BE%97%E8%83%9C%E5%88%A90%E6%AF%941%E5%88%A9%E9%9B%85%E5%BE%97%E6%96%B0%E6%9C%88) — 101万 · 新
 8. [美军公布向伊朗投放炸弹之母画面](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%86%9B%E5%85%AC%E5%B8%83%E5%90%91%E4%BC%8A%E6%9C%97%E6%8A%95%E6%94%BE%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D%E7%94%BB%E9%9D%A2%23) — 93.5万 · 新
 9. [新年第一缕晨光里的暖心守护](https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E7%BC%95%E6%99%A8%E5%85%89%E9%87%8C%E7%9A%84%E6%9A%96%E5%BF%83%E5%AE%88%E6%8A%A4%23) — 91.8万 · 新
 10. [3.5亿台iPhone或面临威胁](https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23) — 91.2万 · 热
@@ -31,13 +31,13 @@
 1. [交换新年旅行愿望清单](https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E6%96%B0%E5%B9%B4%E6%97%85%E8%A1%8C%E6%84%BF%E6%9C%9B%E6%B8%85%E5%8D%95) — 1219.6万
 2. [独行侠战胜火箭](https://www.douyin.com/search/%E7%8B%AC%E8%A1%8C%E4%BE%A0%E6%88%98%E8%83%9C%E7%81%AB%E7%AE%AD) — 1216.8万
 3. [以色列认为穆杰塔巴已身亡](https://www.douyin.com/search/%E4%BB%A5%E8%89%B2%E5%88%97%E8%AE%A4%E4%B8%BA%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4%E5%B7%B2%E8%BA%AB%E4%BA%A1) — 1216.1万
-4. [冬日冷资源成为拉动经济的热产业](https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E5%86%B7%E8%B5%84%E6%BA%90%E6%88%90%E4%B8%BA%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E7%9A%84%E7%83%AD%E4%BA%A7%E4%B8%9A) — 1215万
-5. [伊朗称摧毁以色列国防部建筑](https://www.douyin.com/search/%E4%BC%8A%E6%9C%97%E7%A7%B0%E6%91%A7%E6%AF%81%E4%BB%A5%E8%89%B2%E5%88%97%E5%9B%BD%E9%98%B2%E9%83%A8%E5%BB%BA%E7%AD%91) — 1214万
-6. [军人家属证正式启用](https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8) — 1213万
-7. [2027向好吃的方向发展](https://www.douyin.com/search/2027%E5%90%91%E5%A5%BD%E5%90%83%E7%9A%84%E6%96%B9%E5%90%91%E5%8F%91%E5%B1%95) — 1210.1万
-8. [76人113:101击败雄鹿](https://www.douyin.com/search/76%E4%BA%BA113:101%E5%87%BB%E8%B4%A5%E9%9B%84%E9%B9%BF) — 1208.6万
-9. [足迹2026](https://www.douyin.com/search/%E8%B6%B3%E8%BF%B92026) — 1208.4万
-10. [北京首钢95:78上海久事](https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A295:78%E4%B8%8A%E6%B5%B7%E4%B9%85%E4%BA%8B) — 1198.8万
+4. [伊朗对美以发动第4波打击](https://www.douyin.com/search/%E4%BC%8A%E6%9C%97%E5%AF%B9%E7%BE%8E%E4%BB%A5%E5%8F%91%E5%8A%A8%E7%AC%AC4%E6%B3%A2%E6%89%93%E5%87%BB) — 1215.8万
+5. [冬日冷资源成为拉动经济的热产业](https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E5%86%B7%E8%B5%84%E6%BA%90%E6%88%90%E4%B8%BA%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E7%9A%84%E7%83%AD%E4%BA%A7%E4%B8%9A) — 1215万
+6. [伊朗称摧毁以色列国防部建筑](https://www.douyin.com/search/%E4%BC%8A%E6%9C%97%E7%A7%B0%E6%91%A7%E6%AF%81%E4%BB%A5%E8%89%B2%E5%88%97%E5%9B%BD%E9%98%B2%E9%83%A8%E5%BB%BA%E7%AD%91) — 1214万
+7. [军人家属证正式启用](https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8) — 1213万
+8. [2027向好吃的方向发展](https://www.douyin.com/search/2027%E5%90%91%E5%A5%BD%E5%90%83%E7%9A%84%E6%96%B9%E5%90%91%E5%8F%91%E5%B1%95) — 1210.1万
+9. [76人113:101击败雄鹿](https://www.douyin.com/search/76%E4%BA%BA113:101%E5%87%BB%E8%B4%A5%E9%9B%84%E9%B9%BF) — 1208.6万
+10. [足迹2026](https://www.douyin.com/search/%E8%B6%B3%E8%BF%B92026) — 1208.4万
 
 ### 小红书
 
